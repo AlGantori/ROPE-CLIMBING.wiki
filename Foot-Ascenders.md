@@ -1,14 +1,21 @@
 $74   8-13mm
 https://www.amazon.com/Climbing-Technology-Quick-Ascender-Orange/dp/B00DBVHDR8 
-
-
 ![image](https://user-images.githubusercontent.com/11699920/186085144-54a40927-35c4-4584-9cfa-d7bc54fe3e4b.png)
 
 
 $80   8-13mm
 https://www.amazon.com/dp/B07NF9RNYS
-
 ![image](https://user-images.githubusercontent.com/11699920/186086742-42beabff-27ae-4b0d-b91e-a22aafe5089f.png)
+
+
+$83  WBS 8.5KN  300lbs
+[Adjustable Foot Ascender Loop]: made of high strength polyester material,Weight: 224 g, Break test: 22KN (CE Certification)Ultra-light and compact device, largely lighten your rack of gears,Fast fully adjustable stainless steel buckle
+
+https://www.amazon.com/dp/B07H2W54Q7
+![image](https://user-images.githubusercontent.com/11699920/186902891-c3809408-72da-4480-bbe1-57c93d86b13a.png)
+![image](https://user-images.githubusercontent.com/11699920/186903658-45118f0b-80fd-472f-ada8-4e5c85e486a0.png)
+
+
 
 ![image](https://user-images.githubusercontent.com/11699920/186900110-e8675914-e792-4f47-8762-ee231e90b6ee.png)
 
