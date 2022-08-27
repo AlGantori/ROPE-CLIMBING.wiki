@@ -7,6 +7,10 @@ $80   8-13mm
 https://www.amazon.com/dp/B07NF9RNYS
 ![image](https://user-images.githubusercontent.com/11699920/186086742-42beabff-27ae-4b0d-b91e-a22aafe5089f.png)
 
+$34
+https://www.amazon.com/dp/B06XHCQ2DW
+![image](https://user-images.githubusercontent.com/11699920/186904617-251ad856-36ed-425d-b832-3b2b383d6794.png)
+
 
 $83  WBS 8.5KN  300lbs
 [Adjustable Foot Ascender Loop]: made of high strength polyester material,Weight: 224 g, Break test: 22KN (CE Certification)Ultra-light and compact device, largely lighten your rack of gears,Fast fully adjustable stainless steel buckle
