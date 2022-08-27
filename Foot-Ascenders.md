@@ -20,11 +20,20 @@ https://www.amazon.com/dp/B07H2W54Q7
 ![image](https://user-images.githubusercontent.com/11699920/186902891-c3809408-72da-4480-bbe1-57c93d86b13a.png)
 ![image](https://user-images.githubusercontent.com/11699920/186903658-45118f0b-80fd-472f-ada8-4e5c85e486a0.png)
 
+#Camp
 - $80
 - 8 to 13 mm
 - Can be rigged as a locking pulley for light hauling (max load 50 kg, 110 lbs)
 https://www.amazon.com/CAMP-USA-Inc-Turbo-Foot/dp/B00S11XL3S
 ![image](https://user-images.githubusercontent.com/11699920/187013674-6ce61db5-2ab9-4520-a252-83e9293639d2.png)
+
+#ISC Stryder
+- %85
+- 8-13mm
+- WLL 310 lbs
+https://www.amazon.com/ISC-STRYDER-FOOT-ASCENDER-RP227A1/dp/B072R2KMVZ
+![image](https://user-images.githubusercontent.com/11699920/187013777-1b40656c-d5f3-483d-a6a9-c179fd904758.png)
+![image](https://user-images.githubusercontent.com/11699920/187013812-892affdf-4d2e-4fc7-a903-cb701ab11279.png)
 
 
 ![image](https://user-images.githubusercontent.com/11699920/186900110-e8675914-e792-4f47-8762-ee231e90b6ee.png)
