@@ -1,24 +1,30 @@
-$74   8-13mm
+- $74   8-13mm
 https://www.amazon.com/Climbing-Technology-Quick-Ascender-Orange/dp/B00DBVHDR8 
 ![image](https://user-images.githubusercontent.com/11699920/186085144-54a40927-35c4-4584-9cfa-d7bc54fe3e4b.png)
 
 
-$80   8-13mm
+- $80   8-13mm
 https://www.amazon.com/dp/B07NF9RNYS
 ![image](https://user-images.githubusercontent.com/11699920/186086742-42beabff-27ae-4b0d-b91e-a22aafe5089f.png)
 
-$34
+- $34
 https://www.amazon.com/dp/B06XHCQ2DW
 ![image](https://user-images.githubusercontent.com/11699920/186904617-251ad856-36ed-425d-b832-3b2b383d6794.png)
 
 
-$83  WBS 8.5KN  300lbs
+- $83  
+- WBS 8.5KN  300lbs
 [Adjustable Foot Ascender Loop]: made of high strength polyester material,Weight: 224 g, Break test: 22KN (CE Certification)Ultra-light and compact device, largely lighten your rack of gears,Fast fully adjustable stainless steel buckle
 
 https://www.amazon.com/dp/B07H2W54Q7
 ![image](https://user-images.githubusercontent.com/11699920/186902891-c3809408-72da-4480-bbe1-57c93d86b13a.png)
 ![image](https://user-images.githubusercontent.com/11699920/186903658-45118f0b-80fd-472f-ada8-4e5c85e486a0.png)
 
+- $80
+- 8 to 13 mm
+- Can be rigged as a locking pulley for light hauling (max load 50 kg, 110 lbs)
+https://www.amazon.com/CAMP-USA-Inc-Turbo-Foot/dp/B00S11XL3S
+![image](https://user-images.githubusercontent.com/11699920/187013674-6ce61db5-2ab9-4520-a252-83e9293639d2.png)
 
 
 ![image](https://user-images.githubusercontent.com/11699920/186900110-e8675914-e792-4f47-8762-ee231e90b6ee.png)
