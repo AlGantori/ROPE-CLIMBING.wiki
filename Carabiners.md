@@ -39,4 +39,9 @@ https://www.amazon.com/Mammut-Bionic-CrossLock-Silver-2040-02410-1775-1/dp/B07TJ
 - Pear
 ![image](https://user-images.githubusercontent.com/11699920/187053752-b66e0263-6913-4afe-83af-c6fa94833e7d.png)
 
+# PETZL OK Carabiners
+https://www.amazon.com/PETZL-395044-OK-Carabiners-TRIACT-Lock/dp/B01N9KJ2QZ
+- $20
+![image](https://user-images.githubusercontent.com/11699920/187058987-1467ef5a-2ed9-48b6-88c0-fc7d107a8ea4.png)
+
 
