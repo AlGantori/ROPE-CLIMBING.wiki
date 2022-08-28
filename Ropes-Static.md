@@ -1,3 +1,7 @@
+# Summary:
+- About $1 per foot, go with rated and name brand (Black Diamond, Blue Water, Pelican, ...)
+- Static for Tree Climbing
+
 # MaxS Climbing Auxiliary Rope Static Rope
 https://www.amazon.com/dp/B07DJ6CLYW
 - $95
