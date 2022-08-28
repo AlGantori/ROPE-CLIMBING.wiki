@@ -44,4 +44,10 @@ https://www.amazon.com/PETZL-395044-OK-Carabiners-TRIACT-Lock/dp/B01N9KJ2QZ
 - $20
 ![image](https://user-images.githubusercontent.com/11699920/187058987-1467ef5a-2ed9-48b6-88c0-fc7d107a8ea4.png)
 
+# EDELRID Unisex – Adult's HMS Bulletproof Screw FG
+https://www.amazon.com/EDELRID-Bulletproof-Screw-Carabiner-Oasis/dp/B074XMGQ2D
+- $30
+- 25KN
+![image](https://user-images.githubusercontent.com/11699920/187059212-896c49f0-26eb-4d09-84f1-665bc38bf1a1.png)
+
 
