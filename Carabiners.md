@@ -1,3 +1,13 @@
+# FVW Auto Locking Rock Climbing Carabiner
+https://www.amazon.com/FVW-Climbing-Carabiners-Locking-Hammocks/dp/B08H1NLXLR
+- $23  for 3  
+- 25KN 
+- twist lock
+- 4.5in size large
+![image](https://user-images.githubusercontent.com/11699920/187053820-41f662cf-48f3-4747-bac5-d9f39e0e83c3.png)
+![image](https://user-images.githubusercontent.com/11699920/187053826-d312a13c-03fc-4c15-90fc-2a8c9c389e07.png)
+
+
 # FresKaro 4inches Climbing Carabiner
 - $22 for 3
 - 25K 
