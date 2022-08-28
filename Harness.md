@@ -14,7 +14,8 @@ https://www.amazon.com/Notch-Black-Sentinel-Harness-Size/dp/B08SR2YWJZ
 ![image](https://user-images.githubusercontent.com/11699920/187062015-01b11209-9c91-480d-9c51-3d4e92fe4355.png)
 
 # Fusion Climb Tac GT Tactical Full Body EVA Padded Heavy Duty Adjustable Zipline Harness 
-- $165 after coupon 
+- $166 after coupon  (195-29 coupon)
+- 23KN
 
 ![image](https://user-images.githubusercontent.com/11699920/187062190-20dc5400-8058-4a83-bc6c-4469383c5c58.png)
 ![image](https://user-images.githubusercontent.com/11699920/187062219-ff990c80-c5f5-4d2f-9d9a-c24fb894f401.png)
