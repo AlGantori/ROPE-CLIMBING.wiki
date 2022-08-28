@@ -2,13 +2,16 @@
 - About $1 per foot, go with rated and name brand (Black Diamond, Blue Water, Pelican, ...)
 - Static for Tree Climbing
 
+
 # MaxS Climbing Auxiliary Rope Static Rope
 https://www.amazon.com/dp/B07DJ6CLYW
 - $95
 - 10mm
 - 30m = 90ft
 - 10mm Max tensile force:24KN(about 2.4 tons)
+
 ![image](https://user-images.githubusercontent.com/11699920/187053949-c09b4bd1-9029-4af7-acab-0a465e13d3db.png)
+
 
 # Black Diamond 9.9 Mm Climbing Rope 
 https://www.amazon.com/dp/B01M6WXLFJ
@@ -16,6 +19,7 @@ https://www.amazon.com/dp/B01M6WXLFJ
 - Static Elongation : 7.6%
 - Dynamic Elongation : 32%, 
 - Impact Force : 8.4 kN, Sheath : Standard, Sheath Slippage : 0 and Half Mark : Yes
+
 ![image](https://user-images.githubusercontent.com/11699920/187054114-38385dfc-a3bd-4c5a-8787-4baa942666eb.png)
 
 # BlueWater Ropes 9.1mm Icon Double Dry Dynamic Single Rope
@@ -28,7 +32,9 @@ https://www.amazon.com/BlueWater-Ropes-Dynamic-Bi-Pattern-Blue/dp/B00A4NCD1M
 - Static Elongation: 7.2%
 - Dynamic Elongation: 32.7% 
 - UIAA Falls Held: 5
+
 ![image](https://user-images.githubusercontent.com/11699920/187054162-b053e611-eb00-483f-8ea0-84a0509e9f82.png)
+
 
 # Double Braid Polyester Arborist Rope 3/4 inch Orange
 https://www.amazon.com/dp/B07KWY8255
@@ -37,5 +43,6 @@ https://www.amazon.com/dp/B07KWY8255
 - 3/4inch   
 - Brand: Blue Ox   
 - 16,000 lbs max  (MBS?)
+
 ![image](https://user-images.githubusercontent.com/11699920/187054195-c085dc43-0af3-449b-a37c-f189fae6eed0.png)
 
