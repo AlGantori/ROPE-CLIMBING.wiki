@@ -49,7 +49,16 @@ https://www.amazon.com/dp/B07KWY8255
 # Teufelberger Tachyon Climbing Rope - 24-Strand Polyester Rope for Tree Care
 https://www.amazon.com/Teufelberger-Tachyon-Climbing-Rope-Operations/dp/B08MBBTDPL
 - $410 for 200ft
+- 24 strands
+- Details – Idyllic for use with mechanical systems! It is one of the most successful 24-strand, solid braid ropes because of its firm and flexible construction. The low stretch capacity at low loads stops the bounce while climbing. The high stretch at high loads lessens the shock effect during a fall incident.
+- Specifications – 11.5mm (7/16”), 5500 break strength. Elongation: 2.20%. Knotability: 0.60. 
 
 ![image](https://user-images.githubusercontent.com/11699920/187063615-936ca3a9-95ee-474e-8b5a-ea381b09d9c4.png)
 
 
+# Teufelberger DRENALINE 11.8MM with Sewn Eye 200 ft 
+https://www.amazon.com/Teufelberger-DRENALINE-11-8MM-Sewn-Eye
+- $207 for 200ft
+- 32 strands
+
+![image](https://user-images.githubusercontent.com/11699920/187063804-45a7b089-5d30-4bdc-a0c5-9c41b97f98be.png)
