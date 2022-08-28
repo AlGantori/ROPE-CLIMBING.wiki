@@ -21,3 +21,4 @@ Teufelberger Pulleysaver "The Mack Daddy of Friction Savers."
 DMM Pinto Pulley Prusik
 
 https://www.treestuff.com/dmm-pinto-pulley-prusik/
+![image](https://user-images.githubusercontent.com/11699920/187078912-35fb93ce-8958-4637-b799-d0c58e48f2f3.png)
