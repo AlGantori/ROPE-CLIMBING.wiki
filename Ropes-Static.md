@@ -46,3 +46,10 @@ https://www.amazon.com/dp/B07KWY8255
 
 ![image](https://user-images.githubusercontent.com/11699920/187054195-c085dc43-0af3-449b-a37c-f189fae6eed0.png)
 
+# Teufelberger Tachyon Climbing Rope - 24-Strand Polyester Rope for Tree Care
+https://www.amazon.com/Teufelberger-Tachyon-Climbing-Rope-Operations/dp/B08MBBTDPL
+- $410 for 200ft
+
+![image](https://user-images.githubusercontent.com/11699920/187063615-936ca3a9-95ee-474e-8b5a-ea381b09d9c4.png)
+
+
