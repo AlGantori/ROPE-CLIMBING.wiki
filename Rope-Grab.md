@@ -25,8 +25,20 @@ https://www.amazon.com/Rock-Exotica-rockGrab-Rope-Grab/dp/B00AFCJV5I
 
 
 # ProClimb Better Grab Rope Grab (Removable) / Flipline Brake Adjuster | Removable Cam, Fixed Bolt & Nut | For Climbing, Fall Protection, Rescue - OSHA/ANSI Compliant | Rope Sizes 7/16" - 5/8"
+https://www.amazon.com/dp/B07TDN8RHW
 - $52
+
 ![image](https://user-images.githubusercontent.com/11699920/187080020-51b50188-3fe6-47e7-ad5f-7be0834fb817.png)
+
+
+# Mini ProClimb Rope Grab / Flipline Adjuster | Removable Cam
+https://www.amazon.com/dp/B072FQB9G6
+- $42
+
+![image](https://user-images.githubusercontent.com/11699920/187080245-35565cf2-363a-48dd-90e3-646271b3b3d3.png)
+![image](https://user-images.githubusercontent.com/11699920/187080256-dbef5ac7-4820-4e89-93db-98b4bd1148a9.png)
+![image](https://user-images.githubusercontent.com/11699920/187080280-58a987df-b55f-4983-8f87-d32bb4373c02.png)
+![image](https://user-images.githubusercontent.com/11699920/187080324-7332515d-0b62-4c76-b851-89072a8438e8.png)
 
 
 
