@@ -1,3 +1,8 @@
+# Summary
+- Dynamic for Rock Climbing
+- Static Elongation : ??
+- Dynamic Elongation : ??
+
 # EDELRID Eco Boa 9.8mm Dynamic Climbing Rope 
 https://www.amazon.com/dp/B0198PARRI
 - $190   
