@@ -11,3 +11,12 @@ https://www.amazon.com/dp/B07B4MPHTQ
 - $55
 
 ![image](https://user-images.githubusercontent.com/11699920/187062647-273e3330-7a50-4d8a-a23c-c6549665075c.png)
+
+# CAPARK 53 Inches Daisy Chains Rope Climbing Lanyard Nylon Straps 2 pcs Looped Strong Slings 23 kN
+https://www.amazon.com/CAPARK-Inches-Climbing-Lanyard-Webbing/dp/B0B9BYJQSC
+- $12 for 2
+- 23KN
+
+![image](https://user-images.githubusercontent.com/11699920/187063072-8370f98c-15aa-4d18-826c-062654efc261.png)
+
+
