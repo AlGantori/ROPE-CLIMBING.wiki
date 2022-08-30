@@ -41,4 +41,11 @@ https://www.amazon.com/dp/B072FQB9G6
 ![image](https://user-images.githubusercontent.com/11699920/187080324-7332515d-0b62-4c76-b851-89072a8438e8.png)
 
 
+# Petzl B50A RESCUCENDER Openable Cam-Loaded Rope Clamp
+https://www.amazon.com/PETZL-RESCUCENDER-Openable-Cam-Loaded-Clamp/dp/B01F8JBPV0
+- $99
+
+![image](https://user-images.githubusercontent.com/11699920/187523469-51786444-8c2e-4515-a79e-f858af157700.png)
+
+
 
