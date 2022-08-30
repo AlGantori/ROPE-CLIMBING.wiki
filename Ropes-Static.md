@@ -7,6 +7,7 @@
 https://www.amazon.com/gp/product/B07GZLWNNY
 - $98 for 120ft no eye 
 - $104 for 150ft no eye
+https://www.amazon.com/dp/B08289G9W2
 - $154 for 120 spliced-eye
 - 7/16 inch (11.7mm)
 - WBS 7,000 lbs
@@ -72,6 +73,7 @@ https://www.amazon.com/Teufelberger-Tachyon-Climbing-Rope-Operations/dp/B08MBBTD
 https://www.amazon.com/Teufelberger-DRENALINE-11-8MM-Sewn-Eye
 - $207 for 200ft
 - 32 strands
+- 11.8mm (15/32”)
 
 ![image](https://user-images.githubusercontent.com/11699920/187063804-45a7b089-5d30-4bdc-a0c5-9c41b97f98be.png)
 
@@ -79,6 +81,7 @@ https://www.amazon.com/Teufelberger-DRENALINE-11-8MM-Sewn-Eye
 https://www.amazon.com/Teufelberger-drenaLINE-Climbing-Rope-BlueOrangeYellow/dp/B08MBCFN2Z
 - $270 for 200ft
 - 32 strands
+- 11.8mm (15/32”)
 
 ![image](https://user-images.githubusercontent.com/11699920/187063897-9aafe589-3da8-435b-8ff1-d760ec0df915.png)
 
