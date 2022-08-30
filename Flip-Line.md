@@ -36,6 +36,16 @@ https://www.amazon.com/ROPE-Logic-Wirecore-Swivel-Flipline/dp/B071G6H36M
 ![image](https://user-images.githubusercontent.com/11699920/187076976-25ea399f-1a9b-4bd5-8bec-2fef338d1f09.png)
 
 
+# ROPE Logic 10' 13mm Cut-Resistant Flipline with Rockgrab
+https://www.amazon.com/ROPE-Logic-Cut-Resistant-Flipline-Rockgrab/dp/B072VQKLZ9
+- $140
+- Note: Rockgrab Exotica sells separately for $90
+
+![image](https://user-images.githubusercontent.com/11699920/187079634-ec960c0b-9858-48a5-b8d3-e9bf3f6c834c.png)
+![image](https://user-images.githubusercontent.com/11699920/187079698-9531ebcf-0426-4e7e-b340-4f960950ad3f.png)
+
+
+
 # X-R-SPORT 1/2" X 8' Steel Core tree climbing kit
 https://www.amazon.com/dp/B08HM27K19
 - $70
