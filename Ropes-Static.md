@@ -3,6 +3,18 @@
 - Static for Tree Climbing
 
 
+# Pelican Rope Arborist-24 7/16 inch (11.7mm)
+https://www.amazon.com/gp/product/B07GZLWNNY
+- $98 for 120ft no eye 
+- $104 for 150ft no eye
+- $154 for 120 spliced-eye
+- 7/16 inch (11.7mm)
+- WBS 7,000 lbs
+- Arborist-24 has a 11.7 mm diameter
+
+![image](https://user-images.githubusercontent.com/11699920/187476131-8b862adf-47d3-4f96-861b-c3f66d65c2c2.png)
+
+
 # MaxS Climbing Auxiliary Rope Static Rope
 https://www.amazon.com/dp/B07DJ6CLYW
 - $95
