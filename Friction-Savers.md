@@ -22,3 +22,25 @@ DMM Pinto Pulley Prusik
 
 https://www.treestuff.com/dmm-pinto-pulley-prusik/
 ![image](https://user-images.githubusercontent.com/11699920/187078912-35fb93ce-8958-4637-b799-d0c58e48f2f3.png)
+
+# Arborist Friction Saver Tree Climbing Cambium Saver
+https://www.amazon.com/Arborist-Friction-Saver-Climbing-Cambium/dp/B089LT685M
+- $30
+- 23KN
+- 47.2 inch / 35.4 inch
+
+![image](https://user-images.githubusercontent.com/11699920/187481113-98381950-c149-4f5e-afe8-343993fc00c1.png)
+
+
+# KAILAS Arborist Friction Saver Cambium Saver Tree Climbing
+https://www.amazon.com/KAILAS-Arborist-Friction-Climbing-Retrievable/dp/B09BD14Y4M
+- $35
+- 22KN
+- 120cm/47.24 inch, 63 inch/160cm
+
+![image](https://user-images.githubusercontent.com/11699920/187482578-ef61da60-c9b4-4e25-b8a2-20073493d522.png)
+![image](https://user-images.githubusercontent.com/11699920/187482823-2c30c7d2-85cd-4be1-8364-9ddf2cd8cb09.png)
+![image](https://user-images.githubusercontent.com/11699920/187483231-22137fbf-c581-456b-9551-a176628a3080.png)
+
+
+
