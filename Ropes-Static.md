@@ -65,7 +65,9 @@ https://www.amazon.com/Teufelberger-Tachyon-Climbing-Rope-Operations/dp/B08MBBTD
 - $410 for 200ft
 - 24 strands
 - Details – Idyllic for use with mechanical systems! It is one of the most successful 24-strand, solid braid ropes because of its firm and flexible construction. The low stretch capacity at low loads stops the bounce while climbing. The high stretch at high loads lessens the shock effect during a fall incident.
-- Specifications – 11.5mm (7/16”), 5500 break strength. Elongation: 2.20%. Knotability: 0.60. 
+- 11.5mm (7/16”) 
+- 5500 break strength. 
+- Elongation: 2.20%. Knotability: 0.60. 
 
 ![image](https://user-images.githubusercontent.com/11699920/187063615-936ca3a9-95ee-474e-8b5a-ea381b09d9c4.png)
 
