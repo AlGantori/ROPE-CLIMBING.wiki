@@ -9,6 +9,7 @@ https://www.amazon.com/Teufelberger-treeMOTION-Harness-Arborists-Belt/dp/B08D6XL
 
 # Notch Sentinel Saddle
 https://www.amazon.com/Notch-Black-Sentinel-Harness-Size/dp/B08SR2YWJZ
+
 https://notchequipment.com/climbing/
 - $350
 - 1.82 KG / 4.05 lb
