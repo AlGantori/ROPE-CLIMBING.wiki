@@ -16,6 +16,8 @@ https://www.amazon.com/Notch-Black-Sentinel-Harness-Size/dp/B08SR2YWJZ
 https://www.youtube.com/watch?v=nMjhSruJhCg
 https://www.youtube.com/watch?v=7wFGWzO1-YA
 https://www.youtube.com/watch?v=_rOG5Jxr0KE
+https://www.youtube.com/watch?v=hNquH_E1yfU
+
 
 # Fusion Climb Tac GT Tactical Full Body EVA Padded Heavy Duty Adjustable Zipline Harness 
 https://www.amazon.com/dp/B072WJKNT9
