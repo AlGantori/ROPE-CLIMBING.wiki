@@ -1,4 +1,10 @@
-# 
+
+# 01 Self-Locking Rope Grab,Self-Braking Stop Descender Clamp Climbing Anti Fall Protection Equipment Rope Grab
+https://www.amazon.com/dp/B08KY8M86Y
+- $32
+- Not mid-line attachable, OK for backup rope with fall arrest
+
+# Wild Country Ropeman 1 Ascender 
 https://www.amazon.com/dp/B008D52J30 
 - $45
 
@@ -6,7 +12,7 @@ https://www.amazon.com/dp/B008D52J30
 ![image](https://user-images.githubusercontent.com/11699920/186902193-81aea761-f95a-45a8-9975-18b2eea406a5.png)
 
 
-# 
+# Lanyarco 25KN Heavy Duty Outdoor Rock Climbing Tree Arborist 1/2" - 5/8" Rope Grab Ascender Rigger Mountaineering Fall Protection Gear
 https://www.amazon.com/dp/B075Q47YW8
 - $27  MBS=25KN  1/2" - 5/8" Rope Grab,High quality
 - Suitable for 14-16mm (approx. 1/2-5/8inch) diameter nylon rope 
