@@ -6,6 +6,8 @@ https://www.youtube.com/watch?v=8ubNXhl65pQ
 # Petzl ASAP
 
 ![image](https://user-images.githubusercontent.com/11699920/187519143-41e14609-c72b-4de8-9220-b97e56ef36fe.png)
+![image](https://user-images.githubusercontent.com/11699920/187521228-c381cf6a-9322-4ad9-b096-f67c105f453c.png)
+
 
 # Safe-Tec Duck-R back up
 
@@ -27,3 +29,4 @@ https://www.amazon.com/PETZL-Maestro-S-Descender-Yellow/dp/B0833CCW6X
 
 ![image](https://user-images.githubusercontent.com/11699920/187520513-be1881d6-5204-4416-86d0-6b0da9468245.png)
 ![image](https://user-images.githubusercontent.com/11699920/187520609-8f803610-005a-4836-961c-ef81a2e062db.png)
+![image](https://user-images.githubusercontent.com/11699920/187521019-fe5e41f7-f671-4a91-b63b-a862e91d0751.png)
