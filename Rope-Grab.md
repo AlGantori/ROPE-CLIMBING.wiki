@@ -4,6 +4,9 @@ https://www.amazon.com/dp/B08KY8M86Y
 - $32
 - Not mid-line attachable, OK for backup rope with fall arrest
 
+![image](https://user-images.githubusercontent.com/11699920/187628740-9e0b8eec-960a-4eca-b161-2d6234f1db7a.png)
+
+
 # Wild Country Ropeman 1 Ascender 
 https://www.amazon.com/dp/B008D52J30 
 - $45
