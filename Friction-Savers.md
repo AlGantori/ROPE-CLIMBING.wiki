@@ -23,6 +23,11 @@ https://www.youtube.com/watch?v=g1oPDcO2ZzQ
 
 https://www.youtube.com/watch?v=ezd7rpnyReE
 
+https://www.youtube.com/watch?v=F3sHpFJ8cuk
+
+https://www.youtube.com/watch?v=9RzDBWeBwHU
+
+
 
 # DMM Pinto Pulley Prusik
 https://www.treestuff.com/dmm-pinto-pulley-prusik/
