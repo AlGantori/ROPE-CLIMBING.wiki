@@ -1,6 +1,21 @@
 
 - None of the light (low profile) harness used for rock climbing seem to have openable buckles for waist and legs.
 
+# Black Diamond Equipment - Men's Momentum Harness - Anthracite - Large
+https://www.amazon.com/Black-Diamond-Momentum-Harness-Anthracite/dp/B081BB25N7
+- $65
+
+![image](https://user-images.githubusercontent.com/11699920/188577207-f1704763-cdd7-4497-b80a-0154c713dd02.png)
+
+
+# Black Diamond Equipment Big Gun Rock Climbing Harness
+https://www.amazon.com/Black-Diamond-Harness-Large-Tequila/dp/B001AQJNRY
+- $130
+
+![image](https://user-images.githubusercontent.com/11699920/188577812-eba5e0da-9c72-404f-bc8e-f5876b1d2931.png)
+![image](https://user-images.githubusercontent.com/11699920/188577870-273d968b-bb52-42c2-9512-cb8d12ec518f.png)
+
+
 
 # PETZL CORAX 
 https://www.amazon.com/Petzl-CORAX-Harness-Adjustable-Mountaineering/dp/B08PVYVHMJ
