@@ -7,6 +7,13 @@ https://www.amazon.com/Teufelberger-treeMOTION-Harness-Arborists-Belt/dp/B08D6XL
 ![image](https://user-images.githubusercontent.com/11699920/186089209-78fef489-f0ed-46b4-9707-6bb46938261c.png)
 
 
+# EDELRID TreeRex Triple Lock Harness Size 1
+https://www.amazon.com/dp/B08BZXPZBY
+- $500
+
+![image](https://user-images.githubusercontent.com/11699920/188569517-3b2af4ed-e966-4374-8c9d-f9ef17088188.png)
+
+
 # Notch Sentinel Saddle
 https://www.amazon.com/Notch-Black-Sentinel-Harness-Size/dp/B08SR2YWJZ
 
