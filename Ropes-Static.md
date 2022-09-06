@@ -29,6 +29,7 @@ https://www.amazon.com/dp/B07DJ6CLYW
 
 # Black Diamond 9.9 Mm Climbing Rope 
 https://www.amazon.com/dp/B01M6WXLFJ
+- $200 for 70M (210+ft)
 - Rope Type: single, UIAA Factor: 6, Weight Per Meter: 64 g (2.3 oz) and 
 - Static Elongation : 7.6%
 - Dynamic Elongation : 32%, 
