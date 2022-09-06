@@ -4,7 +4,7 @@
 
 # Hihone 7/16 Inch Polyester Rope, 200' Double Braid Polyester Rope 1100LBS Working Strength
 https://www.amazon.com/dp/B08XXPRB5G
-- $60
+- $60 for 200'
 - Polyester, Nylon
 - 7/16"
 
