@@ -90,3 +90,9 @@ https://www.amazon.com/Teufelberger-drenaLINE-Climbing-Rope-BlueOrangeYellow/dp/
 ![image](https://user-images.githubusercontent.com/11699920/187063897-9aafe589-3da8-435b-8ff1-d760ec0df915.png)
 
 
+# AOLEBA 10.5 mm Static Climbing Rope
+https://www.amazon.com/dp/B09BVF793T
+- $44
+
+![image](https://user-images.githubusercontent.com/11699920/188555617-cfc3ea5f-76cd-47c1-8450-11523baf280a.png)
+
