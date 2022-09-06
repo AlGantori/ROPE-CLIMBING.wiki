@@ -3,6 +3,9 @@
 - Static Elongation : ??
 - Dynamic Elongation : ??
 
+# Rope Coiling
+https://www.youtube.com/watch?v=E2DT-jJaW3k
+
 # EDELRID Eco Boa 9.8mm Dynamic Climbing Rope 
 https://www.amazon.com/dp/B0198PARRI
 - $190   
