@@ -27,6 +27,7 @@ https://www.youtube.com/watch?v=F3sHpFJ8cuk
 
 https://www.youtube.com/watch?v=9RzDBWeBwHU
 
+https://www.youtube.com/watch?v=DtabwHk0ClQ
 
 
 # DMM Pinto Pulley Prusik
