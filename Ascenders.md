@@ -22,6 +22,7 @@ https://www.amazon.com/Petzl-Zigzag-Descender-Arborists-D022BA00
 # Notch Rope Runner Pro
 https://www.amazon.com/dp/B08M9V3R3D
 - $300 when lowered
+- https://notchequipment.com/content/pdf/current_ifu_roperunner_pro.pdf
 
 ![image](https://user-images.githubusercontent.com/11699920/188784966-e944de84-2534-43e2-b0f9-987e165ae511.png)
 
