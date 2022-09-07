@@ -1,3 +1,7 @@
+The desired material is called 
+- UHMWPE (Ultra-high-molecular-weight polyethylene)  Dyneema and Spectra are [brands](https://en.wikipedia.org/wiki/Brand)
+https://en.wikipedia.org/wiki/Ultra-high-molecular-weight_polyethylene
+
 # Videos
 
 https://www.youtube.com/watch?v=adFwuZlXZIA
@@ -16,8 +20,7 @@ https://www.amazon.com/Forester-Foot-Arborist-Throw-Line/dp/B073XR2CB3
 https://www.amazon.com/GM-CLIMBING-Arborist-180feet-Climbing/dp/B077994W96
 - $29
 - Green, 1/16in 650lbs
-- UHMWPE (Ultra-high-molecular-weight polyethylene)  Dyneema and Spectra are [brands](https://en.wikipedia.org/wiki/Brand)
-https://en.wikipedia.org/wiki/Ultra-high-molecular-weight_polyethylene
+- UHMWPE (Ultra-high-molecular-weight polyethylene)  
 
 ![image](https://user-images.githubusercontent.com/11699920/188483454-70a3ad95-d7d8-42a2-ae3c-e7260c95c32b.png)
 
@@ -47,6 +50,12 @@ https://www.amazon.com/dp/B018BQX59W
 ![image](https://user-images.githubusercontent.com/11699920/188486349-a27dce1e-fd92-4d03-935a-29eb6a405830.png)
 ![image](https://user-images.githubusercontent.com/11699920/188486424-6c2acc51-80e2-4fea-9dd0-e849440f59a2.png)
 
+</hr>
+Budget...
 
+# Kutir Throw Weight and Line Kit with Storage Bag 11 OZ 600D Pouch, 150 Foot Polyethylene
+https://www.amazon.com/Kutir-Polyethylene-Arborists-Climbing-Throwing/dp/B07ZDHC9F4
+
+![image](https://user-images.githubusercontent.com/11699920/188779536-4ea19978-9b94-4430-90e6-8d028ce9f310.png)
 
 
