@@ -50,7 +50,7 @@ https://www.amazon.com/dp/B018BQX59W
 ![image](https://user-images.githubusercontent.com/11699920/188486349-a27dce1e-fd92-4d03-935a-29eb6a405830.png)
 ![image](https://user-images.githubusercontent.com/11699920/188486424-6c2acc51-80e2-4fea-9dd0-e849440f59a2.png)
 
-</hr>
+<hr>
 Budget...
 
 # Kutir Throw Weight and Line Kit with Storage Bag 11 OZ 600D Pouch, 150 Foot Polyethylene
