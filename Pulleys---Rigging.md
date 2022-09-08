@@ -10,3 +10,23 @@ https://www.amazon.com/Notch-Rigging-Spring-Block/dp/B08SR7TGB
 ![image](https://user-images.githubusercontent.com/11699920/189059132-fca0d940-fa3d-4ee8-a267-ab1ddd51af48.png)
 ![image](https://user-images.githubusercontent.com/11699920/189059177-5f6a0de5-cadd-4d1e-8a03-1d92813baab5.png)
 
+
+# Notch X-Rigging X-Large Beast Ring 25' Sling
+- $155
+- 98KN
+
+![image](https://user-images.githubusercontent.com/11699920/189061902-31800dca-f376-4732-b403-d705abfbd87d.png)
+![image](https://user-images.githubusercontent.com/11699920/189063078-2d894235-5f0a-4f01-98e8-b8d3945b4f03.png)
+
+
+# Notch 1/2" x 36' Tenex X-Rigging w/ Large Ring Loop
+https://www.amazon.com/Notch-X-Rigging-36-Loop-Ring/dp/B07CH6Q9FP
+- $85
+- SWL 14,000 lb
+
+![image](https://user-images.githubusercontent.com/11699920/189062437-ab1a5df1-1128-46ca-80df-8256d7930ecd.png)
+![image](https://user-images.githubusercontent.com/11699920/189062543-6931771e-7bb2-4b1c-a092-44be5a46755c.png)
+
+
+
+
