@@ -54,4 +54,14 @@ https://www.amazon.com/KAILAS-Arborist-Friction-Climbing-Retrievable/dp/B09BD14Y
 ![image](https://user-images.githubusercontent.com/11699920/187483231-22137fbf-c581-456b-9551-a176628a3080.png)
 
 
+# Notch 10' KMIII Wear Safe Adjustable Friction Saver w/Accessory Carabiner
+https://www.amazon.com/Notch-Adjustable-Friction-Accessory-Carabiner/dp/B09LVWCKT9
+- $80
+
+![image](https://user-images.githubusercontent.com/11699920/189061434-2604ca04-8079-4840-96bf-3f9bfa6b3c37.png)
+
+
+#
+
+
 
