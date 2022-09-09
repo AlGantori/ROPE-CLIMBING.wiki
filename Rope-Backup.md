@@ -1,6 +1,10 @@
 
 # VIDEOS
 https://www.youtube.com/watch?v=8ubNXhl65pQ
+#
+https://www.youtube.com/watch?v=Lgz9-PDf_hk
+
+https://www.youtube.com/watch?v=GITTiX4keNo
 
 
 # Petzl ASAP
