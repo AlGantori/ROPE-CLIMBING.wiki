@@ -1,6 +1,7 @@
 # Summary:
 - About $1 per foot, go with rated and name brand (Black Diamond, Blue Water, Pelican, ...)
 - Static for Tree Climbing
+- A static rope is meant to take a constant load and not a shock load like a dynamic rope. If you are hauling something or tree climbing SRT/DRT, a static rope is what you would need
 
 https://www.wesspur.com/rope/srs-rope-for-stationary-rope-systems.html
 
@@ -10,6 +11,7 @@ https://www.amazon.com/gp/product/B07GZLWNNY
 - $98 for 120ft no eye 
 - $104 for 150ft no eye
 
+# ???
 https://www.amazon.com/dp/B08289G9W2
 - $154 for 120 spliced-eye
 - 7/16 inch (11.7mm)
@@ -29,28 +31,7 @@ https://www.amazon.com/dp/B07DJ6CLYW
 ![image](https://user-images.githubusercontent.com/11699920/187053949-c09b4bd1-9029-4af7-acab-0a465e13d3db.png)
 
 
-# Black Diamond 9.9 Mm Climbing Rope 
-https://www.amazon.com/dp/B01M6WXLFJ
-- $200 for 70M (210+ft)
-- Rope Type: single, UIAA Factor: 6, Weight Per Meter: 64 g (2.3 oz) and 
-- Static Elongation : 7.6%
-- Dynamic Elongation : 32%, 
-- Impact Force : 8.4 kN, Sheath : Standard, Sheath Slippage : 0 and Half Mark : Yes
 
-![image](https://user-images.githubusercontent.com/11699920/187054114-38385dfc-a3bd-4c5a-8787-4baa942666eb.png)
-
-# BlueWater Ropes 9.1mm Icon Double Dry Dynamic Single Rope
-https://www.amazon.com/BlueWater-Ropes-Dynamic-Bi-Pattern-Blue/dp/B00A4NCD1M
-- $270   reduced 215
-- 9.1mm  dynamic  
-- 70m=210ft
-- Impact Force: 8.8 kN
-- UIAA Falls Held: 5
-- Static Elongation: 7.2%
-- Dynamic Elongation: 32.7% 
-- UIAA Falls Held: 5
-
-![image](https://user-images.githubusercontent.com/11699920/187054162-b053e611-eb00-483f-8ea0-84a0509e9f82.png)
 
 
 # Double Braid Polyester Arborist Rope 3/4 inch Orange
@@ -62,6 +43,7 @@ https://www.amazon.com/dp/B07KWY8255
 - 16,000 lbs max  (MBS?)
 
 ![image](https://user-images.githubusercontent.com/11699920/187054195-c085dc43-0af3-449b-a37c-f189fae6eed0.png)
+
 
 # Teufelberger Tachyon Climbing Rope - 24-Strand Polyester Rope for Tree Care
 https://www.amazon.com/Teufelberger-Tachyon-Climbing-Rope-Operations/dp/B08MBBTDPL
@@ -90,6 +72,7 @@ https://www.amazon.com/Teufelberger-DRENALINE-11-8MM-Sewn-Eye
 
 ![image](https://user-images.githubusercontent.com/11699920/187063804-45a7b089-5d30-4bdc-a0c5-9c41b97f98be.png)
 
+
 # Teufelberger drenaLINE Climbing Rope – 32-Strand Polyester Arborist Rope
 https://www.amazon.com/Teufelberger-drenaLINE-Climbing-Rope-BlueOrangeYellow/dp/B08MBCFN2Z
 - $270 for 200ft
@@ -112,4 +95,12 @@ https://www.amazon.com/dp/B09BVF793T
 - $44
 
 ![image](https://user-images.githubusercontent.com/11699920/188555617-cfc3ea5f-76cd-47c1-8450-11523baf280a.png)
+
+
+# Samson Climbing Ropes
+https://wesspur.com//rope/samson-climbing-lines.html
+
+https://wesspur.com//items/hy15-samson-hyperclimb-rope.html
+
+![image](https://user-images.githubusercontent.com/11699920/189392221-5c086be1-6739-468f-8bc4-411b2586dd5f.png)
 
