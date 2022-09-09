@@ -31,6 +31,25 @@ https://www.amazon.com/dp/B01M3TY6ZO
 ![image](https://user-images.githubusercontent.com/11699920/189279512-a0f98833-d03a-4015-96bf-942743d7ecf1.png)
 ![image](https://user-images.githubusercontent.com/11699920/189279539-7c429386-ebd0-4c22-b3f7-55e19943eda3.png)
 
+# PETZL Pro Rig Descender New 2018
+https://www.amazon.com/PETZL-Pro-Descender-2018-Yellow/dp/B0797HSW59
+- $140
+- 10-11.5mm
+- max 200kg=400lbs
+
+![image](https://user-images.githubusercontent.com/11699920/189280432-e7fc464e-9742-4d49-b7e4-fb316edceb73.png)
+
+
+# PETZL Pro Rig Descender New 2018
+https://www.amazon.com/Petzl-Rope-Descender-10-11-5mm-Small/dp/B07M6NQ1K7
+- $330
+- 10-11.5mm
+- max 200kg=400lbs
+
+![image](https://user-images.githubusercontent.com/11699920/189280724-86ff8f7f-1df8-4bbc-8d38-bcff17120802.png)
+
+![image](https://user-images.githubusercontent.com/11699920/189280309-b78cadf7-b1a1-4ab3-be57-27241171dd92.png)
+
 
 
 https://www.amazon.com/KONG-Indy-Evo-Descender-Nfpa/dp/B00HUGA2CI
