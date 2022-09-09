@@ -10,3 +10,4 @@ https://notchequipment.com
 
 https://www.cwcglobal.com/rope-cordage
 
+https://www.wesspur.com/clearance/clearance-rope.html
