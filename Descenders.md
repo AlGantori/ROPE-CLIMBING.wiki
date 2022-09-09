@@ -1,4 +1,37 @@
 
+# Mad Rock Safeguard Belay Device
+https://www.amazon.com/Mad-Rock-Safeguard-Belay-Device/dp/B07NZ2BWYQ
+- $110
+- 8.1mm to 11mm
+
+![image](https://user-images.githubusercontent.com/11699920/189279056-daf6c82a-f19c-4175-b1af-f27588546170.png)
+![image](https://user-images.githubusercontent.com/11699920/189278999-f966b738-560d-4d58-918b-99a9340d160b.png)
+
+
+# Mad Rock Lifeguard
+- $90
+- 8.9mm to 11mm
+
+![image](https://user-images.githubusercontent.com/11699920/189279234-c06bece6-114f-4dcb-8b7f-4d2e9883868e.png)
+
+
+# Petzl GRIGRI Belay Device
+https://www.amazon.com/PETZL-Petzl-Grigri-Belay-Device/dp/B07MJ89NHW
+- $72
+- 8.5-11mm
+
+![image](https://user-images.githubusercontent.com/11699920/189278664-340c715e-0e6b-46b9-9953-7eb123a796e4.png)
+
+# Petzl GRIGRI + Belay Device with Cam-Assisted Blocking and Anti-Panic Handle
+https://www.amazon.com/dp/B01M3TY6ZO
+- $140
+- 8.5-11mm
+
+![image](https://user-images.githubusercontent.com/11699920/189279512-a0f98833-d03a-4015-96bf-942743d7ecf1.png)
+![image](https://user-images.githubusercontent.com/11699920/189279539-7c429386-ebd0-4c22-b3f7-55e19943eda3.png)
+
+
+
 https://www.amazon.com/KONG-Indy-Evo-Descender-Nfpa/dp/B00HUGA2CI
 
 ![image](https://user-images.githubusercontent.com/11699920/189267742-4d79b8a2-371c-49bd-b332-a2b948f1e625.png)
