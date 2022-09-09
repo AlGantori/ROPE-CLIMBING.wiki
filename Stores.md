@@ -7,3 +7,6 @@ https://monkeybeaver.com/
 https://pelicanrope.com/
 
 https://notchequipment.com
+
+https://www.cwcglobal.com/rope-cordage
+
