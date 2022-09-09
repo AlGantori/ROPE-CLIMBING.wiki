@@ -14,26 +14,51 @@ https://www.youtube.com/watch?v=2WxXpB_aeb8
 
 # Clove Hitch (looks reversed) used in a redirect
 usages:
-- Attach your line to a fixed carabiner
-- Attach something to rope to lift
+- Attach your lifeline to a fixed carabiner
+- Attach some object (typically via a carabiner) to rope to lift
 - Pull on a existing rope (not loaded)
-- 
+- ???
 
 ![image](https://user-images.githubusercontent.com/11699920/187057162-8a2ce837-6a0f-46df-a0bc-65cb46a4753f.png)
+![image](https://user-images.githubusercontent.com/11699920/189453923-68de5204-86d2-45cc-b7d6-322f0059c3bb.png)
+![image](https://user-images.githubusercontent.com/11699920/189454088-3817aeec-816d-466e-b375-f00f4fe571e4.png)
+
+
 
 # Figure 8
 usages:
+- Make a non-cinching loop
 - Attach to harness
+
+
+# Alpine Butterfly
+usages:
+- Make a non-cinching loop
+- Blocking knot for SRT
+
+![image](https://user-images.githubusercontent.com/11699920/189454256-f77f8f7b-31f5-4e86-b78d-6d4aafc76c00.png)
+![image](https://user-images.githubusercontent.com/11699920/189454431-55a11794-410a-4171-8aa3-28fe65dfeda2.png)
+
+
 
 # Double Fisherman Knot
 usages:
 - Make a cinching loop
+- Terminate harness bridge rope
+- Terminate Flipline at the clamps
 
-# Alpine Butterfly
-usages:
-- Blocking knot for SRT
 
-# Girt Hitch
+# Girt Hitch  (combined with a figure8 loop, ...)
 usages:
-- Tie a loop around a non-open anchor on a tool or object eg. chainsaw handle, throw bag loop, ...
+- Tie a loop around a non-open anchor of a tool or object eg. chainsaw handle, throw bag loop, ...
  
+
+# Sheet Bend
+usages:
+- Attach 2 ropes end-to-end
+
+![image](https://user-images.githubusercontent.com/11699920/189454144-f2f9eec1-a0ab-42bd-8607-bb98e6dbd461.png)
+![image](https://user-images.githubusercontent.com/11699920/189454191-29ae873a-1513-4955-a967-ed20d92ddb4b.png)
+
+
+
