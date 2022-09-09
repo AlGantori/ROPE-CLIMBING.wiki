@@ -1,3 +1,5 @@
+- Describe the most useful knots, their usages and the various ways the same knot can be tied depending on the situation.
+eg. open/closed anchor, mid-line, etc...
 
 # Bowline + Yosemite finish (make it stable/life suport)
 usages:
