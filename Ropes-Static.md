@@ -74,6 +74,13 @@ https://www.amazon.com/Teufelberger-Tachyon-Climbing-Rope-Operations/dp/B08MBBTD
 
 ![image](https://user-images.githubusercontent.com/11699920/187063615-936ca3a9-95ee-474e-8b5a-ea381b09d9c4.png)
 
+https://wesspur.com//items/ta15.html
+
+![image](https://user-images.githubusercontent.com/11699920/189385003-deeac240-6765-46e1-b4d5-007bcaf4edf7.png)
+![image](https://user-images.githubusercontent.com/11699920/189385032-0d3bbe2e-1b1b-40ce-aa01-4d1f419fe063.png)
+
+
+
 
 # Teufelberger DRENALINE 11.8MM with Sewn Eye 200 ft 
 https://www.amazon.com/Teufelberger-DRENALINE-11-8MM-Sewn-Eye
@@ -90,6 +97,14 @@ https://www.amazon.com/Teufelberger-drenaLINE-Climbing-Rope-BlueOrangeYellow/dp/
 - 11.8mm (15/32”)
 
 ![image](https://user-images.githubusercontent.com/11699920/187063897-9aafe589-3da8-435b-8ff1-d760ec0df915.png)
+
+https://wesspur.com//rope/teufelberger-rope.html
+
+https://wesspur.com//items/dl15.html
+
+![image](https://user-images.githubusercontent.com/11699920/189385115-d1726c58-1b0e-464e-9cc8-b1e37409778c.png)
+![image](https://user-images.githubusercontent.com/11699920/189385702-f23bba43-45f4-4d2d-937c-f38aa05c542c.png)
+
 
 
 # AOLEBA 10.5 mm Static Climbing Rope
