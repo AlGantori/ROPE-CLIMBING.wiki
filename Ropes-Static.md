@@ -92,7 +92,7 @@ https://wesspur.com//items/dl15.html
 
 # AOLEBA 10.5 mm Static Climbing Rope
 https://www.amazon.com/dp/B09BVF793T
-- $44
+- $44 96ft  (climbing???)
 
 ![image](https://user-images.githubusercontent.com/11699920/188555617-cfc3ea5f-76cd-47c1-8450-11523baf280a.png)
 
