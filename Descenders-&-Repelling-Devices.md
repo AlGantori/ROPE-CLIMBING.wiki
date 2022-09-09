@@ -17,7 +17,8 @@ https://www.amazon.com/Mad-Rock-Safeguard-Belay-Device/dp/B07NZ2BWYQ
 
 # Petzl GRIGRI Belay Device
 https://www.amazon.com/PETZL-Petzl-Grigri-Belay-Device/dp/B07MJ89NHW
-- $72
+https://www.amazon.com/PETZL-PET_10076-PET_10076-BLUE-Grigri-Assurer/dp/B07MP53YHV
+- $72  (seen it as low as $70)
 - 8.5-11mm
 
 ![image](https://user-images.githubusercontent.com/11699920/189278664-340c715e-0e6b-46b9-9953-7eb123a796e4.png)
