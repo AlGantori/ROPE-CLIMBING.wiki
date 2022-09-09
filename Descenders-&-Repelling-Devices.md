@@ -38,17 +38,18 @@ https://www.amazon.com/PETZL-Pro-Descender-2018-Yellow/dp/B0797HSW59
 - max 200kg=400lbs
 
 ![image](https://user-images.githubusercontent.com/11699920/189280432-e7fc464e-9742-4d49-b7e4-fb316edceb73.png)
+![image](https://user-images.githubusercontent.com/11699920/189280309-b78cadf7-b1a1-4ab3-be57-27241171dd92.png)
 
 
 # PETZL Pro Rig Descender New 2018
 https://www.amazon.com/Petzl-Rope-Descender-10-11-5mm-Small/dp/B07M6NQ1K7
-- $330
+- $330  (look very similar to above, why is this version so much?)
 - 10-11.5mm
 - max 200kg=400lbs
 
 ![image](https://user-images.githubusercontent.com/11699920/189280724-86ff8f7f-1df8-4bbc-8d38-bcff17120802.png)
 
-![image](https://user-images.githubusercontent.com/11699920/189280309-b78cadf7-b1a1-4ab3-be57-27241171dd92.png)
+
 
 
 
