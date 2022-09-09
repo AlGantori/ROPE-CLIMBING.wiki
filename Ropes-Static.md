@@ -2,6 +2,8 @@
 - About $1 per foot, go with rated and name brand (Black Diamond, Blue Water, Pelican, ...)
 - Static for Tree Climbing
 
+https://www.wesspur.com/rope/srs-rope-for-stationary-rope-systems.html
+
 
 # Pelican Rope Arborist-24 7/16 inch (11.7mm)
 https://www.amazon.com/gp/product/B07GZLWNNY
