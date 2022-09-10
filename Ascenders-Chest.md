@@ -25,3 +25,13 @@ https://www.amazon.com/PETZL-Petzl-Croll-Ascender-LARGE/dp/B0797LQ496
 ![image](https://user-images.githubusercontent.com/11699920/189502678-9123a17e-674f-42ed-b3f8-25577f2fcbf7.png)
 
 
+# NewDoar Chest Ascender Shoulder Strap
+https://www.amazon.com/NewDoar-Chest-Ascender-Fixed-Shoulder/dp/B06XD6573G
+- $15
+
+![image](https://user-images.githubusercontent.com/11699920/189504347-299c9ffa-c778-4374-97a0-e8812f6602a2.png)
+![image](https://user-images.githubusercontent.com/11699920/189504359-32717fd8-1835-446c-908b-5094433a412a.png)
+
+
+
+
