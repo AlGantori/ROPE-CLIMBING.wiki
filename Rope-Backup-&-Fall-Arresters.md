@@ -9,7 +9,7 @@ https://www.youtube.com/watch?v=GITTiX4keNo
 
 # Petzl ASAP LOCK
 https://www.amazon.com/PETZL-Unisex-B071BA00-Anti-Share-Mobile/dp/B0797HHDWV
-- $
+- $340
 - allows uses of up to 250 kg in two-person rescue situations 
 
 ![image](https://user-images.githubusercontent.com/11699920/187519143-41e14609-c72b-4de8-9220-b97e56ef36fe.png)
