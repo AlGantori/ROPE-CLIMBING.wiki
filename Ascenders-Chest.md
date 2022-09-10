@@ -7,12 +7,21 @@ https://www.amazon.com/NewDoar-Climbing-Ascender-Abdominal-Vertical/dp/B07S47BWV
 ![image](https://user-images.githubusercontent.com/11699920/189473609-bc9f4156-e830-49bf-bdc9-7070c90f9f4f.png)
 ![image](https://user-images.githubusercontent.com/11699920/189473640-c3c913a6-40ae-41c8-8c8c-411f8e743dd8.png)
 ![image](https://user-images.githubusercontent.com/11699920/189473660-fbcc4509-e07b-4fa4-be5f-ab3bebe74194.png)
+![image](https://user-images.githubusercontent.com/11699920/189504390-014b0ddf-103b-487f-a360-73b92b525144.png)
+
+
+# NewDoar Chest Ascender Shoulder Strap
+https://www.amazon.com/NewDoar-Chest-Ascender-Fixed-Shoulder/dp/B06XD6573G
+- $15
+
+![image](https://user-images.githubusercontent.com/11699920/189504347-299c9ffa-c778-4374-97a0-e8812f6602a2.png)
+![image](https://user-images.githubusercontent.com/11699920/189504359-32717fd8-1835-446c-908b-5094433a412a.png)
 
 
 # Wildken Rock Climbing Chest Ascender Climbing Mountaineering Tree Arborist Climbing Rappelling Equip for 10-13mm Rope
 https://www.amazon.com/dp/B086PBW99C
-
 - $29
+
 ![image](https://user-images.githubusercontent.com/11699920/189473691-5e4667a4-242a-49d0-8aca-efe1d0d52379.png)
 ![image](https://user-images.githubusercontent.com/11699920/189473700-c9730693-e7c6-4f4c-95ef-5072b14d4549.png)
 
@@ -25,12 +34,6 @@ https://www.amazon.com/PETZL-Petzl-Croll-Ascender-LARGE/dp/B0797LQ496
 ![image](https://user-images.githubusercontent.com/11699920/189502678-9123a17e-674f-42ed-b3f8-25577f2fcbf7.png)
 
 
-# NewDoar Chest Ascender Shoulder Strap
-https://www.amazon.com/NewDoar-Chest-Ascender-Fixed-Shoulder/dp/B06XD6573G
-- $15
-
-![image](https://user-images.githubusercontent.com/11699920/189504347-299c9ffa-c778-4374-97a0-e8812f6602a2.png)
-![image](https://user-images.githubusercontent.com/11699920/189504359-32717fd8-1835-446c-908b-5094433a412a.png)
 
 
 
