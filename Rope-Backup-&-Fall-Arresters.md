@@ -7,10 +7,22 @@ https://www.youtube.com/watch?v=Lgz9-PDf_hk
 https://www.youtube.com/watch?v=GITTiX4keNo
 
 
-# Petzl ASAP
+# Petzl ASAP LOCK
+https://www.amazon.com/PETZL-Unisex-B071BA00-Anti-Share-Mobile/dp/B0797HHDWV
+- $
+- allows uses of up to 250 kg in two-person rescue situations 
 
 ![image](https://user-images.githubusercontent.com/11699920/187519143-41e14609-c72b-4de8-9220-b97e56ef36fe.png)
 ![image](https://user-images.githubusercontent.com/11699920/187521228-c381cf6a-9322-4ad9-b096-f67c105f453c.png)
+![image](https://user-images.githubusercontent.com/11699920/189500674-3d79585e-b98c-4fcb-b37b-f44bc72ca787.png)
+
+
+# Petzl ASAP
+https://www.petzl.com/US/en/Professional/Mobile-fall-arresters/ASAP
+- $
+
+![image](https://user-images.githubusercontent.com/11699920/189500666-04de1cc8-e13a-4bc8-98ff-06f3d5ee2db9.png)
+
 
 
 # Safe-Tec Duck-R back up
