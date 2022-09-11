@@ -25,8 +25,14 @@ https://www.youtube.com/watch?v=g1oPDcO2ZzQ
 Bino showing a DIY Friction Saver
 https://www.youtube.com/watch?v=ezd7rpnyReE
 
+SRT series #2
+https://youtu.be/JkR-IU1jva0?t=353
+
+Friction Savers for Tree Climbing Compared - TreeStuff.com
 https://www.youtube.com/watch?v=F3sHpFJ8cuk
 
+Friction Saver Installation from the Ground with WesSpur's Niceguydave
+(feed rope in the small ring on the ground)
 https://www.youtube.com/watch?v=9RzDBWeBwHU
 
 Super Saver
