@@ -38,6 +38,8 @@ https://www.youtube.com/watch?v=9RzDBWeBwHU
 Super Saver
 https://www.youtube.com/watch?v=DtabwHk0ClQ
 
+DRT - Double rope technique
+https://www.youtube.com/watch?v=9XO_t80xUyM
 
 # DMM Pinto Pulley Prusik
 https://www.treestuff.com/dmm-pinto-pulley-prusik/
