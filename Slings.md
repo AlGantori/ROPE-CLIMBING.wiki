@@ -15,3 +15,22 @@ https://www.amazon.com/Notch-Nylon-Loop-Runner-Blue/dp/B07D7KD81B
 - Tensile Strength: 6,519 lbs. (29 kN) 
 
 ![image](https://user-images.githubusercontent.com/11699920/187063160-72dd71fc-db65-42d1-9a0c-198ffbbbd14f.png)
+
+# wellsem 23KN Singing Rock 16mm Nylon Sling
+https://www.amazon.com/dp/B01CNCXF04
+- $13.50
+- 200 cm
+- 23KN
+
+![image](https://user-images.githubusercontent.com/11699920/189507009-b77f0048-e282-45eb-89f5-b9c719d6fee2.png)
+
+# XINDA 16mm Nylon Sling 22kN/4840lb CE UIAA Certified
+https://www.amazon.com/dp/B07SDCWPKN
+- $13.50
+- 59" = 150 cm
+- 22kN/4840lb
+
+![image](https://user-images.githubusercontent.com/11699920/189507076-f4c7c3dd-a9f3-47f6-9887-9d44e1ebba58.png)
+
+
+
