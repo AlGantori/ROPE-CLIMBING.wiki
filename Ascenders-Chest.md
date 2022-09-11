@@ -21,7 +21,7 @@ https://www.amazon.com/NewDoar-Chest-Ascender-Fixed-Shoulder/dp/B06XD6573G
 # Wildken Rock Climbing Chest Ascender Climbing Mountaineering Tree Arborist Climbing Rappelling Equip for 10-13mm Rope
 https://www.amazon.com/dp/B086PBW99C
 - $29
-
+- 
 ![image](https://user-images.githubusercontent.com/11699920/189473691-5e4667a4-242a-49d0-8aca-efe1d0d52379.png)
 ![image](https://user-images.githubusercontent.com/11699920/189473700-c9730693-e7c6-4f4c-95ef-5072b14d4549.png)
 
@@ -29,6 +29,7 @@ https://www.amazon.com/dp/B086PBW99C
 # PETZL CROLL Large
 https://www.amazon.com/PETZL-Petzl-Croll-Ascender-LARGE/dp/B0797LQ496
 - $74
+- 3.15 x 1.57 x 1.18 inches
 
 ![image](https://user-images.githubusercontent.com/11699920/189502668-8891118a-d837-46f0-bd6f-a35838dd96e4.png)
 ![image](https://user-images.githubusercontent.com/11699920/189502678-9123a17e-674f-42ed-b3f8-25577f2fcbf7.png)
