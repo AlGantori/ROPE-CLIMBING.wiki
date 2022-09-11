@@ -57,4 +57,12 @@ https://www.amazon.com/PETZL-RESCUCENDER-Openable-Cam-Loaded-Clamp/dp/B01F8JBPV0
 ![image](https://user-images.githubusercontent.com/11699920/187523469-51786444-8c2e-4515-a79e-f858af157700.png)
 
 
+# SOB Climbing Belay Device Ascender Self Locking
+
+- $18
+
+![image](https://user-images.githubusercontent.com/11699920/189506061-7910d812-3f96-4d57-89f7-956c92595301.png)
+
+![image](https://user-images.githubusercontent.com/11699920/189506047-792b51a0-8b7f-4558-82ac-2972d85a8fee.png)
+
 
