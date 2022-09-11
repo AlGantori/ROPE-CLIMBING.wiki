@@ -13,17 +13,21 @@ https://www.amazon.com/NewDoar-Climbing-Ascender-Abdominal-Vertical/dp/B07S47BWV
 # NewDoar Chest Ascender Shoulder Strap
 https://www.amazon.com/NewDoar-Chest-Ascender-Fixed-Shoulder/dp/B06XD6573G
 - $15
+- 4.57 x 3.15"
 
 ![image](https://user-images.githubusercontent.com/11699920/189504347-299c9ffa-c778-4374-97a0-e8812f6602a2.png)
 ![image](https://user-images.githubusercontent.com/11699920/189504359-32717fd8-1835-446c-908b-5094433a412a.png)
+![image](https://user-images.githubusercontent.com/11699920/189510733-8bd9dfcd-1a6d-4e46-b47c-b68a18acdd23.png)
 
 
 # Wildken Rock Climbing Chest Ascender Climbing Mountaineering Tree Arborist Climbing Rappelling Equip for 10-13mm Rope
 https://www.amazon.com/dp/B086PBW99C
 - $29
-- 
+- 4.4 x 3.1"
+
 ![image](https://user-images.githubusercontent.com/11699920/189473691-5e4667a4-242a-49d0-8aca-efe1d0d52379.png)
 ![image](https://user-images.githubusercontent.com/11699920/189473700-c9730693-e7c6-4f4c-95ef-5072b14d4549.png)
+![image](https://user-images.githubusercontent.com/11699920/189510730-a5efa216-549a-4fe5-9213-afbc40e8984e.png)
 
 
 # PETZL CROLL Large
@@ -33,6 +37,7 @@ https://www.amazon.com/PETZL-Petzl-Croll-Ascender-LARGE/dp/B0797LQ496
 
 ![image](https://user-images.githubusercontent.com/11699920/189502668-8891118a-d837-46f0-bd6f-a35838dd96e4.png)
 ![image](https://user-images.githubusercontent.com/11699920/189502678-9123a17e-674f-42ed-b3f8-25577f2fcbf7.png)
+![image](https://user-images.githubusercontent.com/11699920/189510821-806fbca6-1a01-4757-b353-e4f79f4bbd66.png)
 
 
 
