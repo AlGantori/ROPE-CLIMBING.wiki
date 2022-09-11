@@ -41,7 +41,17 @@ https://www.amazon.com/PETZL-Petzl-Croll-Ascender-LARGE/dp/B0797LQ496
 ![image](https://user-images.githubusercontent.com/11699920/189510821-806fbca6-1a01-4757-b353-e4f79f4bbd66.png)
 
 
+# EDELRID Wind-up Chest Ascender
+https://www.amazon.com/EDELRID-Wind-up-Chest-Ascender/dp/B07KY39TRC
+- $70
+
+![image](https://user-images.githubusercontent.com/11699920/189514930-68c29839-23e8-408e-9be5-754d4745b953.png)
 
 
+# Climbing Technology Unisex Chest Plus Blocker
+https://www.amazon.com/Climbing-Technology-2D640NJXPCT0STD-Chest-Ascender/dp/B077FRBQ5M
+- $67
 
+![image](https://user-images.githubusercontent.com/11699920/189514946-d7e2c749-335f-458f-be0a-f6b957bb333b.png)
+![image](https://user-images.githubusercontent.com/11699920/189514966-9f200719-83e3-4ab8-8ae4-a1e341934e80.png)
 
