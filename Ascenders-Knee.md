@@ -1,5 +1,13 @@
 
 
+# Stein CAMBO Knee Ascent System
+https://www.amazon.com/Stein-CAMBO-Knee-Ascent-System/dp/B071WML91K
+- $162
+
+![image](https://user-images.githubusercontent.com/11699920/189505960-68f6a426-1094-43a3-8798-7f75d28a97cb.png)
+
+
+
 # Climbing-Innovations-Saka-Mini-max-V2
 https://www.amazon.com/Climbing-Innovations-Saka-Mini-max-V2/dp/B083GRLDT6
 - $193  4KN
