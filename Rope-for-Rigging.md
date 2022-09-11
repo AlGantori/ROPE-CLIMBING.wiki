@@ -17,3 +17,13 @@ https://www.cwcglobal.com/double-braid-polyester-rope-7-16-in-x-600-ft-white-cwc
 - $113 for 600ft
 
 ![image](https://user-images.githubusercontent.com/11699920/189261325-8ccc6c7c-18f1-4032-bdbd-a8a65c5eb2ea.png)
+
+
+# ROPE Logic Whoopie Sling Tenex 3/4" - 16', Green
+https://www.amazon.com/ROPE-Logic-Whoopie-Sling-Tenex/dp/B072VPQN83
+- $85
+
+![image](https://user-images.githubusercontent.com/11699920/189510651-df1ccfd1-cbbf-49ca-9a79-296c4bb69053.png)
+
+
+
