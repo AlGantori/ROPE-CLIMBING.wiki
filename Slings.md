@@ -33,4 +33,10 @@ https://www.amazon.com/dp/B07SDCWPKN
 ![image](https://user-images.githubusercontent.com/11699920/189507076-f4c7c3dd-a9f3-47f6-9887-9d44e1ebba58.png)
 
 
+# KIKIGOAL 18MM Nylon Climbing Sling Runner 23KN CE2008/EN566
+https://www.amazon.com/dp/B08MQ1FDC
+- $20 for 3
+- 48" = 120 cm
+
+![image](https://user-images.githubusercontent.com/11699920/189507183-3f39520f-b332-4748-a958-f1e746dd31d4.png)
 
