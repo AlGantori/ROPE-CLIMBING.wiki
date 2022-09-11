@@ -58,11 +58,11 @@ https://www.amazon.com/PETZL-RESCUCENDER-Openable-Cam-Loaded-Clamp/dp/B01F8JBPV0
 
 
 # SOB Climbing Belay Device Ascender Self Locking
-
+https://www.amazon.com/SOB-Protection-Magnesium-Mountaineering-Operations/dp/B0978S5RZQ
 - $18
 
 ![image](https://user-images.githubusercontent.com/11699920/189506061-7910d812-3f96-4d57-89f7-956c92595301.png)
-
 ![image](https://user-images.githubusercontent.com/11699920/189506047-792b51a0-8b7f-4558-82ac-2972d85a8fee.png)
+![image](https://user-images.githubusercontent.com/11699920/189506074-43d5d34b-915a-4f8f-98de-991e75c30189.png)
 
 
