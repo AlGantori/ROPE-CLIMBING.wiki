@@ -7,6 +7,14 @@ https://www.amazon.com/Stein-CAMBO-Knee-Ascent-System/dp/B071WML91K
 ![image](https://user-images.githubusercontent.com/11699920/189505960-68f6a426-1094-43a3-8798-7f75d28a97cb.png)
 
 
+# Haas Velox w/Clip and Go Technology
+https://www.amazon.com/Haas-Velox-Clip-Go-Technology/dp/B077DMYZN
+- $189
+- clip is a retractable bungee
+- there are using a CT chest ascender
+
+![image](https://user-images.githubusercontent.com/11699920/189516449-83c86797-3aab-446a-9bf5-033d8f394d7f.png)
+
 
 # Climbing-Innovations-Saka-Mini-max-V2
 https://www.amazon.com/Climbing-Innovations-Saka-Mini-max-V2/dp/B083GRLDT6
