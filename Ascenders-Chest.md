@@ -3,22 +3,22 @@
 # NewDoar Rock Climbing Chest Ascender Abdominal for Vertical Rope Climbing CE Certified Rope Clamp for 8~13MM Rope 
 https://www.amazon.com/NewDoar-Climbing-Ascender-Abdominal-Vertical/dp/B07S47BWVQ
 - $30
+- 4.57 x 3.15"
 
 ![image](https://user-images.githubusercontent.com/11699920/189473609-bc9f4156-e830-49bf-bdc9-7070c90f9f4f.png)
 ![image](https://user-images.githubusercontent.com/11699920/189473640-c3c913a6-40ae-41c8-8c8c-411f8e743dd8.png)
 ![image](https://user-images.githubusercontent.com/11699920/189473660-fbcc4509-e07b-4fa4-be5f-ab3bebe74194.png)
 ![image](https://user-images.githubusercontent.com/11699920/189504390-014b0ddf-103b-487f-a360-73b92b525144.png)
+![image](https://user-images.githubusercontent.com/11699920/189510733-8bd9dfcd-1a6d-4e46-b47c-b68a18acdd23.png)
+![image](https://user-images.githubusercontent.com/11699920/189510841-564b448c-ecc5-495d-baa0-e980829b9839.png)
 
 
 # NewDoar Chest Ascender Shoulder Strap
 https://www.amazon.com/NewDoar-Chest-Ascender-Fixed-Shoulder/dp/B06XD6573G
 - $15
-- 4.57 x 3.15"
 
 ![image](https://user-images.githubusercontent.com/11699920/189504347-299c9ffa-c778-4374-97a0-e8812f6602a2.png)
 ![image](https://user-images.githubusercontent.com/11699920/189504359-32717fd8-1835-446c-908b-5094433a412a.png)
-![image](https://user-images.githubusercontent.com/11699920/189510733-8bd9dfcd-1a6d-4e46-b47c-b68a18acdd23.png)
-![image](https://user-images.githubusercontent.com/11699920/189510841-564b448c-ecc5-495d-baa0-e980829b9839.png)
 
 
 # Wildken Rock Climbing Chest Ascender Climbing Mountaineering Tree Arborist Climbing Rappelling Equip for 10-13mm Rope
