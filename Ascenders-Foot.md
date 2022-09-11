@@ -1,3 +1,12 @@
+
+# EDELRID Foot Cruiser Left
+https://www.amazon.com/EDELRID-Foot-Cruiser-Left/dp/B08F6C35FF
+- $80
+- 8-13mm
+![image](https://user-images.githubusercontent.com/11699920/189515501-a69590bc-e954-4502-80c1-e9a13220eb54.png)
+
+
+
 # CT Quick
 - $74   8-13mm
 https://www.amazon.com/Climbing-Technology-Quick-Ascender-Orange/dp/B00DBVHDR8 
