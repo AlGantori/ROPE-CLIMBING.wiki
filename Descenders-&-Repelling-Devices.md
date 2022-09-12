@@ -61,6 +61,8 @@ https://www.amazon.com/PETZL-Maestro-S-Descender-Yellow/dp/B0833CCW6X
 ![image](https://user-images.githubusercontent.com/11699920/187520609-8f803610-005a-4836-961c-ef81a2e062db.png)
 ![image](https://user-images.githubusercontent.com/11699920/187521019-fe5e41f7-f671-4a91-b63b-a862e91d0751.png)
 
+#
+https://www.amazon.com/PETZL-Maestro-L-Descender-Red/dp/B0833D8KTL
 
 
 # KONG Indy Evo
