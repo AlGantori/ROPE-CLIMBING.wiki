@@ -11,6 +11,7 @@ https://www.youtube.com/watch?v=GITTiX4keNo
 https://www.amazon.com/PETZL-Unisex-B071BA00-Anti-Share-Mobile/dp/B0797HHDWV
 - $340
 - allows uses of up to 250 kg in two-person rescue situations 
+- https://www.petzl.com/US/en/Professional/Mobile-fall-arresters/ASAP-LOCK
 
 ![image](https://user-images.githubusercontent.com/11699920/187519143-41e14609-c72b-4de8-9220-b97e56ef36fe.png)
 ![image](https://user-images.githubusercontent.com/11699920/187521228-c381cf6a-9322-4ad9-b096-f67c105f453c.png)
@@ -18,11 +19,21 @@ https://www.amazon.com/PETZL-Unisex-B071BA00-Anti-Share-Mobile/dp/B0797HHDWV
 
 
 # Petzl ASAP
-https://www.petzl.com/US/en/Professional/Mobile-fall-arresters/ASAP
+- https://www.petzl.com/US/en/Professional/Mobile-fall-arresters/ASAP
 - $
 
 ![image](https://user-images.githubusercontent.com/11699920/189500666-04de1cc8-e13a-4bc8-98ff-06f3d5ee2db9.png)
 
+
+# PETZL - Maestro S Descender, Yellow
+https://www.amazon.com/PETZL-Maestro-S-Descender-Yellow/dp/B0833CCW6X
+- $550
+- Handles loads up to 250 kg ~ 550 lbs
+- Rope compatibility: 10.5 to 11.5 mm diameter 
+
+![image](https://user-images.githubusercontent.com/11699920/187520513-be1881d6-5204-4416-86d0-6b0da9468245.png)
+![image](https://user-images.githubusercontent.com/11699920/187520609-8f803610-005a-4836-961c-ef81a2e062db.png)
+![image](https://user-images.githubusercontent.com/11699920/187521019-fe5e41f7-f671-4a91-b63b-a862e91d0751.png)
 
 
 # Safe-Tec Duck-R back up
@@ -37,15 +48,6 @@ https://www.amazon.com/CAMP-Safety-Gear-Goblin-Arrester/dp/B00VH1N3Q4
 ![image](https://user-images.githubusercontent.com/11699920/187520204-413c6a72-0026-4f0b-b658-65c01f8947e9.png)
 
 
-# PETZL - Maestro S Descender, Yellow
-https://www.amazon.com/PETZL-Maestro-S-Descender-Yellow/dp/B0833CCW6X
-- $550
-- Handles loads up to 250 kg ~ 550 lbs
-- Rope compatibility: 10.5 to 11.5 mm diameter 
-
-![image](https://user-images.githubusercontent.com/11699920/187520513-be1881d6-5204-4416-86d0-6b0da9468245.png)
-![image](https://user-images.githubusercontent.com/11699920/187520609-8f803610-005a-4836-961c-ef81a2e062db.png)
-![image](https://user-images.githubusercontent.com/11699920/187521019-fe5e41f7-f671-4a91-b63b-a862e91d0751.png)
 
 
 # Kong Back-Up Locking Device with Ovalone Carbon Twist Lock ANSI
