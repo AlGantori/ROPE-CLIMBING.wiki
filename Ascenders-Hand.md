@@ -4,7 +4,7 @@ https://www.amazon.com/Left-Handled-Ascender-1124-Blk/dp/B00Q78W0P2
 - https://www.petzl.com/US/en/Sport/Ascenders/ASCENSION
 - as low as $46  (51%)
 - 8 to 13 mm
-- 8-9mm 100KG  
+- 8-10mm 100KG  
 - 10-13mm 140KG
 
 ![image](https://user-images.githubusercontent.com/11699920/189587241-3ae2e2be-5c89-436a-9445-652c3e6cbbc8.png)
