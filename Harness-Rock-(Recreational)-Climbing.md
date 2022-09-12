@@ -34,3 +34,11 @@ https://www.amazon.com/PETZL-ADJAMA-Climbing-Harness-Large/dp/B08PVXHX35
 ![image](https://user-images.githubusercontent.com/11699920/187609382-0fe1eab8-1c47-4da3-b610-ca30db1d14c6.png)
 ![image](https://user-images.githubusercontent.com/11699920/187609420-57ae3d9b-4e2b-43eb-9910-1b576ed8b5a7.png)
 
+
+# Petzl ALTITUDE Harness - Lightweight, Compact Mountaineering and Ski Touring Harness
+https://www.amazon.com/PETZL-Altitude-Ultralight-Harness-2020/dp/B083G9SWN9
+- $90
+- Easy to Take On / Off
+
+![image](https://user-images.githubusercontent.com/11699920/189722646-4bbf803c-64d3-446c-a612-1f07feacca31.png)
+![image](https://user-images.githubusercontent.com/11699920/189722800-237759b3-b656-452e-a986-94aacdc28391.png)
