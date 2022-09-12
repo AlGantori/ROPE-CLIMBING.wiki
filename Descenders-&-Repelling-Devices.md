@@ -54,7 +54,8 @@ https://www.amazon.com/Petzl-Rope-Descender-10-11-5mm-Small/dp/B07M6NQ1K7
 https://www.amazon.com/PETZL-Maestro-S-Descender-Yellow/dp/B0833CCW6X
 - $550
 - Handles loads up to 250 kg ~ 550 lbs
-- Rope compatibility: 10.5 to 11.5 mm diameter 
+- Rope compatibility: 10.5 to 11.5 mm diameter  :(
+- https://www.petzl.com/US/en/Professional/Descenders/MAESTRO-S
 
 ![image](https://user-images.githubusercontent.com/11699920/187520513-be1881d6-5204-4416-86d0-6b0da9468245.png)
 ![image](https://user-images.githubusercontent.com/11699920/187520609-8f803610-005a-4836-961c-ef81a2e062db.png)
