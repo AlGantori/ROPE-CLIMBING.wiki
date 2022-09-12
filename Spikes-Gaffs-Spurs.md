@@ -4,3 +4,12 @@ https://www.youtube.com/watch?v=ONXtRj760-g
 
 Glorious unboxing 🥾Loggers boots. Nicks Boots surprised me
 https://www.youtube.com/watch?v=OAb_TsjI4kU
+
+
+# Notch Gecko Steel Climbers w/Pole Gaffs
+https://www.amazon.com/dp/B07Y25H581
+- $263
+
+![image](https://user-images.githubusercontent.com/11699920/189719780-df11cce0-21aa-4cb3-b2f2-9640256e974e.png)
+![image](https://user-images.githubusercontent.com/11699920/189719838-c69657b0-2394-493a-87ea-983af701ebbc.png)
+
