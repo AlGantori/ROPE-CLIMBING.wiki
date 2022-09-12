@@ -33,7 +33,8 @@ https://www.amazon.com/Wildken-Climbing-Ascender-Mountaineering-Rappelling/dp/B0
 
 # GM-CLIMBING-Adjustable-Ascending-Carabiner
 https://www.amazon.com/GM-CLIMBING-Adjustable-Ascending-Carabiner/dp/B099RB41ZX/
-- $30  330lbs
+- $30  
+- 330lbs  WL???
 
 ![image](https://user-images.githubusercontent.com/11699920/186909256-5d4b91a1-d8e0-4605-80f6-861cbddb7208.png)
 ![image](https://user-images.githubusercontent.com/11699920/189495821-236a8330-d85f-48b0-ba72-2d3738951046.png)
