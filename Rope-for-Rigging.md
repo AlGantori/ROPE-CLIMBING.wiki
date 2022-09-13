@@ -27,3 +27,9 @@ https://www.amazon.com/ROPE-Logic-Whoopie-Sling-Tenex/dp/B072VPQN83
 
 
 
+# ROPE Logic Eye Sling Tenex Rope, Green, 3/4 x 16'
+https://www.amazon.com/ROPE-Logic-Sling-Tenex-Green/dp/B072VP8YK8
+- $57
+
+![image](https://user-images.githubusercontent.com/11699920/189815165-d5d50291-cbcf-4031-a6ad-639ecb1c4186.png)
+
