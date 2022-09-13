@@ -62,3 +62,7 @@ usages:
 
 
 
+https://www.youtube.com/shorts/v9kS_LV6Ba4
+
+https://www.youtube.com/shorts/y05OMg5nYiU
+
