@@ -1,7 +1,7 @@
 
 #
 https://www.amazon.com/Notch-Equipment-SRS-Chest-Harness/dp/B08PV622T7
-$32
+- $32
 
 ![image](https://user-images.githubusercontent.com/11699920/189503633-16ee855b-53d5-441a-b169-668f8d695a29.png)
 ![image](https://user-images.githubusercontent.com/11699920/189503645-772fc8f1-f117-4ad9-a41b-9acc2873706b.png)
