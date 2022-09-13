@@ -61,3 +61,14 @@ https://www.amazon.com/Kutir-Polyethylene-Arborists-Climbing-Throwing/dp/B07ZDHC
 ![image](https://user-images.githubusercontent.com/11699920/188779536-4ea19978-9b94-4430-90e6-8d028ce9f310.png)
 
 
+
+# Teufelberger Dynaglide Arborist Throwline – Dyneema Utility Line for Arborists
+https://www.amazon.com/Teufelberger-DynaGlide-Arborist-Throwline-Hi-Visibility/dp/B08LNZYDKD
+- $56
+- 1.8 mm
+
+![image](https://user-images.githubusercontent.com/11699920/189815467-469c27a5-c043-484f-b8a1-c4a2d141a2e6.png)
+![image](https://user-images.githubusercontent.com/11699920/189815554-0eff3677-6ae3-4518-bcfe-2d7e704d7e04.png)
+
+
+
