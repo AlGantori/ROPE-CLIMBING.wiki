@@ -22,6 +22,7 @@ https://www.amazon.com/VEVOR-Positioning-inch-Rope-Adjustable/dp/B09BZLMS8P
 https://www.amazon.com/dp/B09DBR9XSB/ref=cm_sw_r_awdo_D5HZFM115PFE7N23VPHT_0
 - $54
 - 1/2 x 6ft
+- 11mm HTP (one of the most durable static ropes available)
 
 ![image](https://user-images.githubusercontent.com/11699920/190068248-c17ca4c6-c2e8-41cc-8479-ea7cb2d5d411.png)
 
