@@ -6,7 +6,7 @@
 https://www.wesspur.com/rope/srs-rope-for-stationary-rope-systems.html
 
 
-# Pelican Rope Arborist-24 7/16 inch (11.7mm)
+# Pelican Rope Arborist-24 7/16 inch (11.1125 mm)
 https://www.amazon.com/gp/product/B07GZLWNNY
 - $98 for 120ft no eye 
 - $104 for 150ft no eye
