@@ -3,6 +3,8 @@
 https://www.amazon.com/EDELRID-Foot-Cruiser-Left/dp/B08F6C35FF
 - $80
 - 8-13mm
+- https://www.youtube.com/watch?v=jAXR_KAUJtk
+
 ![image](https://user-images.githubusercontent.com/11699920/189515501-a69590bc-e954-4502-80c1-e9a13220eb54.png)
 
 
@@ -18,10 +20,12 @@ https://www.amazon.com/Climbing-Technology-Quick-Ascender-Orange/dp/B00DBVHDR8
 https://www.amazon.com/dp/B07NF9RNYS
 ![image](https://user-images.githubusercontent.com/11699920/186086742-42beabff-27ae-4b0d-b91e-a22aafe5089f.png)
 
+
 # ???
 - $34
 https://www.amazon.com/dp/B06XHCQ2DW
 ![image](https://user-images.githubusercontent.com/11699920/186904617-251ad856-36ed-425d-b832-3b2b383d6794.png)
+
 
 # ???
 - $83  
@@ -32,12 +36,15 @@ https://www.amazon.com/dp/B07H2W54Q7
 ![image](https://user-images.githubusercontent.com/11699920/186902891-c3809408-72da-4480-bbe1-57c93d86b13a.png)
 ![image](https://user-images.githubusercontent.com/11699920/186903658-45118f0b-80fd-472f-ada8-4e5c85e486a0.png)
 
+
 # Camp Turbofoot 
+https://www.amazon.com/CAMP-USA-Inc-Turbo-Foot/dp/B00S11XL3S
 - $80
 - 8 to 13 mm
 - Can be rigged as a locking pulley for light hauling (max load 50 kg, 110 lbs)
-https://www.amazon.com/CAMP-USA-Inc-Turbo-Foot/dp/B00S11XL3S
+
 ![image](https://user-images.githubusercontent.com/11699920/187013674-6ce61db5-2ab9-4520-a252-83e9293639d2.png)
+
 
 # ISC Stryder
 - %85
