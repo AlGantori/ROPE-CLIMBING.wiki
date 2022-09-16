@@ -33,7 +33,7 @@ https://www.amazon.com/dp/B01M3TY6ZO
 
 # PETZL Pro Rig Descender New 2018
 https://www.amazon.com/PETZL-Pro-Descender-2018-Yellow/dp/B0797HSW59
-- $140
+- $140  (as low as 122)
 - 10-11.5mm
 - max 200kg=400lbs
 
@@ -41,11 +41,11 @@ https://www.amazon.com/PETZL-Pro-Descender-2018-Yellow/dp/B0797HSW59
 ![image](https://user-images.githubusercontent.com/11699920/189280309-b78cadf7-b1a1-4ab3-be57-27241171dd92.png)
 
 
-# PETZL Pro Rig Descender New 2018
+# Petzl I'd Rope Descender 10-11.5mm Small NFPA ANSI
 https://www.amazon.com/Petzl-Rope-Descender-10-11-5mm-Small/dp/B07M6NQ1K7
-- $330  (look very similar to above, why is this version so much?)
+- $330  (look very similar to above, why is this version so much? the above is for Rig)
 - 10-11.5mm
-- max 200kg=400lbs
+- max 250kg=500lbs
 
 ![image](https://user-images.githubusercontent.com/11699920/189280724-86ff8f7f-1df8-4bbc-8d38-bcff17120802.png)
 
@@ -53,6 +53,8 @@ https://www.amazon.com/Petzl-Rope-Descender-10-11-5mm-Small/dp/B07M6NQ1K7
 # PETZL Unisex_Adult D020AA00 I'd S Descender, Solid, Einheitsgröße
 https://www.amazon.com/PETZL-Descender-Belay-Device-Yellow/dp/B07NCMGK45
 - $166
+- 10-11.5mm
+- max 250kg=500lbs
 - UK imports???
 
 ![image](https://user-images.githubusercontent.com/11699920/190821107-3ee53f94-de22-491f-9ea1-03b2c8deab56.png)
