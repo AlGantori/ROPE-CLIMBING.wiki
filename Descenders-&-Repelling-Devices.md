@@ -50,6 +50,16 @@ https://www.amazon.com/Petzl-Rope-Descender-10-11-5mm-Small/dp/B07M6NQ1K7
 ![image](https://user-images.githubusercontent.com/11699920/189280724-86ff8f7f-1df8-4bbc-8d38-bcff17120802.png)
 
 
+# PETZL Unisex_Adult D020AA00 I'd S Descender, Solid, Einheitsgröße
+https://www.amazon.com/PETZL-Descender-Belay-Device-Yellow/dp/B07NCMGK45
+- $166
+- UK imports???
+
+![image](https://user-images.githubusercontent.com/11699920/190821107-3ee53f94-de22-491f-9ea1-03b2c8deab56.png)
+
+
+
+
 # PETZL - Maestro S Descender, Yellow
 https://www.amazon.com/PETZL-Maestro-S-Descender-Yellow/dp/B0833CCW6X
 - $550
