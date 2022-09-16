@@ -1,4 +1,10 @@
 
+# Elderid Hand Ascender
+
+- https://www.youtube.com/watch?v=r67vt2PFTds
+???
+
+
 # Left Handled Ascender, 1124 lb, Blk/YLW
 https://www.amazon.com/Left-Handled-Ascender-1124-Blk/dp/B00Q78W0P2
 - https://www.petzl.com/US/en/Sport/Ascenders/ASCENSION
