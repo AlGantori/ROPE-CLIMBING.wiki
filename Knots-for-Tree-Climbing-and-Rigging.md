@@ -66,3 +66,17 @@ https://www.youtube.com/shorts/v9kS_LV6Ba4
 
 https://www.youtube.com/shorts/y05OMg5nYiU
 
+
+
+Figure 8  at 0:24
+Fisherman Termination 3:30
+Anchor Bend at 450
+Fisherman Stopper Knot at 1035
+
+https://www.youtube.com/watch?v=SCa8ybmijq0
+
+Sheep End at 3:00
+Bowline on a bight at 5:50
+Triple Bowline at 8:00
+
+https://www.youtube.com/watch?v=6roJNdPHw2M
