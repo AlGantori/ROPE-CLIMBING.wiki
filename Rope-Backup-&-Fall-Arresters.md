@@ -1,10 +1,22 @@
 
 # VIDEOS
+
+## The Rope Access Backup - The Rope Access Gear Explained Series
 https://www.youtube.com/watch?v=8ubNXhl65pQ
-#
+
+![image](https://user-images.githubusercontent.com/11699920/190839274-a72dfce6-d910-4804-a05f-c3b71bf0efe1.png)
+
+## ??
 https://www.youtube.com/watch?v=Lgz9-PDf_hk
 
+##
 https://www.youtube.com/watch?v=GITTiX4keNo
+
+# How To Ascend & Descend - Rope Access Refreshers
+https://www.youtube.com/watch?v=ofeZPSTpOiE
+
+![image](https://user-images.githubusercontent.com/11699920/190839242-255a0c6b-cd6a-426b-824e-f17921f6c08e.png)
+
 
 
 # Petzl ASAP LOCK
