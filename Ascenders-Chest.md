@@ -1,4 +1,10 @@
 
+# TAZ LOV2 fall arrest and descender
+
+- https://canequipmentsales.com/product/taz-lov2-fall-arrest-and-descender/
+
+![image](https://user-images.githubusercontent.com/11699920/190843142-6970b133-7d35-484e-99a5-bbd540e58cc5.png)
+
 
 # NewDoar Rock Climbing Chest Ascender Abdominal for Vertical Rope Climbing CE Certified Rope Clamp for 8~13MM Rope 
 https://www.amazon.com/NewDoar-Climbing-Ascender-Abdominal-Vertical/dp/B07S47BWVQ
