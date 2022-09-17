@@ -12,11 +12,18 @@ https://www.youtube.com/watch?v=Lgz9-PDf_hk
 ##
 https://www.youtube.com/watch?v=GITTiX4keNo
 
+
 # How To Ascend & Descend - Rope Access Refreshers
 https://www.youtube.com/watch?v=ofeZPSTpOiE
 
 ![image](https://user-images.githubusercontent.com/11699920/190839242-255a0c6b-cd6a-426b-824e-f17921f6c08e.png)
 
+
+# TAZ LOV2 fall arrest and descender
+
+- https://canequipmentsales.com/product/taz-lov2-fall-arrest-and-descender/
+
+![image](https://user-images.githubusercontent.com/11699920/190843083-696b5a11-e77c-4926-8807-3a8ca15caea9.png)
 
 
 # Petzl ASAP LOCK
