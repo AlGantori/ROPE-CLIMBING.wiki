@@ -79,3 +79,9 @@ https://www.amazon.com/dp/B08S92HVLQ
 ![image](https://user-images.githubusercontent.com/11699920/189143104-7d3e5315-57d8-42e3-b5eb-3f1b21e383d8.png)
 ![image](https://user-images.githubusercontent.com/11699920/189143360-a04bbe17-c760-432b-b7b5-4d61b1de2a7b.png)
 
+# Rock Exotica Twist-Lock gate
+https://www.amazon.com/Rock-Exotica-Pirate-Locking-Carabiner/dp/B001KIR8GK
+- $25
+
+![image](https://user-images.githubusercontent.com/11699920/190918960-488efe0c-6b0a-4799-92fa-9b93884f8047.png)
+
