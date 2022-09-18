@@ -52,3 +52,19 @@ https://www.amazon.com/Adjustable-Climbing-Ascender-Mountaineering-Expedition/dp
 - Size : 80 cm-133 cm / 31.5-52.4 inch
 
 ![image](https://user-images.githubusercontent.com/11699920/186906475-7d0506de-9a3e-4297-a025-a51e10443c8c.png)
+
+
+# Petzl - Knee Ascent System W/Croll L, Lower Strap: Loop
+https://www.amazon.com/PETZL-Knee-Ascent-Foot-D022DA00/dp/B07NCMTBYS
+- $200
+
+![image](https://user-images.githubusercontent.com/11699920/190916920-c55045a8-3bcb-49cc-9cbd-acdce5721d5c.png)
+![image](https://user-images.githubusercontent.com/11699920/190916972-3f079245-3048-4119-b3d0-d539be6512e1.png)
+
+# Petzl - Knee Ascent System with Foot Clip
+https://www.amazon.com/PETZL-Knee-Ascent-Clip-Foot/dp/B07NCMVWHK
+- $180
+
+![image](https://user-images.githubusercontent.com/11699920/190917153-706fab7a-4e58-48ed-8ae1-9b2704af2886.png)
+
+
