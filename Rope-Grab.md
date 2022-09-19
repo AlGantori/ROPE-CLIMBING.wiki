@@ -61,6 +61,8 @@ https://www.amazon.com/PETZL-RESCUCENDER-Openable-Cam-Loaded-Clamp/dp/B01F8JBPV0
 - Simple to use and ergonomic, the RESCUCENDER is an openable cam-loaded rope clamp designed for use in haul systems as a tractor or progress capture device
 
 ![image](https://user-images.githubusercontent.com/11699920/187523469-51786444-8c2e-4515-a79e-f858af157700.png)
+![image](https://user-images.githubusercontent.com/11699920/190950358-9a15d089-3998-447b-808b-b1c5908612a5.png)
+
 
 
 # SOB Climbing Belay Device Ascender Self Locking
