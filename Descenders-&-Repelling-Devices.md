@@ -15,6 +15,16 @@ https://www.amazon.com/Mad-Rock-Safeguard-Belay-Device/dp/B07NZ2BWYQ
 ![image](https://user-images.githubusercontent.com/11699920/189279234-c06bece6-114f-4dcb-8b7f-4d2e9883868e.png)
 
 
+# Petzl Grigri Belay Device Turquoise
+https://www.amazon.com/dp/B00Q78WFKC
+- $121
+
+![image](https://user-images.githubusercontent.com/11699920/190951054-d099a8fa-3e2a-403d-802b-2f17ad1b47c7.png)
+![image](https://user-images.githubusercontent.com/11699920/190951074-303e274b-7ab7-40ce-ab27-ec08b926bd80.png)
+
+
+
+
 # Petzl GRIGRI Belay Device
 https://www.amazon.com/PETZL-Petzl-Grigri-Belay-Device/dp/B07MJ89NHW
 https://www.amazon.com/PETZL-PET_10076-PET_10076-BLUE-Grigri-Assurer/dp/B07MP53YHV
@@ -23,6 +33,7 @@ https://www.amazon.com/PETZL-PET_10076-PET_10076-BLUE-Grigri-Assurer/dp/B07MP53Y
 
 ![image](https://user-images.githubusercontent.com/11699920/189278664-340c715e-0e6b-46b9-9953-7eb123a796e4.png)
 
+
 # Petzl GRIGRI + Belay Device with Cam-Assisted Blocking and Anti-Panic Handle
 https://www.amazon.com/dp/B01M3TY6ZO
 - $140
@@ -30,6 +41,7 @@ https://www.amazon.com/dp/B01M3TY6ZO
 
 ![image](https://user-images.githubusercontent.com/11699920/189279512-a0f98833-d03a-4015-96bf-942743d7ecf1.png)
 ![image](https://user-images.githubusercontent.com/11699920/189279539-7c429386-ebd0-4c22-b3f7-55e19943eda3.png)
+
 
 # PETZL Pro Rig Descender New 2018
 https://www.amazon.com/PETZL-Pro-Descender-2018-Yellow/dp/B0797HSW59
