@@ -56,6 +56,9 @@ https://www.amazon.com/dp/B072FQB9G6
 # Petzl B50A RESCUCENDER Openable Cam-Loaded Rope Clamp
 https://www.amazon.com/PETZL-RESCUCENDER-Openable-Cam-Loaded-Clamp/dp/B01F8JBPV0
 - $99
+- CE EN 567 for use with 9 to 13 mm rope 
+- https://www.petzl.com/US/en/Professional/Rope-clamps/RESCUCENDER
+- Simple to use and ergonomic, the RESCUCENDER is an openable cam-loaded rope clamp designed for use in haul systems as a tractor or progress capture device
 
 ![image](https://user-images.githubusercontent.com/11699920/187523469-51786444-8c2e-4515-a79e-f858af157700.png)
 
