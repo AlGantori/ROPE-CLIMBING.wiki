@@ -7,14 +7,17 @@ https://www.amazon.com/GM-CLIMBING-Runner-48inch-Fluorescent/dp/B09VP5KPYN
 ![image](https://user-images.githubusercontent.com/11699920/187060391-fe2374fe-854f-45ad-925f-ed4f7dd7848f.png)
 
 
-# Notch
+# Notch Tubular Nylon Loop Runners
 https://www.amazon.com/Notch-Nylon-Loop-Runner-Blue/dp/B07D7KD81B
-- $18 for 48in 
-- $20 for 60in 
-- 1"
+- $18 for 48in Red
+- $20 for 60in Green
+- 1" tubular Nylon
 - Tensile Strength: 6,519 lbs. (29 kN) 
 
 ![image](https://user-images.githubusercontent.com/11699920/187063160-72dd71fc-db65-42d1-9a0c-198ffbbbd14f.png)
+![image](https://user-images.githubusercontent.com/11699920/190951674-d12e7eab-4d4f-4672-9fef-8e0e83886d52.png)
+
+
 
 # wellsem 23KN Singing Rock 16mm Nylon Sling
 https://www.amazon.com/dp/B01CNCXF04
