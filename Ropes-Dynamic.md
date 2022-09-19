@@ -42,3 +42,10 @@ https://www.amazon.com/dp/B0198PARRI
 ![image](https://user-images.githubusercontent.com/11699920/187054021-1c2e23e5-47ca-439d-ac97-a7d170c8732a.png)
 
 
+# PETZL Mambo 10.1 Mm Rope
+https://www.amazon.com/PETZL-Mambo-10-1mm-Climbing-Turquoise/dp/B08PW16GBQ
+
+![image](https://user-images.githubusercontent.com/11699920/190938004-33f0f0e1-ef4f-4161-8502-b3e9f222a848.png)
+
+
+
