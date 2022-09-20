@@ -76,3 +76,14 @@ https://www.amazon.com/SOB-Protection-Magnesium-Mountaineering-Operations/dp/B09
 ![image](https://user-images.githubusercontent.com/11699920/189506074-43d5d34b-915a-4f8f-98de-991e75c30189.png)
 
 
+# SEPEAK 15kN Detachable Rope Grab Ascender
+https://www.amazon.com/dp/B09WQTKQ9P
+- $32.99
+- Max Strength: 15kN/ 3372 lbs
+
+![image](https://user-images.githubusercontent.com/11699920/191279635-fde19e8c-8b6b-4d23-b962-9a40138fbb1c.png)
+![image](https://user-images.githubusercontent.com/11699920/191279964-e67fcda9-9f84-4ae2-aeb5-381ac1b68dcd.png)
+![image](https://user-images.githubusercontent.com/11699920/191280073-bc57f910-bd3f-4793-bb54-7f30a6e22955.png)
+![image](https://user-images.githubusercontent.com/11699920/191280110-d59eec5b-e3da-4d9e-883a-8273705107eb.png)
+
+
