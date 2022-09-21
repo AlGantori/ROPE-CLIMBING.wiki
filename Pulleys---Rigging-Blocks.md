@@ -1,4 +1,11 @@
 
+# VIDEOS
+
+### Controlled speedline / slideline | Arborist rigging systems
+https://www.youtube.com/watch?v=By2HQqxKZJ8
+
+
+
 # Notch 3/4" Rigging Spring Block
 https://www.amazon.com/Notch-Rigging-Spring-Block/dp/B08SR7TGB
 - $250
