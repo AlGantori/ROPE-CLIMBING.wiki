@@ -43,3 +43,12 @@ https://www.amazon.com/dp/B08MQ1FDC
 
 ![image](https://user-images.githubusercontent.com/11699920/189507183-3f39520f-b332-4748-a958-f1e746dd31d4.png)
 
+
+# Speed-line 10 or 20 sling kits
+https://monkeybeaver.com/product/monkey-beaver-speed-line-kit-2/
+- Used in speed line rigging...
+10 slings and carabiner kit for $275 20 for $500
+
+![image](https://user-images.githubusercontent.com/11699920/191669225-c4118018-466d-4c32-be00-1d3505c1ed7e.png)
+![image](https://user-images.githubusercontent.com/11699920/191669240-53955726-07c0-421a-bda1-fc66c70feca1.png)
+
