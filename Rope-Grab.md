@@ -11,7 +11,11 @@ https://www.amazon.com/dp/B08KY8M86Y
 https://www.amazon.com/dp/B008D52J30 
 - $45
 - 10-13mm
-
+- https://www.wildcountry.com/en-us/ropeman-1-40-rope1_0000?number=40-ROPE1_0000000002
+- > 10mm
+- 3 Sigma rated
+- CE EN567
+- UIAA 126
 
 ![image](https://user-images.githubusercontent.com/11699920/186902136-03564300-267d-4ad7-bc57-822c8e6196c8.png)
 ![image](https://user-images.githubusercontent.com/11699920/186902193-81aea761-f95a-45a8-9975-18b2eea406a5.png)
