@@ -1,3 +1,8 @@
+# VIDEOS
+
+## Two Jumars...
+https://www.youtube.com/watch?v=fcyxjf4Ww6Q
+
 
 # Elderid Hand Ascender
 
