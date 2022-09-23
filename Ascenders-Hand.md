@@ -3,6 +3,11 @@
 ## Two Jumars...
 https://www.youtube.com/watch?v=fcyxjf4Ww6Q
 
+## How to Ascend a Fixed Line
+https://www.youtube.com/watch?v=ZfIs4YoNY3M
+
+## How to Ascend a Rope  (2 hand ascender, or grigri + 1 hand ascender)
+https://www.youtube.com/watch?v=uFagzKDp2c0
 
 # Elderid Hand Ascender
 
