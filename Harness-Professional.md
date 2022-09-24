@@ -7,6 +7,9 @@ https://www.amazon.com/PETZL-Sequoia-Harness-Black-Yellow/dp/B07NCMF1YS
 ![image](https://user-images.githubusercontent.com/11699920/189502233-8e0217c1-727d-4dbd-8ce5-400a7fbc7692.png)
 ![image](https://user-images.githubusercontent.com/11699920/189502440-82e6d528-c71f-4738-ae41-5d13dcebe897.png)
 ![image](https://user-images.githubusercontent.com/11699920/189502311-1f0aa5ba-03aa-488e-8c20-809869e0f655.png)
+![image](https://user-images.githubusercontent.com/11699920/192107935-495b9dd2-7cfc-4059-9920-771e21eeb2ff.png)
+![image](https://user-images.githubusercontent.com/11699920/192107939-c3929681-e101-4631-90dc-d5c0e256631e.png)
+![image](https://user-images.githubusercontent.com/11699920/192107947-330916da-7570-464e-b0c8-df093ee96614.png)
 
 
 # PETZL - Sequoia (rope bridge)
@@ -15,9 +18,6 @@ https://www.amazon.com/PETZL-Sequoia-Tree-Care-Harness/dp/B00GBAN1IQ
 - https://www.petzl.com/US/en/Professional/Harnesses/SEQUOIA
 
 ![image](https://user-images.githubusercontent.com/11699920/189502388-6dde4186-ea14-4163-ab2c-87b29ee63c41.png)
-![image](https://user-images.githubusercontent.com/11699920/192107935-495b9dd2-7cfc-4059-9920-771e21eeb2ff.png)
-![image](https://user-images.githubusercontent.com/11699920/192107939-c3929681-e101-4631-90dc-d5c0e256631e.png)
-![image](https://user-images.githubusercontent.com/11699920/192107947-330916da-7570-464e-b0c8-df093ee96614.png)
 
 
 
