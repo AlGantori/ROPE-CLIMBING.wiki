@@ -7,6 +7,7 @@ https://www.amazon.com/dp/B08KY8M86Y
 ![image](https://user-images.githubusercontent.com/11699920/187628740-9e0b8eec-960a-4eca-b161-2d6234f1db7a.png)
 
 
+
 # Wild Country Ropeman 1 Ascender 
 https://www.amazon.com/dp/B008D52J30 
 - $45
@@ -22,6 +23,7 @@ https://www.amazon.com/dp/B008D52J30
 ![image](https://user-images.githubusercontent.com/11699920/189506208-3aa602f8-3a11-4b85-94d8-057ff309f9fa.png)
 
 
+
 # Lanyarco 25KN Heavy Duty Outdoor Rock Climbing Tree Arborist 1/2" - 5/8" Rope Grab Ascender Rigger Mountaineering Fall Protection Gear
 https://www.amazon.com/dp/B075Q47YW8
 - $27  MBS=25KN  1/2" - 5/8" Rope Grab,High quality
@@ -32,6 +34,7 @@ https://www.amazon.com/dp/B075Q47YW8
 ![image](https://user-images.githubusercontent.com/11699920/187009957-96cc91ac-eb60-41d7-961b-8cac88878952.png)
 
 
+
 # Rock Exotica rockGrab Rope Grab
 https://www.amazon.com/Rock-Exotica-rockGrab-Rope-Grab/dp/B00AFCJV5I
 - $82
@@ -40,11 +43,13 @@ https://www.amazon.com/Rock-Exotica-rockGrab-Rope-Grab/dp/B00AFCJV5I
 ![image](https://user-images.githubusercontent.com/11699920/187079936-222367e5-906e-4ea0-97b7-73b549de85b8.png)
 
 
+
 # ProClimb Better Grab Rope Grab (Removable) / Flipline Brake Adjuster | Removable Cam, Fixed Bolt & Nut | For Climbing, Fall Protection, Rescue - OSHA/ANSI Compliant | Rope Sizes 7/16" - 5/8"
 https://www.amazon.com/dp/B07TDN8RHW
 - $52
 
 ![image](https://user-images.githubusercontent.com/11699920/187080020-51b50188-3fe6-47e7-ad5f-7be0834fb817.png)
+
 
 
 # Mini ProClimb Rope Grab / Flipline Adjuster | Removable Cam
@@ -55,6 +60,7 @@ https://www.amazon.com/dp/B072FQB9G6
 ![image](https://user-images.githubusercontent.com/11699920/187080256-dbef5ac7-4820-4e89-93db-98b4bd1148a9.png)
 ![image](https://user-images.githubusercontent.com/11699920/187080280-58a987df-b55f-4983-8f87-d32bb4373c02.png)
 ![image](https://user-images.githubusercontent.com/11699920/187080324-7332515d-0b62-4c76-b851-89072a8438e8.png)
+
 
 
 # Petzl B50A RESCUCENDER Openable Cam-Loaded Rope Clamp
@@ -80,6 +86,7 @@ https://www.amazon.com/SOB-Protection-Magnesium-Mountaineering-Operations/dp/B09
 ![image](https://user-images.githubusercontent.com/11699920/189506074-43d5d34b-915a-4f8f-98de-991e75c30189.png)
 
 
+
 # SEPEAK 15kN Detachable Rope Grab Ascender
 https://www.amazon.com/dp/B09WQTKQ9P
 - $32.99
@@ -94,3 +101,11 @@ https://www.amazon.com/dp/B09WQTKQ9P
 # (OLD) PETZL microcender
 
 ![image](https://user-images.githubusercontent.com/11699920/191440674-e8ed447d-012a-4822-9a1b-8815f5c160d8.png)
+
+
+
+# PETZL Micro Traxion Pulley
+https://www.amazon.com/PETZL-Traxion-Ultralight-Progress-Capture/dp/B0078FWCJW
+- low $63
+
+![image](https://user-images.githubusercontent.com/11699920/192103038-4b7ff66f-da92-441f-88d6-108492fbf504.png)
