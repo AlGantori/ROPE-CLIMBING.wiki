@@ -111,3 +111,8 @@ https://wesspur.com//items/hy15-samson-hyperclimb-rope.html
 
 ![image](https://user-images.githubusercontent.com/11699920/189392221-5c086be1-6739-468f-8bc4-411b2586dd5f.png)
 
+
+# AlpenGlobal Nylon Static Climbing Rope - 11MM x 50M
+https://www.amazon.com/AlpenGlobal-Nylon-Static-Climbing-Rope/dp/B09PVS7ZX4
+
+![image](https://user-images.githubusercontent.com/11699920/192102493-fa2e5542-a4f6-4056-906d-00ac1f68a873.png)
