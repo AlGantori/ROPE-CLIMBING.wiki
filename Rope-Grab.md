@@ -69,9 +69,17 @@ https://www.amazon.com/PETZL-RESCUCENDER-Openable-Cam-Loaded-Clamp/dp/B01F8JBPV0
 - CE EN 567 for use with 9 to 13 mm rope 
 - https://www.petzl.com/US/en/Professional/Rope-clamps/RESCUCENDER
 - Simple to use and ergonomic, the RESCUCENDER is an openable cam-loaded rope clamp designed for use in haul systems as a tractor or progress capture device
+- https://www.youtube.com/watch?v=YTM8Qdea_zA
+- https://www.youtube.com/watch?v=UN8HW8ZWoZA
 
 ![image](https://user-images.githubusercontent.com/11699920/187523469-51786444-8c2e-4515-a79e-f858af157700.png)
 ![image](https://user-images.githubusercontent.com/11699920/190950358-9a15d089-3998-447b-808b-b1c5908612a5.png)
+
+# (OLD) PETZL microcender
+- https://www.youtube.com/watch?v=OXB8YmhDvuY
+
+![image](https://user-images.githubusercontent.com/11699920/191440674-e8ed447d-012a-4822-9a1b-8815f5c160d8.png)
+
 
 
 
@@ -98,14 +106,11 @@ https://www.amazon.com/dp/B09WQTKQ9P
 ![image](https://user-images.githubusercontent.com/11699920/191280110-d59eec5b-e3da-4d9e-883a-8273705107eb.png)
 
 
-# (OLD) PETZL microcender
-
-![image](https://user-images.githubusercontent.com/11699920/191440674-e8ed447d-012a-4822-9a1b-8815f5c160d8.png)
-
 
 
 # PETZL Micro Traxion Pulley
 https://www.amazon.com/PETZL-Traxion-Ultralight-Progress-Capture/dp/B0078FWCJW
 - low $63
+- https://www.youtube.com/watch?v=jbPiBJmISbM
 
 ![image](https://user-images.githubusercontent.com/11699920/192103038-4b7ff66f-da92-441f-88d6-108492fbf504.png)
