@@ -47,5 +47,9 @@ https://www.amazon.com/PETZL-Mambo-10-1mm-Climbing-Turquoise/dp/B08PW16GBQ
 
 ![image](https://user-images.githubusercontent.com/11699920/190938004-33f0f0e1-ef4f-4161-8502-b3e9f222a848.png)
 
+# AlpenGlobal Nylon Static Climbing Rope - 11MM x 50M
+https://www.amazon.com/AlpenGlobal-Nylon-Static-Climbing-Rope/dp/B09PVS7ZX4
+
+![image](https://user-images.githubusercontent.com/11699920/192102493-fa2e5542-a4f6-4056-906d-00ac1f68a873.png)
 
 
