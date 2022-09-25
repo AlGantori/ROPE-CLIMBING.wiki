@@ -58,8 +58,10 @@ https://www.amazon.com/Petzl-Rope-Descender-10-11-5mm-Small/dp/B07M6NQ1K7
 - $330  (look very similar to above, why is this version so much? the above is for Rig)
 - 10-11.5mm
 - max 250kg=500lbs
+- https://www.youtube.com/watch?v=PArm_hD0CvY
 
 ![image](https://user-images.githubusercontent.com/11699920/189280724-86ff8f7f-1df8-4bbc-8d38-bcff17120802.png)
+
 
 
 # PETZL Unisex_Adult D020AA00 I'd S Descender, Solid, Einheitsgröße
