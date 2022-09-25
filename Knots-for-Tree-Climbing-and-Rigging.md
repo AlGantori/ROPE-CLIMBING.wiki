@@ -87,7 +87,13 @@ usages:
 # Girt Hitch  (combined with a figure8 loop, ...)
 usages:
 - Tie a loop around a non-open anchor of a tool or object eg. chainsaw handle, throw bag loop, ...
- 
+- https://www.animatedknots.com/girth-hitch-knot
+- https://www.101knots.com/girth-hitch.html
+
+![image](https://user-images.githubusercontent.com/11699920/192132723-29f26399-218f-4d71-b66a-0ee3cfabb6a2.png)
+![image](https://user-images.githubusercontent.com/11699920/192132760-47dc9e05-12ac-49a7-8e90-b3f8682214e8.png)
+
+
 
 # Sheet Bend
 usages:
