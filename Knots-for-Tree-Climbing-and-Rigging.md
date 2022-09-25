@@ -1,6 +1,11 @@
 - Describe the most useful knots, their usages and the various ways the same knot can be tied depending on the situation.
 eg. open/closed anchor, mid-line, etc...
 
+# Knot Sites
+- https://www.animatedknots.com/arborist-knots
+- https://www.101knots.com/
+
+
 # Bowline + Yosemite finish (make it stable/life suport)
 usages:
 - Make a non-cinching loop
@@ -46,6 +51,21 @@ usages:
 - Make a cinching loop
 - Terminate harness bridge rope
 - Terminate Flipline at the clamps
+
+![image](https://user-images.githubusercontent.com/11699920/192130306-02bbc72b-4ec8-4327-9ebf-2b036884b87a.png)
+
+
+# Double Overhand Knot
+- https://www.101knots.com/double-overhand-knot.html
+
+![image](https://user-images.githubusercontent.com/11699920/192130403-36b5ddd5-11dd-4c83-8ad8-d86d7b141245.png)
+
+
+# Fisherman End-Termination Knot
+- The Scaffold hitch, otherwise known as a Poacher's knot, Barrel knot, or Strangle-Snare, is an end-termination knot used mostly in the tree-climbing industry
+
+![image](https://user-images.githubusercontent.com/11699920/192130588-1074f8bf-5274-4215-8a20-3d92f0dbb1a6.png)
+
 
 
 # Girt Hitch  (combined with a figure8 loop, ...)
