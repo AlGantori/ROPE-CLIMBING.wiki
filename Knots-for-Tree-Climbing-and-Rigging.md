@@ -94,6 +94,20 @@ usages:
 ![image](https://user-images.githubusercontent.com/11699920/192132760-47dc9e05-12ac-49a7-8e90-b3f8682214e8.png)
 
 
+# Cow Hitch
+- https://www.101knots.com/cow-hitch.html
+
+![image](https://user-images.githubusercontent.com/11699920/192132855-7c44bb40-2259-4ba8-bcbc-4f78a3d5e0e4.png)
+
+- https://www.animatedknots.com/cow-hitch-knot-end-method
+
+![image](https://user-images.githubusercontent.com/11699920/192132823-0fa82656-da76-4f8c-988a-1127de954509.png)
+
+- https://www.animatedknots.com/cow-hitch-knot-loops-method
+
+![image](https://user-images.githubusercontent.com/11699920/192132922-5610c22f-ce8a-4a3f-87d2-3f54e44c0b60.png)
+
+
 
 # Sheet Bend
 usages:
