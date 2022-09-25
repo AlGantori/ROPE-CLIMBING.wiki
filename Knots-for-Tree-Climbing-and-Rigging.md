@@ -10,8 +10,8 @@ eg. open/closed anchor, mid-line, etc...
 usages:
 - Make a non-cinching loop
 - Attach to harness
-
-https://www.youtube.com/watch?v=2WxXpB_aeb8
+- https://www.youtube.com/watch?v=2WxXpB_aeb8
+- https://www.youtube.com/watch?v=d1bekPRYMoc
 
 ![image](https://user-images.githubusercontent.com/11699920/189452607-93748f25-6a47-4f0f-96bd-8611da5438b5.png)
 
@@ -150,3 +150,11 @@ https://www.youtube.com/watch?v=ey7UC9zwTrU
 - https://www.youtube.com/watch?v=shgdQRoFdCQ&list=PLWtbeZGrAcB4O6enda60ARanw63GvLuf7&index=2
 
 ![image](https://user-images.githubusercontent.com/11699920/191890010-6737190f-5efd-4e0e-99d9-c1052934397a.png)
+
+
+# Munter Hitch
+- https://youtu.be/6HNCXTWojnI
+- https://www.youtube.com/watch?v=VN-blbT4kQc
+
+![image](https://user-images.githubusercontent.com/11699920/192148620-4ed4f6cb-3317-4017-89ab-0a2185134dfe.png)
+
