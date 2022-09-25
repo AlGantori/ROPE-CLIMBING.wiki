@@ -62,8 +62,12 @@ usages:
 
 
 # Fisherman End-Termination Knot
-- The Scaffold hitch, otherwise known as a Poacher's knot, Barrel knot, or Strangle-Snare, is an end-termination knot used mostly in the tree-climbing industry
+- The Scaffold hitch, otherwise known as a 
+-- Poacher's knot, 
+-- Barrel knot, 
+-- or Strangle-Snare, is an end-termination knot used mostly in the tree-climbing industry
 - https://www.animatedknots.com/poachers-knot
+- https://youtu.be/V35k33Hoxes
 
 ![image](https://user-images.githubusercontent.com/11699920/192130588-1074f8bf-5274-4215-8a20-3d92f0dbb1a6.png)
 
