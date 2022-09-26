@@ -7,6 +7,8 @@ https://www.youtube.com/watch?v=_6FDtMgd94c
 ## Why Not To Use Hand Ascenders With A Rope Runner
 https://www.youtube.com/watch?v=qt0n0zI2GUw
 
+![image](https://user-images.githubusercontent.com/11699920/192314936-564a6f93-47ed-41d6-ab36-97793c3d9767.png)
+
 
 # Petzl Zigzag Plus Descender for Arborists
 https://www.amazon.com/Petzl-Zigzag-Descender-Arborists-D022BA00
