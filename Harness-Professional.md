@@ -18,9 +18,12 @@ https://www.amazon.com/PETZL-Sequoia-Harness-Black-Yellow/dp/B07NCMF1YS
 https://www.amazon.com/PETZL-Sequoia-Tree-Care-Harness/dp/B00GBAN1IQ
 - $430
 - https://www.petzl.com/US/en/Professional/Harnesses/SEQUOIA
-- Rope Rings
+- Rope on Rings using Petzl P28 Open Multi-Directional Gated Ring 
+- waist seems to have a Buckle
 
 ![image](https://user-images.githubusercontent.com/11699920/192431401-8de92884-237e-4e52-acc3-1490f149f096.png)
+![image](https://user-images.githubusercontent.com/11699920/192431739-6eaf2afe-3d54-42b8-90b9-c5463fe8232c.png)
+![image](https://user-images.githubusercontent.com/11699920/192431873-6c9e369c-c0b3-4a77-8820-de0c98478b7c.png)
 
 
 
