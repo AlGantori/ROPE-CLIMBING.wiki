@@ -1,6 +1,7 @@
 # VIDEOS
 
 ## Two Jumars...
+### Jumaring Basics
 https://www.youtube.com/watch?v=fcyxjf4Ww6Q
 
 https://www.youtube.com/watch?v=p5g0Cq8X9g8
