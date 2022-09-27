@@ -5,7 +5,7 @@
 - For ascending you can one of the following configurations:
 
  > - use 2 Jumars, the primary (upper) jumar is attached with a daisy-chain you can rest your weight (life) on it during progress capture.
-- You will still need a grigri for descent.
+  - You will still need a grigri for descent.
 
  > - or 1 Jumar and a grigri (you can still switch feet during the same ascent). The grigri is the one doing the progress capture.
 
