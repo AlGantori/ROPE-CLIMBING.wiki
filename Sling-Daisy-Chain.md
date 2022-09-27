@@ -1,4 +1,13 @@
 
+
+# GM CLIMBING 23kN Nylon Safe Chain CE UIAA Certified 16mm Double Wrapped Sling
+https://www.amazon.com/GM-CLIMBING-Certified-Personal-Suspension/dp/B07LD3LSDF
+
+![image](https://user-images.githubusercontent.com/11699920/192450913-748b4c88-af62-4c2c-8635-fece45eb5579.png)
+![image](https://user-images.githubusercontent.com/11699920/192451228-52a75469-6634-4956-8217-bde48f7d2eac.png)
+
+
+
 #Fusion Climb 12 Individual Loop Daisy Chain
 https://www.amazon.com/Fusion-Climb-Individual-Stitched-Webbing/dp/B077QSWKJK
 
