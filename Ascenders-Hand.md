@@ -1,7 +1,10 @@
 # Notes
 - a rated (life support) adjustable sling or daisy-chain needs to be attached to the primary Jumar (hand ascender) for progress capture.
-- For ascending you can using 2 Jumars, the primary (upper) jumar is attached with a daisy-chain you can rest your weight (life) on it during progress capture.
-- or 1 Jumar and a grigri (you can still switch feet during the same ascent).
+- For ascending you can 
+-- use 2 Jumars, the primary (upper) jumar is attached with a daisy-chain you can rest your weight (life) on it during progress capture.
+You will still need a grigri for descent.
+
+-- or 1 Jumar and a grigri (you can still switch feet during the same ascent). The grigri is the one doing the progress capture.
 
 # VIDEOS
 
