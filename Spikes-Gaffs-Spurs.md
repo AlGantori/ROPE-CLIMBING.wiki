@@ -9,10 +9,20 @@ https://www.youtube.com/watch?v=OAb_TsjI4kU
 
 # Notch Gecko Steel Climbers w/Pole Gaffs
 https://www.amazon.com/dp/B07Y25H581
+- $329.99
+
+# Notch Gecko Steel Climbers w/Tree Gaffs
+https://www.amazon.com/Notch-Gecko-Steel-Climbers-Gaffs/dp/B07QPL4P54
 - $263
 
 ![image](https://user-images.githubusercontent.com/11699920/189719780-df11cce0-21aa-4cb3-b2f2-9640256e974e.png)
 ![image](https://user-images.githubusercontent.com/11699920/189719838-c69657b0-2394-493a-87ea-983af701ebbc.png)
+
+# Notch Gecko® Aluminum 2.0 Climbers (Tree Gaffs)
+https://www.amazon.com/Notch-Gecko-Aluminum-Climbers-Gaffs/dp/B085MJ3W5Q
+- $550
+
+![image](https://user-images.githubusercontent.com/11699920/192676819-bb662b7a-9392-4e82-9890-2e7864fa90fe.png)
 
 
 ## buckingham with Velcro
