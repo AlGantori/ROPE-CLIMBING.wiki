@@ -4,6 +4,7 @@
 https://www.youtube.com/watch?v=vErygtgA_bk
 
 ![image](https://user-images.githubusercontent.com/11699920/192693950-8c976a07-3abf-42cf-8d8a-fcdec24e976a.png)
+![image](https://user-images.githubusercontent.com/11699920/192799736-a9abd821-6268-43ea-86a4-cf0b6a0236ba.png)
 
 
 # Stein CAMBO Knee Ascent System
