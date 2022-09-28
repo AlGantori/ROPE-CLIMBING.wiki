@@ -17,6 +17,7 @@ https://www.youtube.com/watch?v=OAb_TsjI4kU
 https://www.amazon.com/dp/B07Y25H581
 - $329.99
 
+
 # Notch Gecko Steel Climbers w/Tree Gaffs
 https://www.amazon.com/Notch-Gecko-Steel-Climbers-Gaffs/dp/B07QPL4P54
 - $263
@@ -29,6 +30,19 @@ https://www.amazon.com/Notch-Gecko-Aluminum-Climbers-Gaffs/dp/B085MJ3W5Q
 - $550
 
 ![image](https://user-images.githubusercontent.com/11699920/192676819-bb662b7a-9392-4e82-9890-2e7864fa90fe.png)
+
+
+# Notch Gecko Carbon Fiber Tree Climbing Spurs & Pads
+https://www.westechrigging.com/climbing-spurs-gecko-39117t.html?gclid=EAIaIQobChMIyMnrloK4-gIV1cLCBB2fpgv2EAQYAiABEgLizPD_BwE
+= $830+
+
+![image](https://user-images.githubusercontent.com/11699920/192851519-25362d49-1088-481c-9492-2936f43fcc2c.png)
+![image](https://user-images.githubusercontent.com/11699920/192851543-e596134e-373c-4078-8ed7-531aa82cd350.png)
+![image](https://user-images.githubusercontent.com/11699920/192851556-697c355e-7536-419d-85df-4b023652308f.png)
+![image](https://user-images.githubusercontent.com/11699920/192851576-6b9ecef6-9004-431a-82e6-d4b9465664b3.png)
+
+
+
 
 
 ## buckingham with Velcro
