@@ -19,6 +19,7 @@
 
 # PETZL - Sequoia Tree Care Seat Harness, Black/Yellow, 0
 https://www.amazon.com/PETZL-Sequoia-Harness-Black-Yellow/dp/B07NCMF1YS
+- I like the open-able buckle on the waist
 
 ![image](https://user-images.githubusercontent.com/11699920/189502388-6dde4186-ea14-4163-ab2c-87b29ee63c41.png)
 ![image](https://user-images.githubusercontent.com/11699920/192822902-eb0b23e8-4f3c-4b3a-b535-ec992757c70f.png)
