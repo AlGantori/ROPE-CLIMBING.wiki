@@ -15,15 +15,20 @@ https://notchequipment.com
 ## Buckingham
 https://buckinghammfg.com
 
+## CWC Global
 https://www.cwcglobal.com/rope-cordage
 
 https://www.cwcglobal.com/double-braid-polyester-rope-7-16-in-x-600-ft-white-cwc-347145
 
+## Wespur
 https://www.wesspur.com/clearance/clearance-rope.html
 
+## Arborist
 https://www.arborist.com/
 
 https://www.arborist.com/category/1149/Climbing-Rope.html
 
 ## BlackDiamond
 https://www.blackdiamondequipment.com/
+
+## Petzl
