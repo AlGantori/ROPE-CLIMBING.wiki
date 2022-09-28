@@ -5,6 +5,8 @@ https://www.amazon.com/Teufelberger-treeMOTION-Harness-Arborists-Belt/dp/B08D6XL
 - 5.6 lb
 
 ![image](https://user-images.githubusercontent.com/11699920/186089209-78fef489-f0ed-46b4-9707-6bb46938261c.png)
+![image](https://user-images.githubusercontent.com/11699920/192660377-1cf47e8b-e152-490f-b1c5-e189d3c6c430.png)
+
 
 
 # EDELRID TreeRex Triple Lock Harness Size 1
