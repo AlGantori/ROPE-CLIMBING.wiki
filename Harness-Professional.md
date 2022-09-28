@@ -25,10 +25,14 @@ https://www.amazon.com/PETZL-Sequoia-Harness-Black-Yellow/dp/B07NCMF1YS
 ![image](https://user-images.githubusercontent.com/11699920/192822902-eb0b23e8-4f3c-4b3a-b535-ec992757c70f.png)
 ![image](https://user-images.githubusercontent.com/11699920/192823028-4f4ca8fe-d129-4ca3-a916-88285452d745.png)
 
+- https://www.petzl.com/US/en/Professional/Harnesses/SEQUOIA
+![image](https://user-images.githubusercontent.com/11699920/192823779-6de70daa-55be-462a-bd9d-5116d91b0f4b.png)
+
 
 
 # PETZL - Sequoia (rope bridge)
 https://www.amazon.com/PETZL-Sequoia-Tree-Care-Harness/dp/B00GBAN1IQ
+- this Open-Ring configuration does not appear on the PETZL site perhaps it's an older model?
 - $430
 - https://www.petzl.com/US/en/Professional/Harnesses/SEQUOIA
 - Rope on Rings using Petzl P28 Open Multi-Directional Gated Ring 
