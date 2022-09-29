@@ -35,6 +35,8 @@ https://www.amazon.com/Notch-Gecko-Aluminum-Climbers-Gaffs/dp/B085MJ3W5Q
 # Notch Gecko Carbon Fiber Tree Climbing Spurs & Pads
 https://www.westechrigging.com/climbing-spurs-gecko-39117t.html?gclid=EAIaIQobChMIyMnrloK4-gIV1cLCBB2fpgv2EAQYAiABEgLizPD_BwE
 = $830+
+- https://www.amazon.com/Notch-Gecko-Carbon-Climbers-Straps/dp/B08SR4N7XK
+
 
 ![image](https://user-images.githubusercontent.com/11699920/192851519-25362d49-1088-481c-9492-2936f43fcc2c.png)
 ![image](https://user-images.githubusercontent.com/11699920/192851543-e596134e-373c-4078-8ed7-531aa82cd350.png)
