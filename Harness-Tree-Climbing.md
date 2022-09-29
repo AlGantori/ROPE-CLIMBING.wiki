@@ -22,6 +22,7 @@ https://www.amazon.com/Notch-Black-Sentinel-Harness-Size/dp/B08SR2YWJZ
 https://notchequipment.com/climbing/
 - $350
 - 1.82 KG / 4.05 lb
+- had great difficulty with all buckles binding and hard to cinch, back is super sweaty, loops need thinner tubing.
 
 ![image](https://user-images.githubusercontent.com/11699920/187061962-6f89e285-3f9a-4537-80bd-631e730d9749.png)
 ![image](https://user-images.githubusercontent.com/11699920/187062015-01b11209-9c91-480d-9c51-3d4e92fe4355.png)
