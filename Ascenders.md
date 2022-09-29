@@ -30,6 +30,9 @@ https://www.amazon.com/dp/B08M9V3R3D
 - $300 when lowered
 - https://notchequipment.com/content/pdf/current_ifu_roperunner_pro.pdf
 
+- Had difficulty with slick pins especially top one the bird plates need to be ticker for the slick pin spin out grooves. The bottom pulley falls out and will cause the rope to be inserted incorrectly. 
+- Friction screws require wrench??? soft aluminum easily stripped.
+
 ![image](https://user-images.githubusercontent.com/11699920/188784966-e944de84-2534-43e2-b0f9-987e165ae511.png)
 
 
