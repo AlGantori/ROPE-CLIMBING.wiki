@@ -81,9 +81,6 @@ https://www.amazon.com/PETZL-Descender-Belay-Device-Yellow/dp/B07NCMGK45
 - https://www.petzl.com/US/en/Professional/Descenders/I-D-L
 - Descending a heavy load up to 280 kg ~617 lb
 
-![image](https://user-images.githubusercontent.com/11699920/193423315-68e25cf6-6f9e-45e0-8bd9-50a6397da76d.png)
-
-![image](https://user-images.githubusercontent.com/11699920/193423302-fcb75a05-7822-4fe2-8ac0-3695faedc15d.png)
 ![image](https://user-images.githubusercontent.com/11699920/193423243-1827d617-9ee0-4955-a848-8698b345c91d.png)
 
 
@@ -104,7 +101,7 @@ https://www.amazon.com/PETZL-Maestro-S-Descender-Yellow/dp/B0833CCW6X
 # PETZL - Maestro L Descender, Yellow
 https://www.amazon.com/PETZL-Maestro-S-Descender-Yellow/dp/B0833CCW6X
 - $??
-- Handles loads up to 250 kg ~ 550 lbs
+- Handles loads up to  280 kg ~617 lb
 - Rope compatibility: 12.5 to 13 mm diameter
 - https://www.petzl.com/US/en/Professional/Descenders/MAESTRO-L
 
