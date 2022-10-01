@@ -24,9 +24,13 @@ https://www.youtube.com/watch?v=ZfIs4YoNY3M
 https://www.youtube.com/watch?v=uFagzKDp2c0
 
 # Elderid Hand Ascender
-
+https://www.amazon.com/Edelrid-Right-Hand-Ascender-Features/dp/B09BD4F91K
 - https://www.youtube.com/watch?v=r67vt2PFTds
-???
+- $90
+
+![image](https://user-images.githubusercontent.com/11699920/193395825-0e8fea39-c5fc-4ac9-a604-5d1d881e7e0a.png)
+![image](https://user-images.githubusercontent.com/11699920/193395870-3eb415bb-966f-47c4-bc30-e4ea3b18c0e2.png)
+![image](https://user-images.githubusercontent.com/11699920/193395888-53f84be0-48f6-4bba-b766-b35391b715f4.png)
 
 
 # Left Handled Ascender, 1124 lb, Blk/YLW
