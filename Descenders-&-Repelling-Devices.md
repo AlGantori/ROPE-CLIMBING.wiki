@@ -48,6 +48,7 @@ https://www.amazon.com/PETZL-Pro-Descender-2018-Yellow/dp/B0797HSW59
 - $140  (as low as 122)
 - 10-11.5mm
 - max 200kg=400lbs
+- https://www.petzl.com/US/en/Professional/Descenders/RIG
 
 ![image](https://user-images.githubusercontent.com/11699920/189280432-e7fc464e-9742-4d49-b7e4-fb316edceb73.png)
 ![image](https://user-images.githubusercontent.com/11699920/189280309-b78cadf7-b1a1-4ab3-be57-27241171dd92.png)
@@ -59,6 +60,7 @@ https://www.amazon.com/Petzl-Rope-Descender-10-11-5mm-Small/dp/B07M6NQ1K7
 - 10-11.5mm
 - max 250kg=500lbs
 - https://www.youtube.com/watch?v=PArm_hD0CvY
+- https://www.petzl.com/US/en/Professional/Descenders/I-D-S
 
 ![image](https://user-images.githubusercontent.com/11699920/189280724-86ff8f7f-1df8-4bbc-8d38-bcff17120802.png)
 
@@ -70,8 +72,19 @@ https://www.amazon.com/PETZL-Descender-Belay-Device-Yellow/dp/B07NCMGK45
 - 10-11.5mm
 - max 250kg=500lbs
 - UK imports???
+- https://www.petzl.com/US/en/Professional/Descenders/I-D-S
 
 ![image](https://user-images.githubusercontent.com/11699920/190821107-3ee53f94-de22-491f-9ea1-03b2c8deab56.png)
+
+# Petzl I'D L Rope Descender (Large)
+- Rope compatibility: 12.5 to 13 mm diameter
+- https://www.petzl.com/US/en/Professional/Descenders/I-D-L
+- Descending a heavy load up to 280 kg ~617 lb
+
+![image](https://user-images.githubusercontent.com/11699920/193423315-68e25cf6-6f9e-45e0-8bd9-50a6397da76d.png)
+
+![image](https://user-images.githubusercontent.com/11699920/193423302-fcb75a05-7822-4fe2-8ac0-3695faedc15d.png)
+![image](https://user-images.githubusercontent.com/11699920/193423243-1827d617-9ee0-4955-a848-8698b345c91d.png)
 
 
 
@@ -87,8 +100,16 @@ https://www.amazon.com/PETZL-Maestro-S-Descender-Yellow/dp/B0833CCW6X
 ![image](https://user-images.githubusercontent.com/11699920/187520609-8f803610-005a-4836-961c-ef81a2e062db.png)
 ![image](https://user-images.githubusercontent.com/11699920/187521019-fe5e41f7-f671-4a91-b63b-a862e91d0751.png)
 
-#
-https://www.amazon.com/PETZL-Maestro-L-Descender-Red/dp/B0833D8KTL
+
+# PETZL - Maestro L Descender, Yellow
+https://www.amazon.com/PETZL-Maestro-S-Descender-Yellow/dp/B0833CCW6X
+- $??
+- Handles loads up to 250 kg ~ 550 lbs
+- Rope compatibility: 12.5 to 13 mm diameter
+- https://www.petzl.com/US/en/Professional/Descenders/MAESTRO-L
+
+![image](https://user-images.githubusercontent.com/11699920/193423427-f1ccd841-0761-42d6-990b-835878352507.png)
+
 
 
 # KONG Indy Evo
