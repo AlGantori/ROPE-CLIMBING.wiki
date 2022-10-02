@@ -79,3 +79,11 @@ https://www.amazon.com/Back-Up-Locking-Device-Ovalone-Carbon/dp/B01LZC61PP
 ![image](https://user-images.githubusercontent.com/11699920/188816351-06f1b196-34a2-4bbe-89b9-88d6fff6e6ea.png)
 
 
+# CAMNAL Climbing Kit Arborist Climbing
+https://www.amazon.com/dp/B09VX93FKY
+- $21
+
+![image](https://user-images.githubusercontent.com/11699920/193457511-ef6cb4c4-ff72-499b-889c-ebfffce4d780.png)
+![image](https://user-images.githubusercontent.com/11699920/193457540-6339d9c5-69b0-4a53-810c-57bd1e6474ec.png)
+![image](https://user-images.githubusercontent.com/11699920/193457555-64d1af47-706e-4a32-b310-72a5167ed3b6.png)
+
