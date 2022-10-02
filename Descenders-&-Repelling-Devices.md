@@ -36,11 +36,13 @@ https://www.amazon.com/PETZL-PET_10076-PET_10076-BLUE-Grigri-Assurer/dp/B07MP53Y
 
 # Petzl GRIGRI + Belay Device with Cam-Assisted Blocking and Anti-Panic Handle
 https://www.amazon.com/dp/B01M3TY6ZO
-- $140
+- $140  seen as low as $80
 - 8.5-11mm
 
 ![image](https://user-images.githubusercontent.com/11699920/189279512-a0f98833-d03a-4015-96bf-942743d7ecf1.png)
 ![image](https://user-images.githubusercontent.com/11699920/189279539-7c429386-ebd0-4c22-b3f7-55e19943eda3.png)
+![image](https://user-images.githubusercontent.com/11699920/193434068-6cc2a9cb-25e6-4392-a3a3-978a444e218b.png)
+
 
 
 # PETZL Pro Rig Descender New 2018
