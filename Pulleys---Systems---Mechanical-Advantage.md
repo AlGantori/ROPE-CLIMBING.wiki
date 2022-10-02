@@ -1,0 +1,11 @@
+
+
+### [How Levers, Pulleys and Gears Work]
+(https://www.youtube.com/watch?v=JnYVz1TSmBQ)
+
+### [How Levers, Pulleys and Gears Work]
+(https://www.youtube.com/watch?v=JnYVz1TSmBQ)
+
+### [How Levers, Pulleys and Gears Work]
+(https://www.youtube.com/watch?v=JnYVz1TSmBQ)
+
