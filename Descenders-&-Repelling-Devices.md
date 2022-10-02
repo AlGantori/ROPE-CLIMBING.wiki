@@ -107,7 +107,7 @@ https://www.amazon.com/PETZL-Maestro-S-Descender-Yellow/dp/B0833CCW6X
 - Rope compatibility: 12.5 to 13 mm diameter
 - https://www.petzl.com/US/en/Professional/Descenders/MAESTRO-L
 
-![image](https://user-images.githubusercontent.com/11699920/193423427-f1ccd841-0761-42d6-990b-835878352507.png)
+![image](https://user-images.githubusercontent.com/11699920/193439919-af4ff51e-19c5-4f05-bc67-0024983e32ff.png)
 
 
 
