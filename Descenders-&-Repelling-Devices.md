@@ -1,22 +1,4 @@
-# Videos
 
-### Not so obvious GriGri Mistake!
-https://www.youtube.com/watch?v=-YkpZ-_e4mk
-
-### The Grigri Hazard That No One Tells You About!
-https://www.youtube.com/watch?v=HJ9qZSeGXh0
-
-### What happens if you Don't Hold the Rope with GriGri?
-https://www.youtube.com/watch?v=jKe72j_mBlU
-
-### Grigri Drop Tests
-https://www.youtube.com/watch?v=Mbo_zljP1mI
-
-# Notes on Grigri
-### Choosing the "belay" mode on the GriGri+
-- https://www.petzl.com/INT/en/Sport/Choosing-the-belay-mode?ProductName=GRIGRI-PLUS
-![image](https://user-images.githubusercontent.com/11699920/193492530-1ac27f5b-3dc0-4e46-8056-62a016ca4f68.png)
-![image](https://user-images.githubusercontent.com/11699920/193492553-80af896c-ebdc-491b-b577-d7ed7e590188.png)
 
 
 # Mad Rock Safeguard Belay Device
