@@ -10,8 +10,13 @@ https://www.youtube.com/watch?v=HJ9qZSeGXh0
 ### What happens if you Don't Hold the Rope with GriGri?
 https://www.youtube.com/watch?v=jKe72j_mBlU
 
+### What breaks first??? Petzl GriGri or the Ropes? + Beal Birdie Tests!
+https://www.youtube.com/watch?v=UjYLsya1T9E
+
+
 ### Grigri Drop Tests
 https://www.youtube.com/watch?v=Mbo_zljP1mI
+
 
 # Notes on Grigri
 ### Choosing the "belay" mode on the GriGri+
