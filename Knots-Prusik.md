@@ -22,5 +22,9 @@ These are the ones you want to know (common ones)
 ![image](https://user-images.githubusercontent.com/11699920/190717753-47fbf6d2-83f9-435d-8a2e-a1bad77763b5.png)
 
 
+# [Meet prusik 2.0 - the "VT" prusik]
+https://www.alpinesavvy.com/blog/meet-prusik-20-the-vt-prusik
+
+![image](https://user-images.githubusercontent.com/11699920/193612001-aeeefbe1-c438-4bdd-8753-6ad364269b52.png)
 
 
