@@ -32,10 +32,18 @@ https://www.amazon.com/PETZL-Unisex-B071BA00-Anti-Share-Mobile/dp/B0797HHDWV
 - $340
 - allows uses of up to 250 kg in two-person rescue situations 
 - https://www.petzl.com/US/en/Professional/Mobile-fall-arresters/ASAP-LOCK
+- https://rope-master.com/en/descenders/220-mobile-fall-arrester-asap-lock-3342540822238.html $228
 
 ![image](https://user-images.githubusercontent.com/11699920/187519143-41e14609-c72b-4de8-9220-b97e56ef36fe.png)
 ![image](https://user-images.githubusercontent.com/11699920/187521228-c381cf6a-9322-4ad9-b096-f67c105f453c.png)
 ![image](https://user-images.githubusercontent.com/11699920/189500674-3d79585e-b98c-4fcb-b37b-f44bc72ca787.png)
+
+
+# ASAP Sorber
+- https://rope-master.com/en/search?controller=search&search_query=sorber
+
+![image](https://user-images.githubusercontent.com/11699920/193594656-e0ee4542-86b3-4b57-b124-30774ee576d0.png)
+
 
 
 # Petzl ASAP
@@ -58,6 +66,7 @@ https://www.amazon.com/PETZL-Maestro-S-Descender-Yellow/dp/B0833CCW6X
 
 
 # Safe-Tec Duck-R back up
+- ???
 
 
 # Camp Goblin Fall Arrester
