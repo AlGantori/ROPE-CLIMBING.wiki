@@ -48,21 +48,11 @@ https://www.amazon.com/PETZL-Unisex-B071BA00-Anti-Share-Mobile/dp/B0797HHDWV
 
 # Petzl ASAP
 - https://www.petzl.com/US/en/Professional/Mobile-fall-arresters/ASAP
-- $
+- https://rope-master.com/en/descenders/221-mobile-fall-arrester-asap-without-carabiner-3342540830745.html
+- $173
 
 ![image](https://user-images.githubusercontent.com/11699920/189500666-04de1cc8-e13a-4bc8-98ff-06f3d5ee2db9.png)
 
-
-# PETZL - Maestro S Descender, Yellow
-https://www.amazon.com/PETZL-Maestro-S-Descender-Yellow/dp/B0833CCW6X
-- $550
-- Handles loads up to 250 kg ~ 550 lbs
-- Rope compatibility: 10.5 to 11.5 mm diameter  :(
-- https://www.petzl.com/US/en/Professional/Descenders/MAESTRO-S
-
-![image](https://user-images.githubusercontent.com/11699920/187520513-be1881d6-5204-4416-86d0-6b0da9468245.png)
-![image](https://user-images.githubusercontent.com/11699920/187520609-8f803610-005a-4836-961c-ef81a2e062db.png)
-![image](https://user-images.githubusercontent.com/11699920/187521019-fe5e41f7-f671-4a91-b63b-a862e91d0751.png)
 
 
 # Safe-Tec Duck-R back up
@@ -97,3 +87,14 @@ https://www.amazon.com/dp/B09VX93FKY
 ![image](https://user-images.githubusercontent.com/11699920/193457540-6339d9c5-69b0-4a53-810c-57bd1e6474ec.png)
 ![image](https://user-images.githubusercontent.com/11699920/193457555-64d1af47-706e-4a32-b310-72a5167ed3b6.png)
 
+# CT Climbing
+- $107
+- 200 KG = 440 lbs
+
+![image](https://user-images.githubusercontent.com/11699920/193597309-196ff552-3bd4-4937-8ee7-94ce3f95fea1.png)
+![image](https://user-images.githubusercontent.com/11699920/193597376-4711368e-07b7-4fcb-b358-c1cda8d31e31.png)
+![image](https://user-images.githubusercontent.com/11699920/193597424-30f186f7-8d03-44ff-b91c-dc0a6dbd74fd.png)
+![image](https://user-images.githubusercontent.com/11699920/193597610-125616c2-0022-4adb-a733-a8eec516ab55.png)
+
+![image](https://user-images.githubusercontent.com/11699920/193597253-4bef3403-c42f-4bd1-8958-250ba963d251.png)
+![image](https://user-images.githubusercontent.com/11699920/193597960-505975a9-0765-4b50-852f-934a6606ad89.png)
