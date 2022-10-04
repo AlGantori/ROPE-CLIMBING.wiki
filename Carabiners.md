@@ -56,6 +56,12 @@ https://www.amazon.com/EDELRID-Bulletproof-Screw-Carabiner-Oasis/dp/B074XMGQ2D
 
 ![image](https://user-images.githubusercontent.com/11699920/187059212-896c49f0-26eb-4d09-84f1-665bc38bf1a1.png)
 
+- https://www.amazon.com/EDELRID-HMS-Bulletproof-Locking-Carabiner/dp/B09J5DVKCM
+- $35
+
+![image](https://user-images.githubusercontent.com/11699920/193727274-af00b36e-8b79-4eaf-8829-1793551f381f.png)
+
+
 
 # PETZL OK Carabiners
 https://www.amazon.com/dp/B01N679JKK
