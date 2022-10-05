@@ -76,6 +76,12 @@ https://www.amazon.com/PETZL-RESCUCENDER-Openable-Cam-Loaded-Clamp/dp/B01F8JBPV0
 ![image](https://user-images.githubusercontent.com/11699920/187523469-51786444-8c2e-4515-a79e-f858af157700.png)
 ![image](https://user-images.githubusercontent.com/11699920/190950358-9a15d089-3998-447b-808b-b1c5908612a5.png)
 
+- https://www.petzl.com/sfc/servlet.shepherd/version/download/0686800000GxJebAAF
+![image](https://user-images.githubusercontent.com/11699920/193954497-8870bbec-d07a-498e-9b1c-daeb9c8ebcf8.png)
+![image](https://user-images.githubusercontent.com/11699920/193954551-5e799e72-b2d7-4b48-b6c5-075883520f2d.png)
+
+
+
 # (OLD) PETZL microcender
 - https://www.youtube.com/watch?v=OXB8YmhDvuY
 
