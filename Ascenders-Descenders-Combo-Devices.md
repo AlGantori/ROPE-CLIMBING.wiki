@@ -13,8 +13,19 @@ https://www.youtube.com/watch?v=qt0n0zI2GUw
 # Petzl Zigzag Plus Descender for Arborists
 https://www.amazon.com/Petzl-Zigzag-Descender-Arborists-D022BA00
 - $375
+- NOT mid rope insertable
+- https://www.petzl.com/INT/en/Professional/Descenders/ZIGZAG
 
 ![image](https://user-images.githubusercontent.com/11699920/188784534-78812ae1-f2b5-4767-b421-b16bce2e0d2f.png)
+
+- have to use it with Chicane if you want SRT
+- https://www.petzl.com/INT/en/Professional/Descenders/CHICANE
+
+![image](https://user-images.githubusercontent.com/11699920/194165217-dbef36a9-da81-4b01-ae10-a36aaf56159f.png)
+![image](https://user-images.githubusercontent.com/11699920/194165358-572932e9-5776-4389-8b32-45d405a9b6e9.png)
+
+
+
 
 
 # Rock Exotica Akimbo
