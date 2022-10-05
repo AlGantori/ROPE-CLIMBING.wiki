@@ -41,10 +41,17 @@ https://www.amazon.com/dp/B086PBW99C
 https://www.amazon.com/PETZL-Petzl-Croll-Ascender-LARGE/dp/B0797LQ496
 - $74
 - 3.15 x 1.57 x 1.18 inches
+- https://www.petzl.com/US/en/Professional/Rope-clamps/CROLL
+- 10 to 13 mm 
+- 140 KG
 
 ![image](https://user-images.githubusercontent.com/11699920/189502668-8891118a-d837-46f0-bd6f-a35838dd96e4.png)
 ![image](https://user-images.githubusercontent.com/11699920/189502678-9123a17e-674f-42ed-b3f8-25577f2fcbf7.png)
 ![image](https://user-images.githubusercontent.com/11699920/189510821-806fbca6-1a01-4757-b353-e4f79f4bbd66.png)
+
+![image](https://user-images.githubusercontent.com/11699920/193976738-09ff723c-c967-455e-98b2-509404378603.png)
+![image](https://user-images.githubusercontent.com/11699920/193976893-2b4a483f-5e3d-48da-821e-e178f2942c80.png)
+
 
 
 # EDELRID Wind-up Chest Ascender
