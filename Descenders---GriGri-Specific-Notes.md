@@ -1,6 +1,9 @@
 
 # Videos
 
+### How to belay the leader with a GRIGRI
+https://vimeo.com/80481246
+
 ### Not so obvious GriGri Mistake!
 https://www.youtube.com/watch?v=-YkpZ-_e4mk
 
