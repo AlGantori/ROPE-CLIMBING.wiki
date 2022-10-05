@@ -29,3 +29,10 @@ https://www.youtube.com/watch?v=Mbo_zljP1mI
 
 ## What does top-roping mean in climbing?
 Top-rope climbing, or top-roping, is a form of rock climbing where climbers are supported by a rope that runs up and down a rock face. The rope is threaded through a top-rope anchor at the top of the route, and it is controlled by a belayer standing on the ground beneath the climber
+
+
+# Using a Foot Ascender with the GriGri
+
+![image](https://user-images.githubusercontent.com/11699920/194120613-d981f24b-6063-4dd1-86f6-90faab9ed998.png)
+
+
