@@ -19,28 +19,22 @@ https://www.amazon.com/dp/B08BZXPZBY
 # Notch Sentinel Saddle
 https://www.amazon.com/Notch-Black-Sentinel-Harness-Size/dp/B08SR2YWJZ
 
-https://notchequipment.com/climbing/
-- $350
+- https://notchequipment.com/climbing/
+- https://notchequipment.com/notch-sentinel-harness-black-1/
+- as low as $350  .. $450
 - 1.82 KG / 4.05 lb
 - had great difficulty with all buckles binding and hard to cinch, back is super sweaty, loops need thinner tubing.
 
 ![image](https://user-images.githubusercontent.com/11699920/187061962-6f89e285-3f9a-4537-80bd-631e730d9749.png)
 ![image](https://user-images.githubusercontent.com/11699920/187062015-01b11209-9c91-480d-9c51-3d4e92fe4355.png)
+![image](https://user-images.githubusercontent.com/11699920/193981658-2d3620cc-735a-4d4f-bdd5-48e701330c3d.png)
 
+
+-- Some videos...
 https://www.youtube.com/watch?v=nMjhSruJhCg
 https://www.youtube.com/watch?v=7wFGWzO1-YA
 https://www.youtube.com/watch?v=_rOG5Jxr0KE
 https://www.youtube.com/watch?v=hNquH_E1yfU
-
-
-# Fusion Climb Tac GT Tactical Full Body EVA Padded Heavy Duty Adjustable Zipline Harness 
-https://www.amazon.com/dp/B072WJKNT9
-- $166 after coupon  (195-29 coupon)
-- 23KN
-- 2.64KG / 5.82 lb
-
-![image](https://user-images.githubusercontent.com/11699920/187062190-20dc5400-8058-4a83-bc6c-4469383c5c58.png)
-![image](https://user-images.githubusercontent.com/11699920/187062219-ff990c80-c5f5-4d2f-9d9a-c24fb894f401.png)
 
 
 
