@@ -24,6 +24,10 @@ https://www.amazon.com/Petzl-Zigzag-Descender-Arborists-D022BA00
 ![image](https://user-images.githubusercontent.com/11699920/188784756-9e36489d-9cf0-4b3e-8fa0-3a6925632f13.png)
 ![image](https://user-images.githubusercontent.com/11699920/188784833-8be4657f-9ddd-4156-9160-7b5ae9b825a4.png)
 
+# Videos / Comments...
+### climbing rock with zero slack
+- https://www.youtube.com/watch?v=Qv_6Ce8Pn7U
+
 
 # Notch Rope Runner Pro
 https://www.amazon.com/dp/B08M9V3R3D
