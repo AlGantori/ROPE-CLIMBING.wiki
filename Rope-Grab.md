@@ -69,8 +69,12 @@ https://www.amazon.com/PETZL-RESCUCENDER-Openable-Cam-Loaded-Clamp/dp/B01F8JBPV0
 - CE EN 567 for use with 9 to 13 mm rope 
 - https://www.petzl.com/US/en/Professional/Rope-clamps/RESCUCENDER
 - Simple to use and ergonomic, the RESCUCENDER is an openable cam-loaded rope clamp designed for use in haul systems as a tractor or progress capture device
+
+### ???
 - https://www.youtube.com/watch?v=YTM8Qdea_zA
+### Petzl Rescucender 2016 Version
 - https://www.youtube.com/watch?v=UN8HW8ZWoZA
+### Petzl Rescucender Rope Grab Test December 17, 2017
 - https://www.youtube.com/watch?v=-PRgnm9S0Xc
 
 ![image](https://user-images.githubusercontent.com/11699920/187523469-51786444-8c2e-4515-a79e-f858af157700.png)
