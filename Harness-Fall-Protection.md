@@ -14,8 +14,9 @@ https://www.amazon.com/PETZL-Volt-Fall-Arrest-Positioning-Harness/dp/B084X6RJ18 
 
 # Skill Profi AL
 https://rope-master.com/en/full-body-harnesses/3449-2148-harness-skill-profi-al-various-sizes.html
-- 4 quick buckles
+- 4 quick buckles (Shoulder, Waist, Legs)
 
 ![image](https://user-images.githubusercontent.com/11699920/193988277-101de32b-0116-4923-8057-51a383bc1e54.png)
 ![image](https://user-images.githubusercontent.com/11699920/193988386-6822cdef-14bb-44b0-938a-10e187f5b797.png)
+![image](https://user-images.githubusercontent.com/11699920/193988463-a423f7e0-1dc7-4ed2-b572-1d5290d3826a.png)
 
