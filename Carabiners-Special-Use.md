@@ -17,4 +17,5 @@ https://www.petzl.com/US/en/Operators/Pulleys/ROLLCLIP-A
 
 # Videos
 
+### Gear Demos: PETZL ROLLCLIP A & ROLLCLIP Z Pulleys
 https://www.youtube.com/watch?v=sD6GHrwznzs
