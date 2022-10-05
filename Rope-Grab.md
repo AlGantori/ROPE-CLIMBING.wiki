@@ -80,6 +80,10 @@ https://www.amazon.com/PETZL-RESCUCENDER-Openable-Cam-Loaded-Clamp/dp/B01F8JBPV0
 ![image](https://user-images.githubusercontent.com/11699920/193954497-8870bbec-d07a-498e-9b1c-daeb9c8ebcf8.png)
 ![image](https://user-images.githubusercontent.com/11699920/193954551-5e799e72-b2d7-4b48-b6c5-075883520f2d.png)
 
+- https://www.petzl.com/US/en/Professional/Team-rescue-techniques-for-hauling-and-lowering?ProductName=RESCUCENDER
+![image](https://user-images.githubusercontent.com/11699920/193954755-87502a6d-c8ff-44d5-851b-7a672425f46e.png)
+![image](https://user-images.githubusercontent.com/11699920/193954848-18fff2db-447f-43fd-b910-757fb596a019.png)
+
 
 
 # (OLD) PETZL microcender
