@@ -28,6 +28,8 @@ https://www.amazon.com/Petzl-Zigzag-Descender-Arborists-D022BA00
 ### climbing rock with zero slack
 - https://www.youtube.com/watch?v=Qv_6Ce8Pn7U
 
+### Akimbo cleaning Pitch!!!
+- https://www.youtube.com/watch?v=Sfb1k3zxEl8
 
 # Notch Rope Runner Pro
 https://www.amazon.com/dp/B08M9V3R3D
