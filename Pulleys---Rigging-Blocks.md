@@ -59,3 +59,10 @@ https://www.amazon.com/CMI-Mini-Arborist-Block/dp/B077SYXFPV
 
 ![image](https://user-images.githubusercontent.com/11699920/189721836-e5c825a4-b4b1-4854-9edd-b908e8bf3e56.png)
 
+
+# CMI Corporation Rope Jack
+https://www.amazon.com/CMI-Corporation-Rope-Jack/dp/B0779F2NVD
+- https://www.youtube.com/watch?v=m42uhmjCsZQ
+
+![image](https://user-images.githubusercontent.com/11699920/194244292-48b53275-f71d-419c-8023-fe03926222ed.png)
+
