@@ -94,6 +94,20 @@ usages:
 ![image](https://user-images.githubusercontent.com/11699920/192132760-47dc9e05-12ac-49a7-8e90-b3f8682214e8.png)
 
 
+# Blake’s Hitch
+- https://www.animatedknots.com/blakes-hitch-knot
+
+![image](https://user-images.githubusercontent.com/11699920/194371174-8f4b566c-a9de-4cf0-970f-cf68ca678148.png)
+
+
+# Trucker’s Hitch
+- https://www.animatedknots.com/truckers-hitch-knot
+
+![image](https://user-images.githubusercontent.com/11699920/194371604-3de69281-4135-4e7c-b7ce-f2fb3ca57c34.png)
+
+
+
+
 # Cow Hitch
 - https://www.101knots.com/cow-hitch.html
 
@@ -151,10 +165,19 @@ https://www.youtube.com/watch?v=ey7UC9zwTrU
 
 ![image](https://user-images.githubusercontent.com/11699920/191890010-6737190f-5efd-4e0e-99d9-c1052934397a.png)
 
+- https://www.animatedknots.com/pile-hitch-knot
+![image](https://user-images.githubusercontent.com/11699920/194372011-6bb1054d-39c5-4156-aead-e6b66eb5a624.png)
+
 
 # Munter Hitch
 - https://youtu.be/6HNCXTWojnI
 - https://www.youtube.com/watch?v=VN-blbT4kQc
 
 ![image](https://user-images.githubusercontent.com/11699920/192148620-4ed4f6cb-3317-4017-89ab-0a2185134dfe.png)
+
+# Zeppelin Bend
+- https://www.animatedknots.com/zeppelin-bend-knot
+
+![image](https://user-images.githubusercontent.com/11699920/194372685-d48fe243-afa2-4dd6-a215-b1adb38b2b02.png)
+![image](https://user-images.githubusercontent.com/11699920/194372593-5856a3c0-50e6-4bfb-bd27-d6fa2c3f1c2a.png)
 
