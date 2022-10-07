@@ -31,10 +31,12 @@ https://www.amazon.com/Petzl-Zigzag-Descender-Arborists-D022BA00
 # Rock Exotica Akimbo
 https://www.amazon.com/Rock-Exotica-Akimbo/dp/B07SNH1NWF
 - $370 as low as 350
+- 11.5 to 13mm  (for specific ropes mentioned on their manual)
 
 ![image](https://user-images.githubusercontent.com/11699920/188784756-9e36489d-9cf0-4b3e-8fa0-3a6925632f13.png)
 ![image](https://user-images.githubusercontent.com/11699920/188784833-8be4657f-9ddd-4156-9160-7b5ae9b825a4.png)
 ![image](https://user-images.githubusercontent.com/11699920/194122408-3612eef0-3083-4a04-b181-b25ed1bf96a9.png)
+![image](https://user-images.githubusercontent.com/11699920/194595132-64c7ed7a-09fc-4a93-bf1d-8d6ee23bab22.png)
 
 
 # Videos / Comments...
