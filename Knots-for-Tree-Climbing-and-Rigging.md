@@ -107,12 +107,6 @@ usages:
 ![image](https://user-images.githubusercontent.com/11699920/194371174-8f4b566c-a9de-4cf0-970f-cf68ca678148.png)
 
 
-# Trucker’s Hitch
-- https://www.animatedknots.com/truckers-hitch-knot
-
-![image](https://user-images.githubusercontent.com/11699920/194371604-3de69281-4135-4e7c-b7ce-f2fb3ca57c34.png)
-
-
 
 
 # Cow Hitch
@@ -196,5 +190,15 @@ https://www.youtube.com/watch?v=ey7UC9zwTrU
 - https://www.youtube.com/watch?v=CS3pM5HeOV4&t=101s
 
 ![image](https://user-images.githubusercontent.com/11699920/194375750-ac63c000-2ed8-4ca7-8c33-5dd9b1da263e.png)
+
+
+# Trucker’s Hitch
+- https://www.animatedknots.com/truckers-hitch-knot
+
+![image](https://user-images.githubusercontent.com/11699920/194371604-3de69281-4135-4e7c-b7ce-f2fb3ca57c34.png)
+- https://www.101knots.com/truckers-hitch.html
+
+![image](https://user-images.githubusercontent.com/11699920/194458784-2b223e90-0498-4979-8f86-082e1ba70a8b.png)
+- https://www.youtube.com/watch?v=ee0RB6Q9C4c&t=116s
 
 
