@@ -53,6 +53,8 @@ https://www.youtube.com/watch?v=hNquH_E1yfU
 ## How to Properly Adjust your Tree Climbing Saddle - TreeStuff
 https://www.youtube.com/watch?v=u4Mm0Adf3AU
 
+## PETZL Sequoia 2019 - TreeStuff (Covers both models)
+https://www.youtube.com/watch?v=62RlwA_D4CE
 
 
 # PETZL - Sequoia SRT Tree Care Seat Harness, Black/Yellow
