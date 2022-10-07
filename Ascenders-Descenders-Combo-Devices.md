@@ -43,11 +43,30 @@ https://www.amazon.com/Rock-Exotica-Akimbo/dp/B07SNH1NWF
 
 ![image](https://user-images.githubusercontent.com/11699920/194122197-95f578f5-562e-431c-9e09-6ef7ee9c7f45.png)
 
+### Akimbo After 1 Year Of Use!!!
+https://youtu.be/nSR-ldQHrsc
 
+### Rock Exotica Akimbo review after 1 year (could not like it, too sensitive to rope and conditions)
+https://youtu.be/f8P9QszXUKc
 
 
 ### Akimbo cleaning Pitch!!!
 - https://www.youtube.com/watch?v=Sfb1k3zxEl8
+
+
+
+# Rock Exotica Unicender Rope Grab 
+https://www.amazon.com/Rock-Exotica-Unicender-Rope-Grab/dp/B004V8GJ6G
+- $320
+
+![image](https://user-images.githubusercontent.com/11699920/188785574-fef6ece0-fb33-458b-a1dd-1659c995ce8b.png)
+
+### UNICENDER MODIFICATIONS and first impressions. (A bunch of modifications)
+- https://www.youtube.com/watch?v=eyqlUtQOfaQ
+
+![image](https://user-images.githubusercontent.com/11699920/194581474-a5c1d27a-93d7-452d-95bc-32f3400f6440.png)
+
+
 
 # Notch Rope Runner Pro
 https://www.amazon.com/dp/B08M9V3R3D
@@ -59,9 +78,5 @@ https://www.amazon.com/dp/B08M9V3R3D
 
 ![image](https://user-images.githubusercontent.com/11699920/188784966-e944de84-2534-43e2-b0f9-987e165ae511.png)
 
-
-# Rock Exotica Unicender Rope Grab 
-https://www.amazon.com/Rock-Exotica-Unicender-Rope-Grab/dp/B004V8GJ6G
-- $320
-
-![image](https://user-images.githubusercontent.com/11699920/188785574-fef6ece0-fb33-458b-a1dd-1659c995ce8b.png)
+### ROPE RUNNER PRO!!! Unbox/First Impressions  (stripped allen wrench screws from 1st use)
+- https://youtu.be/-3gx0mqcjmY
