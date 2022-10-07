@@ -46,6 +46,12 @@ usages:
 ![image](https://user-images.githubusercontent.com/11699920/189454431-55a11794-410a-4171-8aa3-28fe65dfeda2.png)
 
 
+# Fisherman Knot
+- https://www.101knots.com/fishermans-knot.html
+
+![image](https://user-images.githubusercontent.com/11699920/194457512-8877ce88-6453-4ed8-979b-318a5bb938af.png)
+
+
 
 # Double Fisherman Knot
 usages:
