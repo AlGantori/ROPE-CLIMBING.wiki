@@ -82,3 +82,16 @@ https://www.amazon.com/dp/B08M9V3R3D
 
 ### ROPE RUNNER PRO!!! Unbox/First Impressions  (stripped allen wrench screws from 1st use)
 - https://youtu.be/-3gx0mqcjmY
+
+
+# TAZ LOV 3
+- $374 https://www.treestuff.com/taz-lov3-device/?gclid=CjwKCAjwv4SaBhBPEiwA9YzZvBCNvS2GfJQR-estZCI11O2qtcVstVNtj57kT0UW_UceSCCMvxwjhhoCKZsQAvD_BwE
+
+![image](https://user-images.githubusercontent.com/11699920/194729943-45871dfd-11e9-4607-885c-1f75aef5f054.png)
+
+![image](https://user-images.githubusercontent.com/11699920/194729924-b8d8748c-49c2-4fcc-ae41-f782c67091dd.png)
+![image](https://user-images.githubusercontent.com/11699920/194730025-31f1224f-9d8e-4b6b-ba7b-9becc3580223.png)
+
+
+### LOV3 - setup and ascent SRT
+- https://www.youtube.com/watch?v=0V_pbfOrXm8
