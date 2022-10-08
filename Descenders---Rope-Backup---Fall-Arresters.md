@@ -19,12 +19,6 @@ https://www.youtube.com/watch?v=ofeZPSTpOiE
 ![image](https://user-images.githubusercontent.com/11699920/190839242-255a0c6b-cd6a-426b-824e-f17921f6c08e.png)
 
 
-# TAZ LOV2 fall arrest and descender
-
-- https://canequipmentsales.com/product/taz-lov2-fall-arrest-and-descender/
-
-![image](https://user-images.githubusercontent.com/11699920/190843142-6970b133-7d35-484e-99a5-bbd540e58cc5.png)
-
 
 
 # Petzl ASAP LOCK
