@@ -105,3 +105,6 @@ https://www.amazon.com/dp/B08M9V3R3D
 
 ### LOV3 - setup and ascent SRT
 - https://www.youtube.com/watch?v=0V_pbfOrXm8
+
+### How to climb a tree SRT with a Rope Wrench or Taz Lov3
+- https://www.youtube.com/watch?v=xv3hZVWVOQw
