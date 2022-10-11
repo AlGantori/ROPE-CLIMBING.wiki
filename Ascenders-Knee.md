@@ -29,6 +29,13 @@ https://www.amazon.com/Haas-Velox-Clip-Go-Technology/dp/B077DMYZN
 
 ![image](https://user-images.githubusercontent.com/11699920/189516449-83c86797-3aab-446a-9bf5-033d8f394d7f.png)
 
+### How to Use a HAAS® Velox/Clip N' Step Ascent System
+- https://www.youtube.com/watch?v=3mXDyzmrNNE
+
+![image](https://user-images.githubusercontent.com/11699920/195205074-e488d7ca-5a78-42af-bc41-608b18bd8c28.png)
+![image](https://user-images.githubusercontent.com/11699920/195205593-8f913cca-d6a8-4f4b-95b8-ed6bfe57d2bc.png)
+
+
 
 # Climbing-Innovations-Saka-Mini-max-V2
 https://www.amazon.com/Climbing-Innovations-Saka-Mini-max-V2/dp/B083GRLDT6
