@@ -159,6 +159,10 @@ https://www.youtube.com/watch?v=6roJNdPHw2M
 4. Figure 8 Knot
 5. Sheet Bend Knot
 
+### Climbing Knots & Techniques How to Remember Them | Ep.9
+https://www.youtube.com/watch?v=4aHjsSWjeVk
+
+
 ### Tree Climber Knots Every Groundman Should Know (Bino)
 https://www.youtube.com/watch?v=J0Wba6jG2Dc
 
