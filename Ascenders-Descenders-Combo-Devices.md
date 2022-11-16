@@ -59,12 +59,26 @@ https://www.amazon.com/Rock-Exotica-Akimbo/dp/B07SNH1NWF
 
 ![image](https://user-images.githubusercontent.com/11699920/194122197-95f578f5-562e-431c-9e09-6ef7ee9c7f45.png)
 
+### LOV3 - Transfer from SRT
+https://www.youtube.com/watch?v=0V_pbfOrXm8
+
+### How to climb a tree SRT with a Rope Wrench or Taz Lov3
+https://www.youtube.com/watch?v=xv3hZVWVOQw
+
+### LOV3 - Transfer from SRT
+https://www.youtube.com/watch?v=c30ACJUVdxg
+
 ### Akimbo After 1 Year Of Use!!!
 https://youtu.be/nSR-ldQHrsc
 
 ### Rock Exotica Akimbo review after 1 year (could not like it, too sensitive to rope and conditions)
 https://youtu.be/f8P9QszXUKc
 
+### How to Set Up Your Rock Exotica Akimbo | Arborist Tree Climber Gear Tutorial
+https://www.youtube.com/watch?v=F4pdq-ORG4A
+
+### Did this DEVICE just change to Top Rope Solo Game? (Taz Lov2)
+https://www.youtube.com/watch?v=A46ZphJz_Ps
 
 ### Akimbo cleaning Pitch!!!
 - https://www.youtube.com/watch?v=Sfb1k3zxEl8
