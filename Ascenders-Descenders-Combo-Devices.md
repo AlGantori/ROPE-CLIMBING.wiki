@@ -59,14 +59,6 @@ https://www.amazon.com/Rock-Exotica-Akimbo/dp/B07SNH1NWF
 
 ![image](https://user-images.githubusercontent.com/11699920/194122197-95f578f5-562e-431c-9e09-6ef7ee9c7f45.png)
 
-### LOV3 - Transfer from SRT
-https://www.youtube.com/watch?v=0V_pbfOrXm8
-
-### How to climb a tree SRT with a Rope Wrench or Taz Lov3
-https://www.youtube.com/watch?v=xv3hZVWVOQw
-
-### LOV3 - Transfer from SRT
-https://www.youtube.com/watch?v=c30ACJUVdxg
 
 ### Akimbo After 1 Year Of Use!!!
 https://youtu.be/nSR-ldQHrsc
@@ -76,9 +68,6 @@ https://youtu.be/f8P9QszXUKc
 
 ### How to Set Up Your Rock Exotica Akimbo | Arborist Tree Climber Gear Tutorial
 https://www.youtube.com/watch?v=F4pdq-ORG4A
-
-### Did this DEVICE just change to Top Rope Solo Game? (Taz Lov2)
-https://www.youtube.com/watch?v=A46ZphJz_Ps
 
 ### Akimbo cleaning Pitch!!!
 - https://www.youtube.com/watch?v=Sfb1k3zxEl8
@@ -130,9 +119,23 @@ https://www.amazon.com/dp/B08M9V3R3D
 ![image](https://user-images.githubusercontent.com/11699920/194729924-b8d8748c-49c2-4fcc-ae41-f782c67091dd.png)
 ![image](https://user-images.githubusercontent.com/11699920/194730025-31f1224f-9d8e-4b6b-ba7b-9becc3580223.png)
 
+### LOV3 - Transfer from SRT
+https://www.youtube.com/watch?v=0V_pbfOrXm8
+
+### How to climb a tree SRT with a Rope Wrench or Taz Lov3
+https://www.youtube.com/watch?v=xv3hZVWVOQw
+
+### LOV3 - Transfer from SRT
+https://www.youtube.com/watch?v=c30ACJUVdxg
+
+### Did this DEVICE just change to Top Rope Solo Game? (Taz Lov2)
+https://www.youtube.com/watch?v=A46ZphJz_Ps
 
 ### LOV3 - setup and ascent SRT
 - https://www.youtube.com/watch?v=0V_pbfOrXm8
 
 ### How to climb a tree SRT with a Rope Wrench or Taz Lov3
 - https://www.youtube.com/watch?v=xv3hZVWVOQw
+
+### TAZ Lov3 en élagage !
+- https://www.youtube.com/watch?v=FZN4SAuKly0
