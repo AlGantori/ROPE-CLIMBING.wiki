@@ -44,6 +44,7 @@ https://www.amazon.com/CAMP-USA-Inc-Turbo-Foot/dp/B00S11XL3S
 - Can be rigged as a locking pulley for light hauling (max load 50 kg, 110 lbs)
 
 ![image](https://user-images.githubusercontent.com/11699920/187013674-6ce61db5-2ab9-4520-a252-83e9293639d2.png)
+![image](https://user-images.githubusercontent.com/11699920/202405935-a799e438-28cb-4760-aa53-d93114aeedbd.png)
 
 
 # ISC Stryder
