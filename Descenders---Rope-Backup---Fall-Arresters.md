@@ -22,7 +22,9 @@ https://www.youtube.com/watch?v=ofeZPSTpOiE
 
 
 # Petzl ASAP LOCK
-https://www.amazon.com/PETZL-Unisex-B071BA00-Anti-Share-Mobile/dp/B0797HHDWV
+https://www.amazon.com/PETZL-Unisex-B071BA00-Anti-Share-Mobile/dp/B0797HHDWV   $329
+- 425 g
+- 10-13 mm EN 1891 type A rope
 - $340
 - allows uses of up to 250 kg in two-person rescue situations 
 - https://www.petzl.com/US/en/Professional/Mobile-fall-arresters/ASAP-LOCK
