@@ -85,9 +85,9 @@ https://www.amazon.com/dp/B09VX93FKY
 
 
 
-# CT Climbing
-https://rope-master.com/en/fall-arrester/5739-easy-access-8057733303917.html
-- $107
+# CT Climbing Easy Access
+https://rope-master.com/en/fall-arrester/5739-easy-access-8057733303917.html  $107
+- 11mm
 - 200 KG = 440 lbs
 
 ![image](https://user-images.githubusercontent.com/11699920/193597309-196ff552-3bd4-4937-8ee7-94ce3f95fea1.png)
