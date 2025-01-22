@@ -3,6 +3,12 @@
 # Hitch for Limb Lowering
 - https://www.youtube.com/watch?v=hgp9f7RbHRU
 - https://www.youtube.com/watch?v=VU-HTfZJOrI  (How to Tie a Clove Hitch for Limb Lowering)
+- https://www.youtube.com/watch?v=PxzOmKaoIdA&t=23s
+- https://www.youtube.com/watch?v=IU54YotY4vE (Rigging, half hitch keeper)
+- https://www.youtube.com/watch?v=7P5MSSrBOTU (Daisy Chain Hitch | Arborist Knots: Rigging)
+
+# Pulley and Rigging Ring (AKA friction Ring)
+- https://www.youtube.com/watch?v=Y4a2WSnEcJo (When to Pulley or when to use Rigging Ring)
 
 # Speedline
 - https://www.youtube.com/watch?v=5XFAzlTEyaE 
