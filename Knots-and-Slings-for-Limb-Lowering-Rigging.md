@@ -11,6 +11,7 @@
 - https://www.youtube.com/watch?v=Y4a2WSnEcJo (When to Pulley or when to use Rigging Ring)
 - https://www.youtube.com/shorts/O5s8Z4zSTLk (Cow Hitch for Rigging)
 - https://www.youtube.com/watch?v=BUNW7X2RBFc  (How to tie a Cow hitch | Arborist knot tying for rigging)
+- https://www.youtube.com/watch?v=2ign-eGgRoQ (Cow Hitch)
 
 # Speedline
 - https://www.youtube.com/watch?v=5XFAzlTEyaE 
