@@ -28,6 +28,7 @@ usages:
 - Attach some object (typically via a carabiner) to rope to lift
 - Pull on a existing rope (not loaded)
 - ???
+- https://www.youtube.com/watch?v=yjo38-x-7BI (Midline Clove Hitch | Arborist Knots)
 
 ![image](https://user-images.githubusercontent.com/11699920/187057162-8a2ce837-6a0f-46df-a0bc-65cb46a4753f.png)
 ![image](https://user-images.githubusercontent.com/11699920/189453923-68de5204-86d2-45cc-b7d6-322f0059c3bb.png)
