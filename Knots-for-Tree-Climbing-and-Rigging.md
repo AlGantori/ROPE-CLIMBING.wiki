@@ -107,6 +107,8 @@ usages:
 
 https://www.youtube.com/shorts/v9kS_LV6Ba4
 
+![image](https://github.com/user-attachments/assets/a3a1e74b-aecc-48e4-8032-758635cd0b52)
+
 https://www.youtube.com/shorts/y05OMg5nYiU
 
 
