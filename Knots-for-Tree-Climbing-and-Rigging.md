@@ -21,6 +21,14 @@ usages:
 ![image](https://user-images.githubusercontent.com/11699920/189452607-93748f25-6a47-4f0f-96bd-8611da5438b5.png)
 
 
+# Clove and Constrictor Hitch
+- https://www.youtube.com/watch?v=fLPpOcODR58
+
+![image](https://github.com/user-attachments/assets/6acc389a-3d99-4001-aa0c-c6b0c6beb94d)
+
+![image](https://github.com/user-attachments/assets/ed692e7f-3a15-4527-b1b2-14821892d685)
+
+
 
 # Clove Hitch (looks reversed) used in a redirect
 usages:
