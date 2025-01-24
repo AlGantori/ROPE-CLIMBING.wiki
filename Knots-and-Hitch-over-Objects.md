@@ -47,3 +47,17 @@ usages:
 ![image](https://user-images.githubusercontent.com/11699920/192132922-5610c22f-ce8a-4a3f-87d2-3f54e44c0b60.png)
 
 
+# Misc
+
+- https://www.youtube.com/shorts/ZLztM_ZEekY
+
+![image](https://github.com/user-attachments/assets/731d9cc1-4253-41b7-9caf-5cd565d04b5d)
+
+![image](https://github.com/user-attachments/assets/4a48fac3-ec62-4710-943a-75f2b0101576)
+
+![image](https://github.com/user-attachments/assets/4b5a2c48-c71c-402c-8b19-a2b46cb9f9dd)
+
+![image](https://github.com/user-attachments/assets/2f981b1b-1f7b-48ee-a420-22255cc990fb)
+
+
+
