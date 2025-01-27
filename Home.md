@@ -13,7 +13,7 @@ Welcome to the ROPE-CLIMBING wiki!
 
 # Ropes
 - [Rope Static (Smaller than 10mm)](Rope-Static---(Smaller-than--10mm))
--
+- [Ropes-Static--(10mm-..-13mm)](Ropes-Static--(10mm-..-13mm))
 -  
 
 # Knots
