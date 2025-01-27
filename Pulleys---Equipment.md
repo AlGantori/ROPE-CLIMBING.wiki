@@ -1,4 +1,24 @@
 
+
+# GM CLIMBING Fixed Micro Pulley 27kN CE UIAA Certified Slack Tender for Hitch Tending
+- https://www.amazon.com/dp/B01N10HK0Q
+- $33
+- 28kN
+- up to 12mm
+
+![image](https://github.com/user-attachments/assets/1b67ae3b-6622-458b-8542-449fce69e07c)
+
+
+# GM CLIMBING Swing Cheek Micro Pulley 30kN CE UIAA Certified
+- https://www.amazon.com/dp/B07G4ZN68B
+- $43
+- 30kN
+- up to 12mm
+
+![image](https://github.com/user-attachments/assets/28437116-763f-41ff-9976-2687c95881ca)
+
+
+
 # Notch 34201 Rook Triple Attachment Swivel Pulley, Green
 https://www.amazon.com/Notch-34201-Swivel-Pulley-Silver/dp/B07D5RGPYW/
 - $114 can be as low as $99
