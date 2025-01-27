@@ -1,4 +1,5 @@
 Welcome to the ROPE-CLIMBING wiki!
+Hint: use the filter and links on the right pane to navigate as well.
 
 # Ascenders / Descenders
 
@@ -17,8 +18,13 @@ Welcome to the ROPE-CLIMBING wiki!
 -  
 
 # Knots
--
-- 
+- [Knots-and-Hitch-over-Objects](Knots-and-Hitch-over-Objects)
+- [Knots-and-Slings-for-Limb-Lowering-Rigging](Knots-and-Slings-for-Limb-Lowering-Rigging)
+- [Knots-for-Tree-Climbing-and-Rigging](Knots-for-Tree-Climbing-and-Rigging)
+- [Knots-for-Tree-Anchors](Knots-for-Tree-Anchors)
+- [Knots-Prusik](Knots-Prusik)
+- [Knots---Misc](Knots---Misc)
+- [Knots-for-Camping-Tents-Shelters](Knots-for-Camping-Tents-Shelters)
 -
 
 
