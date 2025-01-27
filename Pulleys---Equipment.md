@@ -3,8 +3,9 @@
 # GM CLIMBING Fixed Micro Pulley 27kN CE UIAA Certified Slack Tender for Hitch Tending
 - https://www.amazon.com/dp/B01N10HK0Q
 - $33
-- 28kN
+- 27kN
 - up to 12mm
+- oval shape carabiners recommended
 
 ![image](https://github.com/user-attachments/assets/1b67ae3b-6622-458b-8542-449fce69e07c)
 
@@ -14,6 +15,7 @@
 - $43
 - 30kN
 - up to 12mm
+- not limited to the oval shape carabiners
 
 ![image](https://github.com/user-attachments/assets/28437116-763f-41ff-9976-2687c95881ca)
 
