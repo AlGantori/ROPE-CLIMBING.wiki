@@ -54,6 +54,8 @@ https://www.amazon.com/dp/B07KWY8255
 
 # SEAMUS Static Rope 11mm UIAA Rappelling Rope 45M (150ft) Static Line Nylon Kern Mantle Rope for Rock Climbing, Mountain Tree Climbing, Hauling, Rescue
 - https://www.amazon.com/SEAMUS-Certified-Rappelling-Kernmantle-Climbing/dp/B0C4BHFN3K
+- $90 for 100ft
+- $130 for 150ft
 
 ![image](https://github.com/user-attachments/assets/a8f25941-f37f-4ec3-aa2f-dc1a538688fe)
 
