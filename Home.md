@@ -8,11 +8,11 @@ Welcome to the ROPE-CLIMBING wiki!
 - 
 
 # Pulleys
-- [Pulleys Equipment](Pulleys-Equipment)
+- [Pulleys Equipment](Pulleys---Equipment)
 - 
 
 # Ropes
-- [Rope Static (Smaller than 10mm)](Rope-Static--(Smaller-than-10mm))
+- [Rope Static (Smaller than 10mm)](Rope-Static---(Smaller-than--10mm))
 -
 -  
 
