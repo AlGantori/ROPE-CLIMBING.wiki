@@ -29,8 +29,9 @@
 
 # GM CLIMBING Hardware Kit for 5:1 Mechanical Advantage Pulley Hauling Dragging System Block and Tackle
 - $109
-- 40 kN
+- 40kN
 - Ultra-light Rigging Hardware Kit for 5:1 Mechanical Advantage Pulley System from GM CLIMBING contains: 2x 40kN Micro Double Pulley, 2x D-shape Screw Locking Carabiner (assorted color), 1x 48in 16mm Nylon Sling, 1x 18in 8mm Prusik Loop
+- 2x 24kN carabiners
 
 ![image](https://github.com/user-attachments/assets/ea1605ff-b630-4ee7-bfe0-4a950888484b)
 
