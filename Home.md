@@ -1,5 +1,6 @@
 Welcome to the ROPE-CLIMBING wiki!
-Hint: use the filter and links on the right pane to navigate as well.
+
+Hint: use the filter and links in the **pages** pane to navigate all available pages as well.
 
 # Ascenders / Descenders
 
