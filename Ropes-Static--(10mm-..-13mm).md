@@ -5,6 +5,16 @@
 
 https://www.wesspur.com/rope/srs-rope-for-stationary-rope-systems.html
 
+
+# Powerful UIAA Static Rock Climbing Rope 
+![image](https://github.com/user-attachments/assets/60a9a650-339f-42e4-ace7-b6fed8470e84)
+- 10.5mm Static Kernmantle Climbing Rope - UIAA Certificate #: CAN 21-6249 - Year: 2023
+- 6227 lbs
+- $80 for 190ft
+
+![image](https://github.com/user-attachments/assets/47607eaf-71cd-4c7e-bf9d-6a4e4b6a7e42)
+
+
 # ???
 https://www.amazon.com/Powerful-Static-Rock-Climbing-Rope/dp/B08YXZSZGF
 
