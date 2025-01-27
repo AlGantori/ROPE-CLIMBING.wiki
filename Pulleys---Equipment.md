@@ -20,6 +20,22 @@
 ![image](https://github.com/user-attachments/assets/28437116-763f-41ff-9976-2687c95881ca)
 
 
+# GM CLIMBING 32kN Double Tie-in Hitch Pulley CE UIAA Certified Hitch Tender Advance Prusiks for Arborist Tree Climbing Positioning Lanyards
+- $28
+- 32KN
+- MULTI-CONNECTIONS in SRT and DDRT! The Double-tie hitch pulley efficiently advances VT prusik hitch or Distel hitch in SRT or DDRT systems
+ 
+![image](https://github.com/user-attachments/assets/eca3f675-518c-4205-9e84-3afe9eb40681)
+
+# GM CLIMBING Hardware Kit for 5:1 Mechanical Advantage Pulley Hauling Dragging System Block and Tackle
+- $109
+- 40 kN
+- Ultra-light Rigging Hardware Kit for 5:1 Mechanical Advantage Pulley System from GM CLIMBING contains: 2x 40kN Micro Double Pulley, 2x D-shape Screw Locking Carabiner (assorted color), 1x 48in 16mm Nylon Sling, 1x 18in 8mm Prusik Loop
+
+![image](https://github.com/user-attachments/assets/ea1605ff-b630-4ee7-bfe0-4a950888484b)
+
+![919cDFEVmkL _AC_SL1500_](https://github.com/user-attachments/assets/70927ec0-48c8-4e25-9e96-3f233c734ace)
+
 
 # Notch 34201 Rook Triple Attachment Swivel Pulley, Green
 https://www.amazon.com/Notch-34201-Swivel-Pulley-Silver/dp/B07D5RGPYW/
