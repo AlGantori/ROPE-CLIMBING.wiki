@@ -52,6 +52,14 @@ https://www.amazon.com/dp/B07KWY8255
 ![image](https://user-images.githubusercontent.com/11699920/187054195-c085dc43-0af3-449b-a37c-f189fae6eed0.png)
 
 
+# SEAMUS Static Rope 11mm UIAA Rappelling Rope 45M (150ft) Static Line Nylon Kern Mantle Rope for Rock Climbing, Mountain Tree Climbing, Hauling, Rescue
+- https://www.amazon.com/SEAMUS-Certified-Rappelling-Kernmantle-Climbing/dp/B0C4BHFN3K
+
+![image](https://github.com/user-attachments/assets/a8f25941-f37f-4ec3-aa2f-dc1a538688fe)
+
+
+
+
 # Teufelberger Tachyon Climbing Rope - 24-Strand Polyester Rope for Tree Care
 https://www.amazon.com/Teufelberger-Tachyon-Climbing-Rope-Operations/dp/B08MBBTDPL
 - $410 for 200ft
