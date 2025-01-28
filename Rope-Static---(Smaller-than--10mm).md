@@ -11,6 +11,7 @@
 
 
 # GM CLIMBING 8mm (5/16in) Accessory Cord Rope Double Braid Pre Cut CE/UIAA
+- https://www.amazon.com/GM-CLIMBING-Accessory-Double-Braid/dp/B0757CZCWD
 - $55 for 100ft
 - 8mm
 - 17kN / 3820lbf 
