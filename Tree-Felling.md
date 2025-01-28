@@ -8,6 +8,11 @@
 
 ![image](https://github.com/user-attachments/assets/1b8334fa-534d-4b4b-9fc2-2749883eacbc)
 
+[Timber Falling Technique How to Wedge Small Trees]
+- https://www.youtube.com/watch?v=pZU1UAeKAXM
+
+![image](https://github.com/user-attachments/assets/e17fbc21-2ca8-4148-907e-fa7b3596ab7d)
+
 
 # Measuring Tree Height
 [How to Measure the Height of a Tree - Simple]
