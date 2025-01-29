@@ -2,26 +2,23 @@
 https://www.youtube.com/shorts/y05OMg5nYiU
 
 
+# Essential knots for tree work part 3 life support. Figure 8, Anchor bend, Fisherman’s Termination
+https://www.youtube.com/watch?v=SCa8ybmijq0
 
 ### Figure 8  at 0:24
 ### Fisherman Termination 3:30
 ### Anchor Bend at 450
 ### Fisherman Stopper Knot at 1035
 
-# ???
-https://www.youtube.com/watch?v=SCa8ybmijq0
-
-### Sheep End at 3:00
-### Bowline on a bight at 5:50
-### Triple Bowline at 8:00
 
 # Essential knots for tree work part 1 Need to know knots! Bowline, sheet bend, and more
 https://www.youtube.com/watch?v=6roJNdPHw2M
 
+### Bowline
+### Sheep bend at 3:00
+### Bowline on a bight at 5:50
+### Triple Bowline at 8:00
 
-1. Bowline
-2. Sheep bend
-3. Bowline on a bite
 
 
 # Climbing Knots & Techniques How to Remember Them | Ep.9
