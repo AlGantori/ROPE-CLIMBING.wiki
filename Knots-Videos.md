@@ -19,13 +19,12 @@ https://www.youtube.com/watch?v=SCa8ybmijq0
 https://www.youtube.com/watch?v=6roJNdPHw2M
 
 
-1. Square Knot
-2. Bowline Knot
-3. Taut-Line Hitch
-4. Figure 8 Knot
-5. Sheet Bend Knot
+1. Bowline
+2. Sheep bend
+3. Bowline on a bite
 
-### Climbing Knots & Techniques How to Remember Them | Ep.9
+
+# Climbing Knots & Techniques How to Remember Them | Ep.9
 https://www.youtube.com/watch?v=4aHjsSWjeVk
 
 1. [00:27](https://www.youtube.com/watch?v=4aHjsSWjeVk&t=27s) Overhand Knot
