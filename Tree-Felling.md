@@ -13,6 +13,11 @@
 
 ![image](https://github.com/user-attachments/assets/e17fbc21-2ca8-4148-907e-fa7b3596ab7d)
 
+[How to Cut a leaning tree down, Pro faller tips]
+- https://www.youtube.com/watch?v=DGWgiZc3FAg
+
+[How Trees Fall With Different Undercuts]
+- https://www.youtube.com/watch?v=09xAqJJL8m8
 
 # Measuring Tree Height
 [How to Measure the Height of a Tree - Simple]
