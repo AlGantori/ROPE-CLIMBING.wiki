@@ -1,3 +1,4 @@
+# 
 https://www.youtube.com/shorts/y05OMg5nYiU
 
 
@@ -7,12 +8,14 @@ https://www.youtube.com/shorts/y05OMg5nYiU
 ### Anchor Bend at 450
 ### Fisherman Stopper Knot at 1035
 
+# 
 https://www.youtube.com/watch?v=SCa8ybmijq0
 
 ### Sheep End at 3:00
 ### Bowline on a bight at 5:50
 ### Triple Bowline at 8:00
 
+# Essential knots for tree work part 1 Need to know knots! Bowline, sheet bend, and more
 https://www.youtube.com/watch?v=6roJNdPHw2M
 
 
