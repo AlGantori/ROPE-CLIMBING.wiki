@@ -14,7 +14,7 @@ https://www.youtube.com/watch?v=SCa8ybmijq0
 https://www.youtube.com/watch?v=6roJNdPHw2M
 
 1. Bowline
-1. Sheep bend at 3:00
+1. Sheet bend at 3:00
 1. Bowline on a bight at 5:50
 1. Triple Bowline at 8:00
 
