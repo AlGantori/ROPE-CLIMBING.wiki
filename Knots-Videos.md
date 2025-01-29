@@ -45,7 +45,7 @@ https://www.youtube.com/watch?v=4aHjsSWjeVk
 1. [21:42](https://www.youtube.com/watch?v=4aHjsSWjeVk&t=1302s) Choosing a Prusik - Extras
 
 
-### Tree Climber Knots Every Groundman Should Know (Bino)
+# Tree Climber Knots Every Groundman Should Know (Bino)
 https://www.youtube.com/watch?v=J0Wba6jG2Dc
 
 1. clover hitch
@@ -57,5 +57,9 @@ https://www.youtube.com/watch?v=J0Wba6jG2Dc
 # TOP 5 KNOTS (For Everyday Use)
 https://www.youtube.com/watch?v=ey7UC9zwTrU
 
-
+1. Square Knot
+2. Bowline Knot
+3. Taut-Line Hitch
+4. Figure 8 Knot
+5. Sheet Bend Knot
 
