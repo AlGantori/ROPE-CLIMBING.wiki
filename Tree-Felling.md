@@ -8,6 +8,9 @@
 
 ![image](https://github.com/user-attachments/assets/1b8334fa-534d-4b4b-9fc2-2749883eacbc)
 
+![image](https://github.com/user-attachments/assets/b7cb4482-e87a-4435-a14b-cd9d0b6785fd)
+
+
 [Timber Falling Technique How to Wedge Small Trees]
 - https://www.youtube.com/watch?v=pZU1UAeKAXM
 
