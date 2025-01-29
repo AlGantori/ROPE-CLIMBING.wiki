@@ -19,6 +19,13 @@
 [How Trees Fall With Different Undercuts]
 - https://www.youtube.com/watch?v=09xAqJJL8m8
 
+# Mistakes to Avoid
+[Silly Angled Back Cuts Why They are Dangerous and Ineffective]
+- https://www.youtube.com/watch?v=JIySd000igM
+
+![image](https://github.com/user-attachments/assets/ff821084-b16a-4f01-a275-b5bcd48950db)
+
+
 # Measuring Tree Height
 [How to Measure the Height of a Tree - Simple]
 - https://www.youtube.com/watch?v=Pq_N3Y37qNI
