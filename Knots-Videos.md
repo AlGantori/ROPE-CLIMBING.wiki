@@ -1,5 +1,4 @@
-# HOW TO TIE A COMMON TRUCKER'S HITCH
-https://www.youtube.com/shorts/y05OMg5nYiU
+
 
 
 # Essential knots for tree work part 3 life support. Figure 8, Anchor bend, Fisherman’s Termination
@@ -58,4 +57,7 @@ https://www.youtube.com/watch?v=ey7UC9zwTrU
 3. Taut-Line Hitch
 4. Figure 8 Knot
 5. Sheet Bend Knot
+
+# HOW TO TIE A COMMON TRUCKER'S HITCH
+https://www.youtube.com/shorts/y05OMg5nYiU
 
