@@ -2,7 +2,7 @@
 
 For life support situations, particularly in rescue scenarios or climbing, the Bowline and the Prusik knots are highly regarded for their reliability and ease of use. 
 
-## The Bowline:(Knots-Bowline)
+[## The Bowline:](Knots-Bowline)
 
     Creates a secure, fixed loop at the end of a rope, making it ideal for attaching a lifeline, securing a person to an anchor, or creating a rescue loop. 
 
