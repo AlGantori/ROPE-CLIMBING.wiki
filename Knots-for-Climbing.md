@@ -9,7 +9,7 @@ For life support situations, particularly in rescue scenarios or climbing, the B
 Easy to tie and untie, even under load, which is crucial in emergency situations. 
 Known as the "King of Knots": due to its versatility and strength. 
 
-## The Prusik:
+## [The Prusik:](Knots-Prusik)
 
     A friction hitch that slides freely when not weighted but grips tightly when loaded.
     Used in climbing for ascending ropes, creating a self-belay system, or as a backup safety knot.
@@ -23,7 +23,7 @@ Other knots that can be valuable in life-support situations include:
 ## Double Fisherman's Knot:
 Used as a backup knot or in rescue operations where a very strong connection is needed. 
 
-## Figure-8 Knot:
+## [Figure-8:](Knots-Figure-8)
 A stopper knot that prevents rope from slipping off the end, useful for anchoring a safety line or securing a climbing rope. 
 
 In essence, the Bowline and Prusik are strong contenders for life support applications due to their strength, reliability, and ease of use in emergency scenarios. 
