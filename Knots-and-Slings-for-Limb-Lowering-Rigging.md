@@ -18,11 +18,20 @@
 - https://www.youtube.com/watch?v=BUNW7X2RBFc  (How to tie a Cow hitch | Arborist knot tying for rigging)
 - https://www.youtube.com/watch?v=2ign-eGgRoQ (Cow Hitch)
 
+
+
 # Speedline
 - https://www.youtube.com/watch?v=5XFAzlTEyaE 
 - https://www.youtube.com/watch?v=99ZuS5p3CMg  (Arborist Speed-Lining Principles PART 1)
 
+## Speedline part 1
+https://www.youtube.com/watch?v=KsGJgnLrj8Q
+
+## Speedline part 2
+https://www.youtube.com/watch?v=u3BAzMNuSEc
+
  
+
 # Pulling a tree down with a rope
 - https://www.youtube.com/watch?v=Y4Vke_-cWYg
 ![image](https://github.com/user-attachments/assets/2a841195-286c-4e87-8fe5-4c43f261d1fd)
