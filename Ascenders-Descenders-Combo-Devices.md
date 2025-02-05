@@ -9,6 +9,8 @@ https://www.youtube.com/watch?v=qt0n0zI2GUw
 
 ![image](https://user-images.githubusercontent.com/11699920/192314936-564a6f93-47ed-41d6-ab36-97793c3d9767.png)
 
+
+
 # Rope Wrench 
 ## Singing Tree Rope Wrench Kit with At-Height Stiff Tether and ISC Pulley
 https://www.amazon.com/Singing-Wrench-At-Height-Tether-ISC/dp/B01F44T1BU
@@ -22,6 +24,13 @@ https://www.amazon.com/Singing-Wrench-At-Height-Tether-ISC/dp/B01F44T1BU
 
 ## How to use a ROPE WRENCH
 - https://www.youtube.com/watch?v=tl4QXiL1urQ
+
+# Rope Wrench - otch Fusion Tether
+
+## Notch Fusion Tether | SRT system Comparisons, Petzl Zigzag, Rope Runner, friction hitch
+https://www.youtube.com/watch?v=kAvQ7HEKDVI
+
+
 
 
 # Petzl Zigzag Plus Descender for Arborists
