@@ -30,6 +30,9 @@ https://www.amazon.com/Singing-Wrench-At-Height-Tether-ISC/dp/B01F44T1BU
 ## Notch Fusion Tether | SRT system Comparisons, Petzl Zigzag, Rope Runner, friction hitch
 https://www.youtube.com/watch?v=kAvQ7HEKDVI
 
+## Notch Fusion Tether: TreeStuff Closer Look
+https://www.youtube.com/watch?v=VIUbPUMeIQI
+
 
 
 
