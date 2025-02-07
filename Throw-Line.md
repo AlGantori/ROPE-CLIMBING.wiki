@@ -6,17 +6,23 @@ https://en.wikipedia.org/wiki/Ultra-high-molecular-weight_polyethylene
 
 # Videos
 
+## How to set a line in the tree for an arborist
 https://www.youtube.com/watch?v=adFwuZlXZIA
 
+## Arborist throwline tips & tricks 
 https://www.youtube.com/watch?v=SO_XjSVGdHQ
 
+## Friction Saver Installation from the Ground with WesSpur's Niceguydav
 https://www.youtube.com/watch?v=9RzDBWeBwHU
+
+## How to Put a Rope In a Tree with a Throw Line - Treestuff.com
+https://www.youtube.com/watch?v=eGd_MsdtQc0
 
 ## Throwline and Friction Saver Installation with Hillock Tree Care
 https://www.youtube.com/watch?v=-pztJIPL3qM
 
 
-# FORESTER Arborist Throw Line Kit - Ultra Slick 100% Polyester Rope with Weighted Throw Bag
+## FORESTER Arborist Throw Line Kit - Ultra Slick 100% Polyester Rope with Weighted Throw Bag
 https://www.amazon.com/Forester-Foot-Arborist-Throw-Line/dp/B073XR2CB3
 - $26
 - Polyster
