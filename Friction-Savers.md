@@ -50,12 +50,16 @@ https://www.youtube.com/watch?v=DtabwHk0ClQ
 ## DRT - Double rope technique
 https://www.youtube.com/watch?v=9XO_t80xUyM
 
-# DMM Pinto Pulley Prusik
-https://www.treestuff.com/dmm-pinto-pulley-prusik/
-![image](https://user-images.githubusercontent.com/11699920/187078912-35fb93ce-8958-4637-b799-d0c58e48f2f3.png)
+
+***
 
 
 # PRODUCTS
+
+## DMM Pinto Pulley Prusik
+https://www.treestuff.com/dmm-pinto-pulley-prusik/
+![image](https://user-images.githubusercontent.com/11699920/187078912-35fb93ce-8958-4637-b799-d0c58e48f2f3.png)
+
 
 ## Arborist Friction Saver Tree Climbing Cambium Saver
 https://www.amazon.com/Arborist-Friction-Saver-Climbing-Cambium/dp/B089LT685M
