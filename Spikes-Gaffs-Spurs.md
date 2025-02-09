@@ -12,6 +12,7 @@ https://www.youtube.com/watch?v=OAb_TsjI4kU
 
 ![image](https://user-images.githubusercontent.com/11699920/192678141-83c1a87c-a03a-48d7-9fc9-532c3b165117.png)
 
+***
 
 # Notch Gecko Steel Climbers w/Pole Gaffs
 https://www.amazon.com/dp/B07Y25H581
@@ -44,8 +45,14 @@ https://www.westechrigging.com/climbing-spurs-gecko-39117t.html?gclid=EAIaIQobCh
 ![image](https://user-images.githubusercontent.com/11699920/192851576-6b9ecef6-9004-431a-82e6-d4b9465664b3.png)
 
 
+## Notch Ergo Climber
+https://www.youtube.com/shorts/JcGV_Mx8I7I
+
+https://bishco.com/notch-ergo-steel-climbers/?sku=99731&gad_source=1
+![image](https://github.com/user-attachments/assets/9afc0a99-5f39-4c8b-93aa-6fea80d8c6a7)
 
 
+***
 
 ## buckingham with Velcro
 https://bishco.com/buckingham-black-buck-alloy-alum-tree-climbers/?gclid=EAIaIQobChMIlb3T59We-gIVsW5vBB23_g9jEAQYASABEgL71PD_BwE
