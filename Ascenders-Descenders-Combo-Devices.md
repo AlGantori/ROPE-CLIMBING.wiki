@@ -97,7 +97,7 @@ https://www.amazon.com/Rock-Exotica-Unicender-Rope-Grab/dp/B004V8GJ6G
 
 ![image](https://user-images.githubusercontent.com/11699920/194581474-a5c1d27a-93d7-452d-95bc-32f3400f6440.png)
 
-
+***
 
 # Notch Rope Runner Pro
 https://www.amazon.com/dp/B08M9V3R3D
@@ -121,6 +121,7 @@ https://www.amazon.com/dp/B08M9V3R3D
 ![image](https://user-images.githubusercontent.com/11699920/190843142-6970b133-7d35-484e-99a5-bbd540e58cc5.png)
 
 
+***
 
 # TAZ LOV 3
 - $374 https://www.treestuff.com/taz-lov3-device/?gclid=CjwKCAjwv4SaBhBPEiwA9YzZvBCNvS2GfJQR-estZCI11O2qtcVstVNtj57kT0UW_UceSCCMvxwjhhoCKZsQAvD_BwE
@@ -130,6 +131,13 @@ https://www.amazon.com/dp/B08M9V3R3D
 
 ![image](https://user-images.githubusercontent.com/11699920/194729924-b8d8748c-49c2-4fcc-ae41-f782c67091dd.png)
 ![image](https://user-images.githubusercontent.com/11699920/194730025-31f1224f-9d8e-4b6b-ba7b-9becc3580223.png)
+
+https://hownot2.com/products/lov3?variant=49435509653819&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AfmBOoo38SNX1jpEKV9f-a_yQh_zVbqvLyIsc95zN92EU8uMUMHLXH7MByU
+
+
+***
+
+# VIDEOS
 
 ### LOV3 - Transfer from SRT
 https://www.youtube.com/watch?v=0V_pbfOrXm8
