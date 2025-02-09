@@ -1,0 +1,51 @@
+
+
+# TAZ LOV2 fall arrest and descender
+
+- https://canequipmentsales.com/product/taz-lov2-fall-arrest-and-descender/
+
+![image](https://user-images.githubusercontent.com/11699920/190843142-6970b133-7d35-484e-99a5-bbd540e58cc5.png)
+
+
+***
+
+# TAZ LOV 3
+- $374 https://www.treestuff.com/taz-lov3-device/?gclid=CjwKCAjwv4SaBhBPEiwA9YzZvBCNvS2GfJQR-estZCI11O2qtcVstVNtj57kT0UW_UceSCCMvxwjhhoCKZsQAvD_BwE
+- 9.5 to 11mm
+
+![image](https://user-images.githubusercontent.com/11699920/194729943-45871dfd-11e9-4607-885c-1f75aef5f054.png)
+
+![image](https://user-images.githubusercontent.com/11699920/194729924-b8d8748c-49c2-4fcc-ae41-f782c67091dd.png)
+![image](https://user-images.githubusercontent.com/11699920/194730025-31f1224f-9d8e-4b6b-ba7b-9becc3580223.png)
+
+https://hownot2.com/products/lov3?variant=49435509653819&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AfmBOoo38SNX1jpEKV9f-a_yQh_zVbqvLyIsc95zN92EU8uMUMHLXH7MByU
+
+
+***
+
+# VIDEOS
+
+## TAZ LOV 3 Review
+https://www.youtube.com/watch?v=sM5cFN5ZHI8
+
+### LOV3 - Transfer from SRT
+https://www.youtube.com/watch?v=0V_pbfOrXm8
+
+### How to climb a tree SRT with a Rope Wrench or Taz Lov3
+https://www.youtube.com/watch?v=xv3hZVWVOQw
+
+### LOV3 - Transfer from SRT
+https://www.youtube.com/watch?v=c30ACJUVdxg
+
+### Did this DEVICE just change to Top Rope Solo Game? (Taz Lov2)
+https://www.youtube.com/watch?v=A46ZphJz_Ps
+
+### LOV3 - setup and ascent SRT
+- https://www.youtube.com/watch?v=0V_pbfOrXm8
+
+### How to climb a tree SRT with a Rope Wrench or Taz Lov3
+- https://www.youtube.com/watch?v=xv3hZVWVOQw
+
+### TAZ Lov3 en élagage !
+- https://www.youtube.com/watch?v=FZN4SAuKly0
+
