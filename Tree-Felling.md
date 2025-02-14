@@ -1,10 +1,10 @@
 
 # Guidelines
 
-##[No Nonsense Guide to Tree Felling. How to cut down a tree safely. FarmCraft101]
+## [No Nonsense Guide to Tree Felling. How to cut down a tree safely. FarmCraft101]
 - https://www.youtube.com/watch?v=XxfHpSfIKRs 
 
-##[How To Chainsaw Like a Boss. This Could Save Your Life. ]
+## [How To Chainsaw Like a Boss. This Could Save Your Life. ]
 - https://www.youtube.com/watch?v=4mcGl3gjvsQ 
 
 ![image](https://github.com/user-attachments/assets/1b8334fa-534d-4b4b-9fc2-2749883eacbc)
@@ -12,7 +12,7 @@
 ![image](https://github.com/user-attachments/assets/b7cb4482-e87a-4435-a14b-cd9d0b6785fd)
 
 
-##[Timber Falling Technique How to Wedge Small Trees]
+## [Timber Falling Technique How to Wedge Small Trees]
 - https://www.youtube.com/watch?v=pZU1UAeKAXM
 
 ![image](https://github.com/user-attachments/assets/e17fbc21-2ca8-4148-907e-fa7b3596ab7d)
@@ -50,8 +50,9 @@ https://www.youtube.com/watch?v=3mTd8ZTG_cc
 ## Tree Felling - Leaners
 https://www.youtube.com/watch?v=tGLV4AcyYXw
 
-## Measuring Tree Height
-[How to Measure the Height of a Tree - Simple]
+# Measuring Tree Height
+
+## [How to Measure the Height of a Tree - Simple]
 - https://www.youtube.com/watch?v=Pq_N3Y37qNI
 
 ![H185-0051_1024x](https://github.com/user-attachments/assets/bed6b20e-522b-4a37-a79c-699e70882721)
