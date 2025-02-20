@@ -53,12 +53,17 @@ https://www.amazon.com/gp/product/B0044U1ZB0
 ![image](https://user-images.githubusercontent.com/11699920/188485939-d8056375-0778-495d-a995-3bba0aba3f45.png)
 
 
-# Notch Deluxe ThrowLine Kit
+## Notch Deluxe ThrowLine Kit
 https://www.amazon.com/dp/B018BQX59W
+
 - $152
 - Dyneema 
 - 2 x 180 ft
 - 3 bags  10,12,14oz
+- 650 lbs for this throwline  Dyneema Polyethylene
+
+https://www.amazon.com/gp/product/B07895LCHQ
+![image](https://github.com/user-attachments/assets/d5d9e05f-186d-495d-a0f4-efb97e6679f3)
 
 ![image](https://user-images.githubusercontent.com/11699920/188486327-dd24865c-03df-463a-a162-0f4088e39afd.png)
 ![image](https://user-images.githubusercontent.com/11699920/188486349-a27dce1e-fd92-4d03-935a-29eb6a405830.png)
