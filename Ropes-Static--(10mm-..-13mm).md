@@ -71,6 +71,7 @@ https://www.amazon.com/dp/B07KWY8255
 
 
 
+***
 
 # Teufelberger Tachyon Climbing Rope - 24-Strand Polyester Rope for Tree Care
 https://www.amazon.com/Teufelberger-Tachyon-Climbing-Rope-Operations/dp/B08MBBTDPL
@@ -89,13 +90,15 @@ https://wesspur.com//items/ta15.html
 ![image](https://user-images.githubusercontent.com/11699920/189385032-0d3bbe2e-1b1b-40ce-aa01-4d1f419fe063.png)
 
 
-
+***
 
 # Teufelberger DRENALINE 11.8MM with Sewn Eye 200 ft 
 https://www.amazon.com/Teufelberger-DRENALINE-11-8MM-Sewn-Eye
 - $207 for 200ft
 - 32 strands
 - 11.8mm (15/32”)
+- Elongation: 3%. 
+- Minimum Break Strength: 7865 lbs
 
 ![image](https://user-images.githubusercontent.com/11699920/187063804-45a7b089-5d30-4bdc-a0c5-9c41b97f98be.png)
 
@@ -105,6 +108,8 @@ https://www.amazon.com/Teufelberger-drenaLINE-Climbing-Rope-BlueOrangeYellow/dp/
 - $270 for 200ft
 - 32 strands
 - 11.8mm (15/32”)
+- Elongation: 3%. 
+- Minimum Break Strength: 7865 lbs
 
 ![image](https://user-images.githubusercontent.com/11699920/187063897-9aafe589-3da8-435b-8ff1-d760ec0df915.png)
 
