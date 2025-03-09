@@ -1,7 +1,7 @@
 
 # William
 ## Trailhead Gear Guide Episode 5 - William Ball Lock Carabiner
-![image](http://i.ytimg.com/vi/KgYm-v-fHOo/default.jpg)
+![image](http://i.ytimg.com/vi/KgYm-v-fHOo/maxresdefault.jpg)
 https://www.youtube.com/watch?v=KgYm-v-fHOo
 
 
