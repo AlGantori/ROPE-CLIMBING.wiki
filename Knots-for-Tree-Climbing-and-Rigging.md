@@ -27,10 +27,6 @@ usages:
 ![image](https://user-images.githubusercontent.com/11699920/192130306-02bbc72b-4ec8-4327-9ebf-2b036884b87a.png)
 
 
-# Double Overhand Knot
-- https://www.101knots.com/double-overhand-knot.html
-
-![image](https://user-images.githubusercontent.com/11699920/192130403-36b5ddd5-11dd-4c83-8ad8-d86d7b141245.png)
 
 
 # Fisherman End-Termination Knot
