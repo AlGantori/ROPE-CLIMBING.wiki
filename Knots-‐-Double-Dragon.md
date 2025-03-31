@@ -4,6 +4,16 @@
 ![image](http://i.ytimg.com/vi/gWhLCM3Hm7U/maxresdefault.jpg)
 https://www.youtube.com/watch?v=gWhLCM3Hm7U
 
+### Around an pole/tree
+![image](https://github.com/user-attachments/assets/e4f06e6c-7dd9-47b4-9f73-f9858f8cfdd4)
+
+![image](https://github.com/user-attachments/assets/d0ba4ae9-8da6-4c97-bf7e-b838ca448c35)
+
+![image](https://github.com/user-attachments/assets/72cf9cba-5c4f-47da-9c74-1b20b7a60a3b)
+
+![image](https://github.com/user-attachments/assets/b0b15bde-cbae-4845-8acb-956d67eabfda)
+
+
 ### Midline
 ![image](https://github.com/user-attachments/assets/1e75ca0f-4f7c-4bb8-9e9a-0b1f7a30b21d)
 
