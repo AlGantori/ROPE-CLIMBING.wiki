@@ -1,5 +1,6 @@
 
 ## 3 Best Canopy Anchors | Best ways to canopy anchor SRT | professional tree climber arborist review
+![image](http://i.ytimg.com/vi/8I4LJL2dKcg/maxresdefault.jpg)
 - https://www.youtube.com/watch?v=8I4LJL2dKcg
 
 ![image](https://github.com/user-attachments/assets/9c15ce37-5844-4e4b-9319-5d2e070725a3)
