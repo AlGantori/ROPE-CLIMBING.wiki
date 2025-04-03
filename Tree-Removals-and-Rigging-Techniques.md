@@ -1,5 +1,6 @@
 
 ## Big Tree Removal over Lake House - Tree Climbing Arborist - Tree Rigging Techniques
+![image](http://i.ytimg.com/vi/A-xaxtcPNlY/maxresdefault.jpg)
 https://www.youtube.com/watch?v=A-xaxtcPNlY
 
 
@@ -16,5 +17,11 @@ https://www.youtube.com/watch?v=Vuoa04g334I
 ## CRAZY Crane Work Compilation! BEST PICKS from 2018-2021!
 https://www.youtube.com/watch?v=ACEUSxeL0zg
 
+## Step by Step Backyard Tree Removal 
+![image](http://i.ytimg.com/vi/fQ5MLKFgib4/maxresdefault.jpg)
+https://www.youtube.com/watch?v=fQ5MLKFgib4
 
+## Advanced Cutting | Adding Style to Your Cuts! Me Talking A LOT
+![image](http://i.ytimg.com/vi/brEyNmefz-k/maxresdefault.jpg)
+https://www.youtube.com/watch?v=brEyNmefz-k
 
