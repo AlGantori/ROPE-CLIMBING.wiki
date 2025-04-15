@@ -30,3 +30,9 @@ https://www.youtube.com/watch?v=gWhLCM3Hm7U
 
 
 ![image](https://github.com/user-attachments/assets/cb7fef45-b417-45d1-829d-b9ed37d5fc31)
+
+
+### Double dragon loop knot 
+![image](http://i.ytimg.com/vi/lu2xXwaioKI/maxresdefault.jpg)
+https://www.youtube.com/watch?v=lu2xXwaioKI
+
