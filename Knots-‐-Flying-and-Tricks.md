@@ -17,3 +17,6 @@ https://www.youtube.com/watch?v=CVXgF5B4PPY
 ## Secret hand position
 ![image](http://i.ytimg.com/vi/sLVuuP5cIOM/maxresdefault.jpg)
 https://www.youtube.com/watch?v=sLVuuP5cIOM
+
+![image](http://i.ytimg.com/vi/cNoGq4y_Prs/maxresdefault.jpg)
+https://www.youtube.com/shorts/cNoGq4y_Prs
