@@ -5,6 +5,7 @@ https://www.youtube.com/watch?v=A-xaxtcPNlY
 
 
 ## REMOVE A TREE TWICE AS FAST USING THIS - SHANE'S TREES
+![image](http://i.ytimg.com/vi/A1fA9dBh8GY/maxresdefault.jpg)
 https://www.youtube.com/watch?v=A1fA9dBh8GY
 
 
