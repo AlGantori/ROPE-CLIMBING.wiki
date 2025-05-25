@@ -26,3 +26,13 @@ https://www.youtube.com/watch?v=fQ5MLKFgib4
 ![image](http://i.ytimg.com/vi/brEyNmefz-k/maxresdefault.jpg)
 https://www.youtube.com/watch?v=brEyNmefz-k
 
+## RIG IT DOWN! Retrievable Rigging Line Tutorial
+![image](http://i.ytimg.com/vi/skrcy223myU/maxresdefault.jpg)
+https://www.youtube.com/watch?v=skrcy223myU
+
+## SOLO RIGGING / V - RIG
+![image](http://i.ytimg.com/vi/eAt8xWCnH4A/maxresdefault.jpg)
+https://www.youtube.com/watch?v=eAt8xWCnH4A
+
+
+
