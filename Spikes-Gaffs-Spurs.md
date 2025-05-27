@@ -36,7 +36,7 @@ https://www.westechrigging.com/climbing-spurs-gecko-39117t.html?gclid=EAIaIQobCh
 ## Notch Ergo Climber
 https://www.youtube.com/shorts/JcGV_Mx8I7I
 
-https://bishco.com/notch-ergo-steel-climbers/?sku=99731&gad_source=1
+https://bishco.com/notch-ergo-steel-climbers/?sku=99731&gad_source=1   $406
 ![image](https://github.com/user-attachments/assets/9afc0a99-5f39-4c8b-93aa-6fea80d8c6a7)
 
 
