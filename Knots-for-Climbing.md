@@ -30,6 +30,7 @@ In essence, the Bowline and Prusik are strong contenders for life support applic
 
 
 ***
+# Videos
 
 ## Climbing Knots That Tree Climbers HAVE TO MASTER 
 ![image](http://i.ytimg.com/vi/ZGfxXUEGbIo/maxresdefault.jpg)
