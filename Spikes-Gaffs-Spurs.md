@@ -39,6 +39,9 @@ https://www.youtube.com/shorts/JcGV_Mx8I7I
 https://bishco.com/notch-ergo-steel-climbers/?sku=99731&gad_source=1   $406
 ![image](https://github.com/user-attachments/assets/9afc0a99-5f39-4c8b-93aa-6fea80d8c6a7)
 
+https://www.amazon.com/Notch-Ergo-Steel-Climbers-99695T/dp/B0DF8XCVQB
+![image](https://github.com/user-attachments/assets/911e9be2-3775-4b32-bc20-877061ab7812)
+
 
 ***
 
