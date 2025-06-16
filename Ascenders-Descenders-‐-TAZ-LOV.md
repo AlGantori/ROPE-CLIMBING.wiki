@@ -40,7 +40,7 @@ fall arrest and descender
 ![image](https://github.com/user-attachments/assets/5c7f783e-a623-4415-94c8-dd328395029f)
 
 ### ropeaccessequip.com
-- $265 https://www.ropeaccessequip.com/products/taz-lov3-1
+- $266 https://www.ropeaccessequip.com/products/taz-lov3-1
 ![image](https://github.com/user-attachments/assets/d0f7a9d9-cec7-47f9-aa4b-8b14dafab990)
 
 
