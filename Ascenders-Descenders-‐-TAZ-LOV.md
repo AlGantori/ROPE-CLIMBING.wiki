@@ -47,6 +47,8 @@ fall arrest and descender
 
 ## Main Site in FRANCE
 - https://taz3d.fr/product/lov3/?lang=en
+
+### TAZ Retailers...
 - https://taz3d.fr/retailers/?lang=en
 
 ## Some Info...
