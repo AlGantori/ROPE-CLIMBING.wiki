@@ -11,6 +11,9 @@ fall arrest and descender
 ***
 
 # TAZ LOV3
+
+## Retailers in the US
+
 - $234 https://arbsession.com/taz-lov3.html
 ![image](https://github.com/user-attachments/assets/6980187f-67b7-4685-8532-11ac3607b071)
 
@@ -26,6 +29,10 @@ fall arrest and descender
 - $345 https://hownot2.com/products/lov3?variant=49435509653819&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AfmBOoo38SNX1jpEKV9f-a_yQh_zVbqvLyIsc95zN92EU8uMUMHLXH7MByU
 ![image](https://github.com/user-attachments/assets/0b265802-5310-4918-8950-13ca1d195f9f)
 
+
+## Main Site in FRANCE
+- https://taz3d.fr/product/lov3/?lang=en
+- https://taz3d.fr/retailers/?lang=en
 
 ## Some Info...
 
