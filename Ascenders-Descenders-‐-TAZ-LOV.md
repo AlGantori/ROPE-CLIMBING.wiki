@@ -18,6 +18,10 @@ fall arrest and descender
 - $234 https://arbsession.com/taz-lov3.html
 ![image](https://github.com/user-attachments/assets/6980187f-67b7-4685-8532-11ac3607b071)
 
+### mapleleafropes.com
+- $235 https://www.mapleleafropes.com/store/category/taz-lov2-srt-device-1
+![image](https://github.com/user-attachments/assets/a70e4e86-0d8a-4f52-a273-f24faf6af474)
+
 ### canequipmentsales.com
 - $270 https://canequipmentsales.com/product/taz-lov3-fall-arrest-and-descender/
 ![image](https://github.com/user-attachments/assets/7a687951-5e06-4f06-b51c-cb3543ef3e36)
@@ -30,10 +34,6 @@ fall arrest and descender
 ### hownot2.com
 - $345 https://hownot2.com/products/lov3?variant=49435509653819&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AfmBOoo38SNX1jpEKV9f-a_yQh_zVbqvLyIsc95zN92EU8uMUMHLXH7MByU
 ![image](https://github.com/user-attachments/assets/0b265802-5310-4918-8950-13ca1d195f9f)
-
-### mapleleafropes.com
-- $235 https://www.mapleleafropes.com/store/category/taz-lov2-srt-device-1
-![image](https://github.com/user-attachments/assets/a70e4e86-0d8a-4f52-a273-f24faf6af474)
 
 ### thearboriststore.com
 - $320   https://thearboriststore.com/taz-lov3-ascender-descender/
