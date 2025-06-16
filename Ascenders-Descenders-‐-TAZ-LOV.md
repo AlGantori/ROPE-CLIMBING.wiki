@@ -48,26 +48,37 @@ fall arrest and descender
 # VIDEOS
 
 ## TAZ LOV 3 Review
+![image](http://i.ytimg.com/vi/sM5cFN5ZHI8maxresdefault.jpg)
 https://www.youtube.com/watch?v=sM5cFN5ZHI8
 
 ### LOV3 - Transfer from SRT
+![image](http://i.ytimg.com/vi/0V_pbfOrXm8/maxresdefault.jpg)
 https://www.youtube.com/watch?v=0V_pbfOrXm8
 
 ### How to climb a tree SRT with a Rope Wrench or Taz Lov3
+![image](http://i.ytimg.com/vi/xv3hZVWVOQw/maxresdefault.jpg)
 https://www.youtube.com/watch?v=xv3hZVWVOQw
 
 ### LOV3 - Transfer from SRT
+![image](http://i.ytimg.com/vi/c30ACJUVdxg/maxresdefault.jpg)
 https://www.youtube.com/watch?v=c30ACJUVdxg
 
 ### Did this DEVICE just change to Top Rope Solo Game? (Taz Lov2)
+![image](http://i.ytimg.com/vi/A46ZphJz_Ps/maxresdefault.jpg)
 https://www.youtube.com/watch?v=A46ZphJz_Ps
 
 ### LOV3 - setup and ascent SRT
+![image](http://i.ytimg.com/vi/0V_pbfOrXm8/maxresdefault.jpg)
 - https://www.youtube.com/watch?v=0V_pbfOrXm8
 
 ### How to climb a tree SRT with a Rope Wrench or Taz Lov3
+![image](http://i.ytimg.com/vi/xv3hZVWVOQw/maxresdefault.jpg)
 - https://www.youtube.com/watch?v=xv3hZVWVOQw
 
 ### TAZ Lov3 en élagage !
+![image](http://i.ytimg.com/vi/FZN4SAuKly0/maxresdefault.jpg)
 - https://www.youtube.com/watch?v=FZN4SAuKly0
 
+### Uses **Lov Taz 2** for ascender, also foot and knee ascender. Use Petzl backup fall protection
+![image](http://i.ytimg.com/vi/AKkPbTjydzY/maxresdefault.jpg)
+https://www.youtube.com/watch?v=AKkPbTjydzY
