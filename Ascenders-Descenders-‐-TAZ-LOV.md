@@ -31,6 +31,19 @@ fall arrest and descender
 - $345 https://hownot2.com/products/lov3?variant=49435509653819&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AfmBOoo38SNX1jpEKV9f-a_yQh_zVbqvLyIsc95zN92EU8uMUMHLXH7MByU
 ![image](https://github.com/user-attachments/assets/0b265802-5310-4918-8950-13ca1d195f9f)
 
+### mapleleafropes.com
+- $235 https://www.mapleleafropes.com/store/category/taz-lov2-srt-device-1
+![image](https://github.com/user-attachments/assets/a70e4e86-0d8a-4f52-a273-f24faf6af474)
+
+### thearboriststore.com
+- $320   https://thearboriststore.com/taz-lov3-ascender-descender/
+![image](https://github.com/user-attachments/assets/5c7f783e-a623-4415-94c8-dd328395029f)
+
+### ropeaccessequip.com
+- $265 https://www.ropeaccessequip.com/products/taz-lov3-1
+![image](https://github.com/user-attachments/assets/d0f7a9d9-cec7-47f9-aa4b-8b14dafab990)
+
+
 
 ## Main Site in FRANCE
 - https://taz3d.fr/product/lov3/?lang=en
