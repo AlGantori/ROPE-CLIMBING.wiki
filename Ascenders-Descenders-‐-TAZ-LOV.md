@@ -14,7 +14,7 @@ fall arrest and descender
 - $234 https://arbsession.com/taz-lov3.html
 ![image](https://github.com/user-attachments/assets/6980187f-67b7-4685-8532-11ac3607b071)
 
-- https://canequipmentsales.com/product/taz-lov3-fall-arrest-and-descender/
+- $270 https://canequipmentsales.com/product/taz-lov3-fall-arrest-and-descender/
 ![image](https://github.com/user-attachments/assets/7a687951-5e06-4f06-b51c-cb3543ef3e36)
 
 
