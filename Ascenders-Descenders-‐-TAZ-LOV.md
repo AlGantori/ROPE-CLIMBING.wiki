@@ -55,6 +55,10 @@ https://www.youtube.com/watch?v=sM5cFN5ZHI8
 ![image](http://i.ytimg.com/vi/xv3hZVWVOQw/maxresdefault.jpg)
 https://www.youtube.com/watch?v=xv3hZVWVOQw
 
+### LOV3 - setup and ascent SRT
+![image](http://i.ytimg.com/vi/0V_pbfOrXm8/maxresdefault.jpg)
+- https://www.youtube.com/watch?v=0V_pbfOrXm8
+
 ### LOV3 - Transfer to SRT
 ![image](http://i.ytimg.com/vi/qUfV5aCTqh4/maxresdefault.jpg)
 https://www.youtube.com/watch?v=qUfV5aCTqh4
@@ -62,10 +66,6 @@ https://www.youtube.com/watch?v=qUfV5aCTqh4
 ### LOV3 - Transfer from SRT
 ![image](http://i.ytimg.com/vi/c30ACJUVdxg/maxresdefault.jpg)
 https://www.youtube.com/watch?v=c30ACJUVdxg
-
-### LOV3 - setup and ascent SRT
-![image](http://i.ytimg.com/vi/0V_pbfOrXm8/maxresdefault.jpg)
-- https://www.youtube.com/watch?v=0V_pbfOrXm8
 
 ### Did this DEVICE just change to Top Rope Solo Game? (Taz Lov2)
 ![image](http://i.ytimg.com/vi/A46ZphJz_Ps/maxresdefault.jpg)
