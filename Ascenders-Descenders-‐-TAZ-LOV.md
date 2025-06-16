@@ -2,7 +2,7 @@
 fall arrest and descender
 
 # TAZ LOV2 
-
+### canequipmentsales.com
 - https://canequipmentsales.com/product/taz-lov2-fall-arrest-and-descender/
 
 ![image](https://user-images.githubusercontent.com/11699920/190843142-6970b133-7d35-484e-99a5-bbd540e58cc5.png)
@@ -14,18 +14,20 @@ fall arrest and descender
 
 ## Retailers in the US
 
+### arbsession.com
 - $234 https://arbsession.com/taz-lov3.html
 ![image](https://github.com/user-attachments/assets/6980187f-67b7-4685-8532-11ac3607b071)
 
+### canequipmentsales.com
 - $270 https://canequipmentsales.com/product/taz-lov3-fall-arrest-and-descender/
 ![image](https://github.com/user-attachments/assets/7a687951-5e06-4f06-b51c-cb3543ef3e36)
 
-
+### treestuff.com
 - $374 https://www.treestuff.com/taz-lov3-device/?gclid=CjwKCAjwv4SaBhBPEiwA9YzZvBCNvS2GfJQR-estZCI11O2qtcVstVNtj57kT0UW_UceSCCMvxwjhhoCKZsQAvD_BwE
 - 9.5 to 11mm
 ![image](https://github.com/user-attachments/assets/657d1e26-dd68-4ef8-9a64-213cb4e488e4)
 
-
+### hownot2.com
 - $345 https://hownot2.com/products/lov3?variant=49435509653819&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AfmBOoo38SNX1jpEKV9f-a_yQh_zVbqvLyIsc95zN92EU8uMUMHLXH7MByU
 ![image](https://github.com/user-attachments/assets/0b265802-5310-4918-8950-13ca1d195f9f)
 
