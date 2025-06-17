@@ -65,7 +65,7 @@ fall arrest and descender
 # VIDEOS
 
 ## TAZ LOV 3 Review
-![image](http://i.ytimg.com/vi/sM5cFN5ZHI8maxresdefault.jpg)
+![image](http://i.ytimg.com/vi/sM5cFN5ZHI8/maxresdefault.jpg)
 https://www.youtube.com/watch?v=sM5cFN5ZHI8
 
 ### How to climb a tree SRT with a Rope Wrench or Taz Lov3
