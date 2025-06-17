@@ -1,12 +1,19 @@
 
+# Listings with Various Knee Ascenders...
+- https://arbsession.com/climbing/ascent-decent/knee.html
+
+***
+
 # Videos
 
 ## SAKA (Self Advancing Knee Ascender)
+![image](http://i.ytimg.com/vi/kSywHP3fvd4/maxresdefault.jpg)
 https://www.youtube.com/watch?v=kSywHP3fvd4
 
 
 ## Knee Ascender with Petzl Croll and Pantin (DRT)
 ### Make you own...
+![image](http://i.ytimg.com/vi/vErygtgA_bk/maxresdefault.jpg)
 https://www.youtube.com/watch?v=vErygtgA_bk
 
 ![image](https://user-images.githubusercontent.com/11699920/192693950-8c976a07-3abf-42cf-8d8a-fcdec24e976a.png)
@@ -27,7 +34,7 @@ https://www.amazon.com/Stein-CAMBO-Knee-Ascent-System/dp/B071WML91K
 ![image](https://user-images.githubusercontent.com/11699920/189505960-68f6a426-1094-43a3-8798-7f75d28a97cb.png)
 
 
-# Haas Velox w/Clip and Go Technology
+## Haas Velox w/Clip and Go Technology
 https://www.amazon.com/Haas-Velox-Clip-Go-Technology/dp/B077DMYZN
 - $189
 - clip is a retractable bungee
@@ -36,12 +43,14 @@ https://www.amazon.com/Haas-Velox-Clip-Go-Technology/dp/B077DMYZN
 ![image](https://user-images.githubusercontent.com/11699920/189516449-83c86797-3aab-446a-9bf5-033d8f394d7f.png)
 
 ### How to Use a HAAS® Velox/Clip N' Step Ascent System
+![image](http://i.ytimg.com/vi/3mXDyzmrNNE/maxresdefault.jpg)
 - https://www.youtube.com/watch?v=3mXDyzmrNNE
 
 ![image](https://user-images.githubusercontent.com/11699920/195205074-e488d7ca-5a78-42af-bc41-608b18bd8c28.png)
 ![image](https://user-images.githubusercontent.com/11699920/195205593-8f913cca-d6a8-4f4b-95b8-ed6bfe57d2bc.png)
 
 ### SRT for the Haas
+![image](http://i.ytimg.com/vi/1dcRcBbj-zI/maxresdefault.jpg)
 - https://www.youtube.com/watch?v=1dcRcBbj-zI
 
 
