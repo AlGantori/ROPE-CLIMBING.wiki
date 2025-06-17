@@ -8,19 +8,19 @@
 
 ## SAKA (Self Advancing Knee Ascender)
 ![image](http://i.ytimg.com/vi/kSywHP3fvd4/maxresdefault.jpg)
-https://www.youtube.com/watch?v=kSywHP3fvd4
+- https://www.youtube.com/watch?v=kSywHP3fvd4
 
 
 ## Knee Ascender with Petzl Croll and Pantin (DRT)
 ### Make you own...
 ![image](http://i.ytimg.com/vi/vErygtgA_bk/maxresdefault.jpg)
-https://www.youtube.com/watch?v=vErygtgA_bk
+- https://www.youtube.com/watch?v=vErygtgA_bk
 
 ![image](https://user-images.githubusercontent.com/11699920/192693950-8c976a07-3abf-42cf-8d8a-fcdec24e976a.png)
 ![image](https://user-images.githubusercontent.com/11699920/192799736-a9abd821-6268-43ea-86a4-cf0b6a0236ba.png)
 
 # Wildken Rope Protector 
-https://www.amazon.com/Wildken-Protector-Rappelling-Abseiling-Equipment/dp/B0791VRQDP
+- https://www.amazon.com/Wildken-Protector-Rappelling-Abseiling-Equipment/dp/B0791VRQDP
 
 ![image](https://user-images.githubusercontent.com/11699920/195023081-20d471e5-2e46-421b-98fb-56cd60664ed5.png)
 
@@ -28,14 +28,14 @@ https://www.amazon.com/Wildken-Protector-Rappelling-Abseiling-Equipment/dp/B0791
 
 
 # Stein CAMBO Knee Ascent System
-https://www.amazon.com/Stein-CAMBO-Knee-Ascent-System/dp/B071WML91K
+- https://www.amazon.com/Stein-CAMBO-Knee-Ascent-System/dp/B071WML91K
 - $162
 
 ![image](https://user-images.githubusercontent.com/11699920/189505960-68f6a426-1094-43a3-8798-7f75d28a97cb.png)
 
 
 ## Haas Velox w/Clip and Go Technology
-https://www.amazon.com/Haas-Velox-Clip-Go-Technology/dp/B077DMYZN
+- https://www.amazon.com/Haas-Velox-Clip-Go-Technology/dp/B077DMYZN
 - $189
 - clip is a retractable bungee
 - there are using a CT chest ascender
@@ -55,14 +55,14 @@ https://www.amazon.com/Haas-Velox-Clip-Go-Technology/dp/B077DMYZN
 
 
 # Climbing-Innovations-Saka-Mini-max-V2
-https://www.amazon.com/Climbing-Innovations-Saka-Mini-max-V2/dp/B083GRLDT6
+- https://www.amazon.com/Climbing-Innovations-Saka-Mini-max-V2/dp/B083GRLDT6
 - $193  4KN
 
 ![image](https://user-images.githubusercontent.com/11699920/186905869-5aa965d4-b159-4af7-97d1-b286470289fd.png)
 
 
 # Wildken-Climbing-Ascender
-https://www.amazon.com/Wildken-Climbing-Ascender-Mountaineering-Rappelling/dp/B086PBW99C
+- https://www.amazon.com/Wildken-Climbing-Ascender-Mountaineering-Rappelling/dp/B086PBW99C
 - $29  200lbs  9-13mm
 
 ![image](https://user-images.githubusercontent.com/11699920/186907191-caf6fe47-f609-4cdd-92c5-7e939634e7a8.png)
@@ -70,7 +70,7 @@ https://www.amazon.com/Wildken-Climbing-Ascender-Mountaineering-Rappelling/dp/B0
 
 
 # GM-CLIMBING-Adjustable-Ascending-Carabiner
-https://www.amazon.com/GM-CLIMBING-Adjustable-Ascending-Carabiner/dp/B099RB41ZX/
+- https://www.amazon.com/GM-CLIMBING-Adjustable-Ascending-Carabiner/dp/B099RB41ZX/
 - $30  
 - 330lbs  WL???
 
@@ -84,7 +84,7 @@ https://www.amazon.com/GM-CLIMBING-Adjustable-Ascending-Carabiner/dp/B099RB41ZX/
 
 
 # Adjustable-Climbing-Ascender
-https://www.amazon.com/Adjustable-Climbing-Ascender-Mountaineering-Expedition/dp/B0791VRQDM
+- https://www.amazon.com/Adjustable-Climbing-Ascender-Mountaineering-Expedition/dp/B0791VRQDM
 - $22  15KN 3,330 lbs
 - Pull Strength : 15KN/ 3300lbs   ???
 - Size : 80 cm-133 cm / 31.5-52.4 inch
@@ -93,7 +93,7 @@ https://www.amazon.com/Adjustable-Climbing-Ascender-Mountaineering-Expedition/dp
 
 
 # Petzl - Knee Ascent System W/Croll L, Lower Strap: Loop
-https://www.amazon.com/PETZL-Knee-Ascent-Foot-D022DA00/dp/B07NCMTBYS
+- https://www.amazon.com/PETZL-Knee-Ascent-Foot-D022DA00/dp/B07NCMTBYS
 - $200
 
 ![image](https://user-images.githubusercontent.com/11699920/190916920-c55045a8-3bcb-49cc-9cbd-acdce5721d5c.png)
