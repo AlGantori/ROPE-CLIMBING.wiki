@@ -23,7 +23,7 @@
 ***
 
 ## How to Build a Tree Anchor
-![image](http://i.ytimg.com/vi/W3q6tXJP9Gg/hqdefault.jpg)
+![image](http://i.ytimg.com/vi/W3q6tXJP9Gg/maxresdefault.jpg)
 - https://www.youtube.com/watch?v=nnU_Ct3tDzc
 
 ## How to tie a Wrap 3, Pull 2 Rope Anchor
