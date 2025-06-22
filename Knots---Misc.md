@@ -10,8 +10,6 @@ https://www.youtube.com/shorts/zgQRxezmpLg
 
 
 
-# Overhand on a bight
-![image](https://user-images.githubusercontent.com/11699920/190937145-245afc5e-f991-40ea-9747-1af552a4f1a7.png)
 
 
 
