@@ -1,6 +1,6 @@
 
 ## Technical Escort Clove Hitch with Webbing 
-![image](http://i.ytimg.com/vi/uyDuKsTe3QY/maxresdefault.jpg)
+![image](http://i.ytimg.com/vi/uyDuKsTe3QY/hqdefault.jpg)
 - https://www.youtube.com/watch?v=uyDuKsTe3QY
 
 
@@ -23,11 +23,11 @@
 ***
 
 ## How to Build a Tree Anchor
-![image](http://i.ytimg.com/vi/W3q6tXJP9Gg/maxresdefault.jpg)
+![image](http://i.ytimg.com/vi/W3q6tXJP9Gg/hqdefault.jpg)
 - https://www.youtube.com/watch?v=nnU_Ct3tDzc
 
 ## How to tie a Wrap 3, Pull 2 Rope Anchor
-![image](http://i.ytimg.com/vi/uyDuKsTe3QY/maxresdefault.jpg)
+![image](http://i.ytimg.com/vi/uyDuKsTe3QY/hqdefault.jpg)
 - https://www.youtube.com/watch?v=nnU_Ct3tDzc&list=PLQbUmpOM8RPxFNAwiwyeiuv2nJxSm-6kS
 
 
