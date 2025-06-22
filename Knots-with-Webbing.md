@@ -27,7 +27,7 @@
 - https://www.youtube.com/watch?v=nnU_Ct3tDzc
 
 ## How to tie a Wrap 3, Pull 2 Rope Anchor
-![image](http://i.ytimg.com/vi/uyDuKsTe3QY/hqdefault.jpg)
+![image](http://i.ytimg.com/vi/nnU_Ct3tDzc/maxresdefault.jpg)
 - https://www.youtube.com/watch?v=nnU_Ct3tDzc&list=PLQbUmpOM8RPxFNAwiwyeiuv2nJxSm-6kS
 
 
