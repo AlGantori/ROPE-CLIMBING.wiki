@@ -9,5 +9,5 @@
 ## After the griding the rackers with a gauge
 he shows square-filing   instead of round filing
 
-![image](http://i.ytimg.com/vi/-AWQTcQpfNI/maxresdefault.jpg)
+![image](http://i.ytimg.com/vi/-AWQTcQpfNI/sddefault.jpg)
 - https://www.youtube.com/watch?v=-AWQTcQpfNI
