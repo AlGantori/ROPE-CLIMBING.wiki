@@ -9,3 +9,8 @@
 ## How to Rig a Retrievable Rappelling Anchor | Bowline
 ![image](http://i.ytimg.com/vi/qudzKgjt89A/sddefault.jpg)
 - https://www.youtube.com/watch?v=qudzKgjt89A
+
+
+## uses 3 times the distance 
+![image](http://i.ytimg.com/vi/RmmK0vDkHIA/sddefault.jpg)
+- https://www.youtube.com/shorts/RmmK0vDkHIA
