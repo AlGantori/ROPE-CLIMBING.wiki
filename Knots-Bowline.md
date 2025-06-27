@@ -11,7 +11,7 @@ usages:
 
 
 
-![image](http://i.ytimg.com/vi/d1bekPRYMoc/sddefault.jpg)
+![image](http://i.ytimg.com/vi/d1bekPRYMoc/maxresdefault.jpg)
 - https://www.youtube.com/watch?v=d1bekPRYMoc
 
 ...
