@@ -1,15 +1,27 @@
 
-# Bowline + Yosemite finish (make it stable/life support)
+## Bowline + Yosemite finish (make it stable/life support)
 usages:
 - LSRK (Life Support Rated Knot)
 - Make a non-cinching loop
 - Attach to harness
+
+![image](http://i.ytimg.com/vi/2WxXpB_aeb8/sddefault.jpg)
 - https://www.youtube.com/watch?v=2WxXpB_aeb8
+
+![image](http://i.ytimg.com/vi/d1bekPRYMoc/sddefault.jpg)
 - https://www.youtube.com/watch?v=d1bekPRYMoc
+
+![image](http://i.ytimg.com/vi/1eIUZ_6QulY/sddefault.jpg)
 - https://www.youtube.com/watch?v=1eIUZ_6QulY
-(A fast way to make a bowline)
+
+## (A fast way to make a bowline)
+
+![image](http://i.ytimg.com/vi/-kIaNu00a4s/sddefault.jpg)
 - https://www.youtube.com/shorts/-kIaNu00a4s
-(A fast way to make a bowline, using left hand for loop)
+## (A fast way to make a bowline, using left hand for loop)
 
 ![image](https://user-images.githubusercontent.com/11699920/189452607-93748f25-6a47-4f0f-96bd-8611da5438b5.png)
 
+## Around a spar, branch, pole
+![image](http://i.ytimg.com/vi/X2oD7xsNWXQ/sddefault.jpg)
+- https://www.youtube.com/shorts/X2oD7xsNWXQ
