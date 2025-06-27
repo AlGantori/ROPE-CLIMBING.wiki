@@ -100,4 +100,9 @@ fall arrest and descender
 ![image](http://i.ytimg.com/vi/AKkPbTjydzY/maxresdefault.jpg)
 - https://www.youtube.com/watch?v=AKkPbTjydzY
 
+### LOV2, LOV2 (new), LOV3 and LOV3 (new) by TAZ
+![image](http://i.ytimg.com/vi/7O4cxzfn1h4/maxresdefault.jpg)
+- https://www.youtube.com/watch?v=7O4cxzfn1h4
+
+
 ...
