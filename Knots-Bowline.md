@@ -30,7 +30,7 @@ usages:
 
 
 ## (A fast way to make a bowline, using left hand for loop)
-![image](http://i.ytimg.com/vi/-kIaNu00a4s/sddefault.jpg)
+![image](http://i.ytimg.com/vi/-kIaNu00a4s/default.jpg)
 - https://www.youtube.com/shorts/-kIaNu00a4s
 
 
