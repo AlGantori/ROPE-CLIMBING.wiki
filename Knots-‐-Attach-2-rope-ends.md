@@ -1,5 +1,5 @@
 
-## How to tie a Zepelin Bend
+## How to tie a Zepellin Bend
 ![image](http://i.ytimg.com/vi/BmS0fPHcB7k/sddefault.jpg)
 - https://www.youtube.com/shorts/BmS0fPHcB7k
 
