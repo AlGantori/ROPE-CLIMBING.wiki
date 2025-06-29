@@ -103,4 +103,10 @@ https://www.amazon.com/Adjustable-Retrievable-Anchor-Neon-Green/dp/B008E0B1U6
 ![image](https://user-images.githubusercontent.com/11699920/189506531-13d2d7bd-b4bf-43cc-83c5-88b8bd8540ba.png)
 
 
+# HOW TO INSTALL
+
+# Method #2
+- 2xH Throw line and 2xH Rope
+![image](https://github.com/user-attachments/assets/9d1cdac1-a6ff-4e8f-87cd-edd173891977)
+![image](https://github.com/user-attachments/assets/8267dffc-84b2-44a5-9695-1557a460508d)
 
