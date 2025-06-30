@@ -4,23 +4,37 @@ https://en.wikipedia.org/wiki/Ultra-high-molecular-weight_polyethylene
 
 - I used an arborist throw-line kit.  Basically a 12 oz beanbag (filled with metal shot), with a loop attached that you tie onto some thin/strong dedicated throw line (2mm) and then you launch that into the canopy using your preferred method.  I use a one-handed underhand pendulum style throw (good for about 50ft).  Arborists also use sling shots (100ft range) and air cannons (200ft range).  You can also do pendulum style throwing two handed (70 ft range), or just pitch it like a baseball or a grenade (35' range).  You get it up over a strong limb or crotch, and then then once it's in place you tie your climbing rope onto the throwline and pull it up and over, and then set an anchor at the base of the tree.
 
+
+... 
+
 # Videos
 
 ## How to set a line in the tree for an arborist
-https://www.youtube.com/watch?v=adFwuZlXZIA
+![image](http://i.ytimg.com/vi/adFwuZlXZIA/sddefault.jpg)
+- https://www.youtube.com/watch?v=adFwuZlXZIA
 
 ## Arborist throwline tips & tricks 
-https://www.youtube.com/watch?v=SO_XjSVGdHQ
+![image](http://i.ytimg.com/vi/SO_XjSVGdHQ/sddefault.jpg)
+- https://www.youtube.com/watch?v=SO_XjSVGdHQ
 
 ## Friction Saver Installation from the Ground with WesSpur's Niceguydav
-https://www.youtube.com/watch?v=9RzDBWeBwHU
+![image](http://i.ytimg.com/vi/9RzDBWeBwHU/sddefault.jpg)
+- https://www.youtube.com/watch?v=9RzDBWeBwHU
 
 ## How to Put a Rope In a Tree with a Throw Line - Treestuff.com
-https://www.youtube.com/watch?v=eGd_MsdtQc0
+![image](http://i.ytimg.com/vi/eGd_MsdtQc0/sddefault.jpg)
+- https://www.youtube.com/watch?v=eGd_MsdtQc0
 
 ## Throwline and Friction Saver Installation with Hillock Tree Care
-https://www.youtube.com/watch?v=-pztJIPL3qM
+![image](http://i.ytimg.com/vi/pztJIPL3qM/sddefault.jpg)
+- https://www.youtube.com/watch?v=-pztJIPL3qM
 
+## Best Tree Climbing Throwline Methods for Arborists, Throwline Tips and Tricks
+![image](http://i.ytimg.com/vi/FrIAH2m9biQ/sddefault.jpg)
+- https://www.youtube.com/watch?v=FrIAH2m9biQ
+
+...
+# Listings...
 
 ## FORESTER Arborist Throw Line Kit - Ultra Slick 100% Polyester Rope with Weighted Throw Bag
 https://www.amazon.com/Forester-Foot-Arborist-Throw-Line/dp/B073XR2CB3
