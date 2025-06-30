@@ -18,6 +18,7 @@ https://en.wikipedia.org/wiki/Ultra-high-molecular-weight_polyethylene
 - https://www.youtube.com/watch?v=SO_XjSVGdHQ
 
 ## Friction Saver Installation from the Ground with WesSpur's Niceguydav
+### Shows 2 Methods for Installation
 ![image](http://i.ytimg.com/vi/9RzDBWeBwHU/sddefault.jpg)
 - https://www.youtube.com/watch?v=9RzDBWeBwHU
 
