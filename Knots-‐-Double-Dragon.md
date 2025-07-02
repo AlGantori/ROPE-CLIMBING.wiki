@@ -36,6 +36,6 @@
 ![image](http://i.ytimg.com/vi/lu2xXwaioKI/maxresdefault.jpg)
 - https://www.youtube.com/watch?v=lu2xXwaioKI
 
-### 
+### DOUBLE DRAGON Loop: 2X Tying Methods & Deep Dive Discussion!
 ![image](http://i.ytimg.com/vi/OJq-Q1PWZ6w/maxresdefault.jpg)
 - https://www.youtube.com/watch?v=OJq-Q1PWZ6w
