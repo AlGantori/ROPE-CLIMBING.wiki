@@ -14,3 +14,8 @@
 ## uses 3 times the distance 
 ![image](http://i.ytimg.com/vi/RmmK0vDkHIA/sddefault.jpg)
 - https://www.youtube.com/shorts/RmmK0vDkHIA
+
+
+##
+![image](http://i.ytimg.com/vi/lgfsubiEmL8/sddefault.jpg)
+- https://www.youtube.com/shorts/lgfsubiEmL8
