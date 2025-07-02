@@ -2,7 +2,7 @@
 
 ## The Double Dragon
 ![image](http://i.ytimg.com/vi/gWhLCM3Hm7U/maxresdefault.jpg)
-https://www.youtube.com/watch?v=gWhLCM3Hm7U
+- https://www.youtube.com/watch?v=gWhLCM3Hm7U
 
 ***
 
@@ -34,5 +34,8 @@ https://www.youtube.com/watch?v=gWhLCM3Hm7U
 
 ### Double dragon loop knot 
 ![image](http://i.ytimg.com/vi/lu2xXwaioKI/maxresdefault.jpg)
-https://www.youtube.com/watch?v=lu2xXwaioKI
+- https://www.youtube.com/watch?v=lu2xXwaioKI
 
+### 
+![image](http://i.ytimg.com/vi/OJq-Q1PWZ6w/maxresdefault.jpg)
+- https://www.youtube.com/watch?v=OJq-Q1PWZ6w
