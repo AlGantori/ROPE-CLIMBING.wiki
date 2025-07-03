@@ -18,3 +18,15 @@
 ![image](https://github.com/user-attachments/assets/3d0f0743-e3f1-42b9-b7bf-defe2d21a41d)
 
 - https://www.amazon.com/ProClimb-Forged-Aluminum-Snaphook-Double-Lock/dp/B0812DK4WK
+
+
+##
+![image](https://github.com/user-attachments/assets/76c9554b-9e7b-4729-a0fa-d6a01e023bfe)
+
+- https://www.amazon.com/dp/B09KTMM1QT
+
+##
+![image](https://github.com/user-attachments/assets/ffc0de0f-9713-45db-9c3a-ce34aea946d4)
+
+- https://www.amazon.com/dp/B09KSVT6V3
+
