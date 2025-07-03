@@ -89,7 +89,7 @@ https://www.amazon.com/dp/B07JYWBHBT
 
 
 ## ??
-![image](http://i.ytimg.com/vi/g_KUq-6-NpA/default.jpg)
+![image](http://i.ytimg.com/vi/g_KUq-6-NpA/maxresdefault.jpg)
 - https://www.youtube.com/watch?v=g_KUq-6-NpA
 
 ## ??
