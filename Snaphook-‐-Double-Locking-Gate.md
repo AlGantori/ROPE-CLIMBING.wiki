@@ -20,12 +20,18 @@
 
 - https://www.amazon.com/dp/B0711ZP18Q
 
+***
+
+# Snaphooks with Swivel
 
 ##
 ![image](https://github.com/user-attachments/assets/3d0f0743-e3f1-42b9-b7bf-defe2d21a41d)
 
 - https://www.amazon.com/ProClimb-Forged-Aluminum-Snaphook-Double-Lock/dp/B0812DK4WK
 
+***
+
+# Snaphooks on Lanyards
 
 ##
 ![image](https://github.com/user-attachments/assets/76c9554b-9e7b-4729-a0fa-d6a01e023bfe)
