@@ -20,12 +20,22 @@ https://www.amazon.com/Weaver-Leather-08-98226-BO-Arborist-Bungee/dp/B006VXVTVO
 
 ![image](https://user-images.githubusercontent.com/11699920/188273484-2d5f9738-92d3-4752-ab54-187d4de094b0.png)
 
+# Chainsaw Lanyards
 
-# Reecoil Full Reach Chainsaw Lanyard 1.64-4.92 ft
+## Recoil Full Reach Chainsaw Lanyard 1.64-4.92 ft
 https://www.amazon.com/dp/B07B4MPHTQ
 - $55
 
 ![image](https://user-images.githubusercontent.com/11699920/187062647-273e3330-7a50-4d8a-a23c-c6549665075c.png)
 
 
+## RNA Raider Chainsaw Lanyard with Carabiner - Black, Heavy-Duty Built-in Bungee Cord
+![711WdWF-T7L _AC_SL1500_](https://github.com/user-attachments/assets/51ba3941-3223-4bb2-aac9-f23597056d2d)
+- https://www.amazon.com/dp/B09D4499VZ
 
+## Notch Quick Cinch Chainsaw Lanyard 25mm (NQCCL-25mm)
+![61tAZh4VkEL _AC_SL1000_](https://github.com/user-attachments/assets/1df6e20e-e55f-4cb2-bd6e-faa1d833b125)
+
+![image](https://github.com/user-attachments/assets/5d60fa84-ad5c-4369-b8f0-47d167e9f34b)
+- Double end allows two possible attachment methods for your chainsaw
+- https://www.amazon.com/dp/B0C7X8P4XL
