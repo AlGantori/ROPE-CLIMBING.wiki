@@ -33,6 +33,8 @@ https://www.amazon.com/dp/B07B4MPHTQ
 
 
 ## RNA Raider Chainsaw Lanyard with Carabiner - Black, Heavy-Duty Built-in Bungee Cord
+![image](https://github.com/user-attachments/assets/fb157b1c-4d00-4c22-874e-cb987fd98d29)
+
 ![711WdWF-T7L _AC_SL1500_](https://github.com/user-attachments/assets/51ba3941-3223-4bb2-aac9-f23597056d2d)
 - https://www.amazon.com/dp/B09D4499VZ
 
