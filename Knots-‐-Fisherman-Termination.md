@@ -1,12 +1,15 @@
 
+## Double Fisherman's Loop: Termination Hitch on a Carabiner
+![image](http://i.ytimg.com/vi/zASBFEG0r6Q/sddefault.jpg)
+- https://www.youtube.com/watch?v=zASBFEG0r6Q
+
+
+
 ## End and Midline
 ![image](http://i.ytimg.com/vi/ggCsFA6v-KI/sddefault.jpg)
 - https://www.youtube.com/watch?v=ggCsFA6v-KI
 
 
-## Double Fisherman's Loop: Termination Hitch on a Carabiner
-![image](http://i.ytimg.com/vi/zASBFEG0r6Q/sddefault.jpg)
-- https://www.youtube.com/watch?v=zASBFEG0r6Q
 
 
 
