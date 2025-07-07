@@ -1,8 +1,9 @@
 
 
 
-# Essential knots for tree work part 3 life support. Figure 8, Anchor bend, Fisherman’s Termination
-https://www.youtube.com/watch?v=SCa8ybmijq0
+## Essential knots for tree work part 3 life support. Figure 8, Anchor bend, Fisherman’s Termination
+![image](http://i.ytimg.com/vi/SCa8ybmijq0/sddefault.jpg)
+- https://www.youtube.com/watch?v=SCa8ybmijq0
 
 1. Figure 8  at 0:24
 1. Fisherman Termination 3:30
@@ -11,8 +12,9 @@ https://www.youtube.com/watch?v=SCa8ybmijq0
 1. Fisherman Stopper Knot at 1035
 
 
-# Essential knots for tree work part 1 Need to know knots! Bowline, sheet bend, and more
-https://www.youtube.com/watch?v=6roJNdPHw2M
+## Essential knots for tree work part 1 Need to know knots! Bowline, sheet bend, and more
+![image](http://i.ytimg.com/vi/6roJNdPHw2M/sddefault.jpg)
+- https://www.youtube.com/watch?v=6roJNdPHw2M
 
 1. Bowline
 1. Sheet bend at 3:00
@@ -22,7 +24,8 @@ https://www.youtube.com/watch?v=6roJNdPHw2M
 
 
 # Climbing Knots & Techniques How to Remember Them | Ep.9
-https://www.youtube.com/watch?v=4aHjsSWjeVk
+![image](http://i.ytimg.com/vi/4aHjsSWjeVk/sddefault.jpg)
+- https://www.youtube.com/watch?v=4aHjsSWjeVk
 
 1. [00:27](https://www.youtube.com/watch?v=4aHjsSWjeVk&t=27s) Overhand Knot
 1. [00:42](https://www.youtube.com/watch?v=4aHjsSWjeVk&t=42s) Double Overhand / Stopper Knot
@@ -42,7 +45,8 @@ https://www.youtube.com/watch?v=4aHjsSWjeVk
 
 
 # Tree Climber Knots Every Groundman Should Know (Bino)
-https://www.youtube.com/watch?v=J0Wba6jG2Dc
+![image](http://i.ytimg.com/vi/J0Wba6jG2Dc/sddefault.jpg)
+- https://www.youtube.com/watch?v=J0Wba6jG2Dc
 
 1. clover hitch
 2. Bowline Knot
@@ -51,7 +55,8 @@ https://www.youtube.com/watch?v=J0Wba6jG2Dc
 5. Sheet Bend Knot
 
 # TOP 5 KNOTS (For Everyday Use)
-https://www.youtube.com/watch?v=ey7UC9zwTrU
+![image](http://i.ytimg.com/vi/ey7UC9zwTrU/sddefault.jpg)
+- https://www.youtube.com/watch?v=ey7UC9zwTrU
 
 1. Square Knot
 2. Bowline Knot
@@ -60,5 +65,8 @@ https://www.youtube.com/watch?v=ey7UC9zwTrU
 5. Sheet Bend Knot
 
 # HOW TO TIE A COMMON TRUCKER'S HITCH
-https://www.youtube.com/shorts/y05OMg5nYiU
+![image](http://i.ytimg.com/vi/y05OMg5nYiU/sddefault.jpg)
+- https://www.youtube.com/shorts/y05OMg5nYiU
+
+
 
