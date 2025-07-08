@@ -12,7 +12,10 @@ usages:
 ![image](http://i.ytimg.com/vi/PJkCaUUhqgs/sddefault.jpg)
 - https://www.youtube.com/watch?v=PJkCaUUhqgs
 
-## Testing Climbing Figure 8s with pulling strand on top and bottom path from the loop/bite
+## Testing Climbing Figure 8s 
+- with pulling on the load strand on top and bottom path from the loop/bite
+- cross loading the loop ???
+
 ![image](http://i.ytimg.com/vi/Re5ZZjc41kQ/sddefault.jpg)
 - https://www.youtube.com/watch?v=Re5ZZjc41kQ
 
