@@ -19,8 +19,10 @@ usages:
 ![image](http://i.ytimg.com/vi/Re5ZZjc41kQ/sddefault.jpg)
 - https://www.youtube.com/watch?v=Re5ZZjc41kQ
 
+
+
 ## Figure 8 follow through 
-![image](http://i.ytimg.com/vi/4aHjsSWjeVk/sddefault.jpg)
+![image](http://i.ytimg.com/vi/03g67agySus/sddefault.jpg)
 - https://www.youtube.com/shorts/03g67agySus
 
 
