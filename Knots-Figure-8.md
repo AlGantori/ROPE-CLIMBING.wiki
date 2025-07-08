@@ -4,5 +4,17 @@ usages:
 - Make a non-cinching loop
 - Attach to harness
 
-???
+![image](http://i.ytimg.com/vi/4aHjsSWjeVk/sddefault.jpg)
+1. [07:17](https://www.youtube.com/watch?v=4aHjsSWjeVk&t=437s) Figure 8 - Follow Through
+1. [07:56](https://www.youtube.com/watch?v=4aHjsSWjeVk&t=476s) Figure 8 - On a Bight
+
+## Ninja Way
+![image](http://i.ytimg.com/vi/PJkCaUUhqgs/sddefault.jpg)
+- https://www.youtube.com/watch?v=PJkCaUUhqgs
+
+## Figure 8 follow through 
+![image](http://i.ytimg.com/vi/4aHjsSWjeVk/sddefault.jpg)
+- https://www.youtube.com/shorts/03g67agySus
+
+
 
