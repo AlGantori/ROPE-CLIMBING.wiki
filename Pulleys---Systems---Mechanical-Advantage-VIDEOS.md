@@ -1,7 +1,7 @@
 
 ### Building Mechanical Advantage (3:1 or 5:1)
 - https://www.youtube.com/watch?v=Lato0qvrkPI
-![image](http://i.ytimg.com/vi/4aHjsSWjeVk/sddefault.jpg)
+![image](http://i.ytimg.com/vi/Lato0qvrkPI/sddefault.jpg)
 
 
 
