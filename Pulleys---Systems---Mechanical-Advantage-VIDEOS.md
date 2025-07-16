@@ -1,6 +1,13 @@
 
+### Building Mechanical Advantage (3:1 or 5:1)
+- https://www.youtube.com/watch?v=Lato0qvrkPI
+![image](http://i.ytimg.com/vi/4aHjsSWjeVk/sddefault.jpg)
+
+
+
 ### [How Levers, Pulleys and Gears Work]
-(https://www.youtube.com/watch?v=JnYVz1TSmBQ)
+- (https://www.youtube.com/watch?v=JnYVz1TSmBQ)
+![image](http://i.ytimg.com/vi/JnYVz1TSmBQ/sddefault.jpg)
 
 ### [How Levers, Pulleys and Gears Work]
 (https://www.youtube.com/watch?v=JnYVz1TSmBQ)
