@@ -1,12 +1,12 @@
 
 ## ?
-![image](http://i.ytimg.com/vi/4aHjsSWjeVk/sddefault.jpg)
+![image](http://i.ytimg.com/vi/UEIMy2afNME/sddefault.jpg)
 - https://www.youtube.com/shorts/UEIMy2afNME
 
 ## ?
-![image](http://i.ytimg.com/vi/4aHjsSWjeVk/sddefault.jpg)
+![image](http://i.ytimg.com/vi/dMuiN1PFnCc/sddefault.jpg)
 - https://www.youtube.com/shorts/dMuiN1PFnCc
 
 ## girth hitch?
-![image](http://i.ytimg.com/vi/4aHjsSWjeVk/sddefault.jpg)
+![image](http://i.ytimg.com/vi/MNZEJj0CJ4U/sddefault.jpg)
 - https://www.youtube.com/shorts/MNZEJj0CJ4U
