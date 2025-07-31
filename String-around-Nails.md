@@ -1,4 +1,8 @@
 
+## End by pulling to tension
+![image](http://i.ytimg.com/vi/oYRr3-HVYA8/sddefault.jpg)
+- https://www.youtube.com/shorts/oYRr3-HVYA8
+
 ## ?
 ![image](http://i.ytimg.com/vi/UEIMy2afNME/sddefault.jpg)
 - https://www.youtube.com/shorts/UEIMy2afNME
@@ -10,3 +14,4 @@
 ## girth hitch?
 ![image](http://i.ytimg.com/vi/MNZEJj0CJ4U/sddefault.jpg)
 - https://www.youtube.com/shorts/MNZEJj0CJ4U
+
