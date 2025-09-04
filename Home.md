@@ -23,9 +23,11 @@ Hint: use the filter and links in the **pages** pane to navigate all available p
 - [Knots-and-Slings-for-Limb-Lowering-Rigging](Knots-and-Slings-for-Limb-Lowering-Rigging)
 - [Knots-for-Tree-Climbing-and-Rigging](Knots-for-Tree-Climbing-and-Rigging)
 - [Knots-for-Tree-Anchors](Knots-for-Tree-Anchors)
-- [Knots-Prusik](Knots-Prusik)
 - [Knots---Misc](Knots---Misc)
 - [Knots-for-Camping-Tents-Shelters](Knots-for-Camping-Tents-Shelters)
 -
+
+## Prusiks
+- [Prusik-Knots](Prusik-Knots)
 
 
