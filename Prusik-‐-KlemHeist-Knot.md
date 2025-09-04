@@ -11,13 +11,14 @@
 
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/366aaeaa-bec0-413e-a05d-6d507e66d131" />
 
-This is the proper way to tie the Klemheist for pulling a well pipe UP.
-Notice the pulling strand is at the top of the prusik wrap
+- This is the proper way to tie the Klemheist for pulling a well pipe UP.
+- Notice the pulling strand is at the top of the prusik wrap
 
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/81d2f43c-2835-4f63-a41d-b1fae5b6031f" />
 
-This variation is probably NOT a valid Klemheist and may cause the prusik wrap unravel?
-Notice the pulling strand is the BOTTOM of the prusik wrap.
+- This variation is probably NOT a valid Klemheist and may cause the prusik wrap unravel?
+- Actually it's called the *Hedden Hitch*
+- Notice the pulling strand is the BOTTOM of the prusik wrap.
 
 ***
 
