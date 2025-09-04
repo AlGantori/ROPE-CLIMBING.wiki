@@ -5,6 +5,9 @@
 
 - https://www.theknotsmanual.com/knots/klemheist-knot/
 
+- https://www.animatedknots.com/klemheist-knot
+
+
 # Illustrations Using a Loop
 
 ## KlemHeist Knot for pulling a pipe UP
