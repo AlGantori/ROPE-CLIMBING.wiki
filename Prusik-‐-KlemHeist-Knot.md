@@ -5,8 +5,23 @@
 
 - https://www.theknotsmanual.com/knots/klemheist-knot/
 
+# Illustrations Using a Loop
 
-# Using a Loop
+## KlemHeist Knot for pulling a pipe UP
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/366aaeaa-bec0-413e-a05d-6d507e66d131" />
+
+This is the proper way to tie the Klemheist for pulling your pipe UP.
+Notice the pulling strand is at the top of the prusik wrap
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/81d2f43c-2835-4f63-a41d-b1fae5b6031f" />
+
+This variation is probably NOT valid Klemheist and may cause the prusik wrap unravel?
+Notice the pulling strand is the BOTTOM of the prusik wrap.
+***
+
+
+# Videos Using a Loop
 
 ## How To Tie the KLEMHEIST Friction Hitch for Climbing on a Rope!
 ![image](http://i.ytimg.com/vi/ZiRCDWB3zIs/sddefault.jpg)
