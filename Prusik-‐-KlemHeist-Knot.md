@@ -1,5 +1,5 @@
 
-# Tutorials / Links
+# Tutorials Links
 
 ![Klemheist-Knot_step-by-step](https://github.com/user-attachments/assets/8116bb82-b3a3-48ba-8021-bcc33b94ee13)
 
@@ -11,7 +11,7 @@
 
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/366aaeaa-bec0-413e-a05d-6d507e66d131" />
 
-This is the proper way to tie the Klemheist for pulling your pipe UP.
+This is the proper way to tie the Klemheist for pulling a well pipe UP.
 Notice the pulling strand is at the top of the prusik wrap
 
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/81d2f43c-2835-4f63-a41d-b1fae5b6031f" />
