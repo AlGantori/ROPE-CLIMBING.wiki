@@ -1,14 +1,16 @@
 
 # Tutorials Links
 
-![Klemheist-Knot_step-by-step](https://github.com/user-attachments/assets/8116bb82-b3a3-48ba-8021-bcc33b94ee13)
-
 - https://www.theknotsmanual.com/knots/klemheist-knot/
 
 - https://www.animatedknots.com/klemheist-knot
 
+***
 
 # Illustrations Using a Loop
+
+## 6 steps
+![Klemheist-Knot_step-by-step](https://github.com/user-attachments/assets/8116bb82-b3a3-48ba-8021-bcc33b94ee13)
 
 ## KlemHeist Knot for pulling a pipe UP
 
