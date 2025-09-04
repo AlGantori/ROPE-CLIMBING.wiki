@@ -42,6 +42,6 @@
 ![image](http://i.ytimg.com/vi/kRJclBvkCPs/sddefault.jpg)
 - https://youtu.be/kRJclBvkCPs
 
-## Klemheist Knot
+## Klemheist Knot | How to Tie the Klemheist Knot (from AnimatedKnots)
 ![image](http://i.ytimg.com/vi/iqP7eWN4EIs/sddefault.jpg)
 - https://youtu.be/iqP7eWN4EIs
