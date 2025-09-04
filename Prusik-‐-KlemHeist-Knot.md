@@ -9,7 +9,8 @@
 
 # Illustrations Using a Loop
 
-## 6 steps
+## Quick Steps
+
 ![Klemheist-Knot_step-by-step](https://github.com/user-attachments/assets/8116bb82-b3a3-48ba-8021-bcc33b94ee13)
 
 ## KlemHeist Knot for pulling a pipe UP
