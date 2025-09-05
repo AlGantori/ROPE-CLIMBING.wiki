@@ -122,7 +122,9 @@ eg. open/closed anchor, mid-line, etc...
 
 
 # (Double) Anchor Hitch
+
 <img width="600" height="518" alt="image" src="https://github.com/user-attachments/assets/dc6d9206-08dc-4f64-9a8f-55328abae91e" />
+
 - https://www.101knots.com/anchor-hitch.html
 
 
