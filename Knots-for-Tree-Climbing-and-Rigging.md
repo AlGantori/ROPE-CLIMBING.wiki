@@ -110,9 +110,14 @@ usages:
 
 # (Double) Anchor Hitch
 - https://www.101knots.com/anchor-hitch.html
+
 ![image](http://i.ytimg.com/vi/PGbY5FvHiPA/sddefault.jpg)
 - https://www.youtube.com/watch?v=PGbY5FvHiPA
+
+![image](http://i.ytimg.com/vi/pEWcxx8998U/sddefault.jpg)
 - https://www.youtube.com/watch?v=pEWcxx8998U&t=120s
+
+![image](http://i.ytimg.com/vi/CS3pM5HeOV4/sddefault.jpg)
 - https://www.youtube.com/watch?v=CS3pM5HeOV4&t=101s
 
 ![image](https://user-images.githubusercontent.com/11699920/194375750-ac63c000-2ed8-4ca7-8c33-5dd9b1da263e.png)
@@ -125,6 +130,7 @@ usages:
 - https://www.101knots.com/truckers-hitch.html
 
 ![image](https://user-images.githubusercontent.com/11699920/194458784-2b223e90-0498-4979-8f86-082e1ba70a8b.png)
+## Easy Trucker's Hitch For Ridgelines - Slip Knot Method
 ![image](http://i.ytimg.com/vi/ee0RB6Q9C4c/sddefault.jpg)
 - https://www.youtube.com/watch?v=ee0RB6Q9C4c&t=116s
 
