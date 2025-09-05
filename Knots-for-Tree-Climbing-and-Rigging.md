@@ -7,8 +7,8 @@ eg. open/closed anchor, mid-line, etc...
 - https://www.animatedknots.com/complete-knot-list (All Knots)
 - https://www.101knots.com/
 
-
-
+# Related
+- [Anchor Hitch](Knots-‐-Anchor-Hitch)
 
 
 ***
