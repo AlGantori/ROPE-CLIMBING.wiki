@@ -35,14 +35,19 @@ usages:
 -- Barrel knot, 
 -- or Strangle-Snare, is an end-termination knot used mostly in the tree-climbing industry
 - https://www.animatedknots.com/poachers-knot
+
+![image](http://i.ytimg.com/vi/V35k33Hoxes/sddefault.jpg)
 - https://youtu.be/V35k33Hoxes
 
 ![image](https://user-images.githubusercontent.com/11699920/192130588-1074f8bf-5274-4215-8a20-3d92f0dbb1a6.png)
 
 - https://www.101knots.com/poachers-knot.html
+![image](http://i.ytimg.com/vi/seQ6UKqHAX8/sddefault.jpg)
 - https://youtu.be/seQ6UKqHAX8
 
 ![image](https://user-images.githubusercontent.com/11699920/192130643-d6e530c1-b070-48e6-bc96-4a1af70d7f3e.png)
+
+- https://youtu.be/fZZ2HWjflaA
 
 - https://www.101knots.com/scaffold-knot.html
 - https://www.youtube.com/watch?v=_Mv2apjIa5Q
