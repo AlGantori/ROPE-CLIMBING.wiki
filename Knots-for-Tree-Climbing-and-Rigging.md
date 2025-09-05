@@ -20,13 +20,19 @@ eg. open/closed anchor, mid-line, etc...
 
 ***
 # Double Fisherman Knot
-usages:
+
+## usages:
 - Make a cinching loop
 - Terminate harness bridge rope
 - Terminate Flipline at the clamps
 
 ![image](https://user-images.githubusercontent.com/11699920/192130306-02bbc72b-4ec8-4327-9ebf-2b036884b87a.png)
+- https://www.animatedknots.com/double-fishermans-bend-knot
 
+***
+## How to tie the Double-Fishermans Knot
+![image](http://i.ytimg.com/vi/O6oJwedcb18/default.jpg)
+- https://youtu.be/O6oJwedcb18
 
 
 ***
@@ -36,6 +42,8 @@ usages:
 -- Barrel knot, 
 -- or Strangle-Snare, is an end-termination knot used mostly in the tree-climbing industry
 - https://www.animatedknots.com/poachers-knot
+
+
 
 
 ***
