@@ -36,7 +36,7 @@ usages:
 -- or Strangle-Snare, is an end-termination knot used mostly in the tree-climbing industry
 - https://www.animatedknots.com/poachers-knot
 
-![image](http://i.ytimg.com/vi/V35k33Hoxes/sddefault.jpg)
+![image](http://i.ytimg.com/vi/V35k33Hoxes/default.jpg)
 - https://youtu.be/V35k33Hoxes
 
 ![image](https://user-images.githubusercontent.com/11699920/192130588-1074f8bf-5274-4215-8a20-3d92f0dbb1a6.png)
@@ -50,6 +50,9 @@ usages:
 - https://youtu.be/fZZ2HWjflaA
 
 - https://www.101knots.com/scaffold-knot.html
+
+## Don't Kill Yourself Climbing The Potentially Lethal Scaffold Knot
+![image](http://i.ytimg.com/vi/_Mv2apjIa5Q/sddefault.jpg)
 - https://www.youtube.com/watch?v=_Mv2apjIa5Q
 
 ![image](https://user-images.githubusercontent.com/11699920/192130666-e37f2d21-55da-4e10-a98e-03dc22d9b6dd.png)
