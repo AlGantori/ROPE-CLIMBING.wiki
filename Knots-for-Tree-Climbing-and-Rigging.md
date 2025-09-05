@@ -31,7 +31,7 @@ eg. open/closed anchor, mid-line, etc...
 
 ***
 ## How to tie the Double-Fishermans Knot
-![image](http://i.ytimg.com/vi/O6oJwedcb18/default.jpg)
+![image](http://i.ytimg.com/vi/O6oJwedcb18/sddefault.jpg)
 - https://youtu.be/O6oJwedcb18
 
 
