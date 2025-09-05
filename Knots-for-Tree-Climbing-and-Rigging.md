@@ -1,6 +1,7 @@
 - Describe the most useful knots, their usages and the various ways the same knot can be tied depending on the situation.
 eg. open/closed anchor, mid-line, etc...
 
+
 # Knot Sites
 - https://www.animatedknots.com/arborist-knots
 - https://www.animatedknots.com/complete-knot-list (All Knots)
@@ -10,14 +11,14 @@ eg. open/closed anchor, mid-line, etc...
 
 
 
-
+***
 # Fisherman Knot
 - https://www.101knots.com/fishermans-knot.html
 
 ![image](https://user-images.githubusercontent.com/11699920/194457512-8877ce88-6453-4ed8-979b-318a5bb938af.png)
 
 
-
+***
 # Double Fisherman Knot
 usages:
 - Make a cinching loop
@@ -61,6 +62,8 @@ usages:
 ![image](http://i.ytimg.com/vi/fZZ2HWjflaA/sddefault.jpg)
 - https://youtu.be/fZZ2HWjflaA
 
+***
+# Scaffold Knot
 ![image](https://user-images.githubusercontent.com/11699920/192130666-e37f2d21-55da-4e10-a98e-03dc22d9b6dd.png)
 - https://www.101knots.com/scaffold-knot.html
 
@@ -96,8 +99,12 @@ usages:
 
 ![image](https://user-images.githubusercontent.com/11699920/194372011-6bb1054d-39c5-4156-aead-e6b66eb5a624.png)
 
-
+***
 # Munter Hitch
+![image](https://user-images.githubusercontent.com/11699920/192148620-4ed4f6cb-3317-4017-89ab-0a2185134dfe.png)
+
+***
+## Rock Climbing: How to Tie a Munter Hitch
 ![image](http://i.ytimg.com/vi/6HNCXTWojnI/sddefault.jpg)
 - https://youtu.be/6HNCXTWojnI
 
@@ -106,7 +113,6 @@ usages:
 ![image](http://i.ytimg.com/vi/VN-blbT4kQc/sddefault.jpg)
 - https://www.youtube.com/watch?v=VN-blbT4kQc
 
-![image](https://user-images.githubusercontent.com/11699920/192148620-4ed4f6cb-3317-4017-89ab-0a2185134dfe.png)
 
 # Zeppelin Bend
 - https://www.animatedknots.com/zeppelin-bend-knot
